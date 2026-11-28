@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 2687,
-            "forks": 415,
+            "stars": 2911,
+            "forks": 445,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "pierridotite/mobile-agent-testers",
             "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
             "url": "https://github.com/pierridotite/mobile-agent-testers",
-            "stars": 2665,
-            "forks": 275,
+            "stars": 2698,
+            "forks": 283,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "qianyiai/KuroCat",
             "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android) \u5f00\u6e903D\u684c\u9762\u6253\u5b57\u5c0f\u9ed1\u732b",
             "url": "https://github.com/qianyiai/KuroCat",
-            "stars": 1864,
-            "forks": 261,
+            "stars": 1930,
+            "forks": 269,
             "score": 99
         },
         {
@@ -51,8 +51,30 @@ const ALPHA_DATA_V2 = {
             "full_name": "boringmarketer/boring-marketing-skills",
             "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
             "url": "https://github.com/boringmarketer/boring-marketing-skills",
-            "stars": 889,
-            "forks": 305,
+            "stars": 898,
+            "forks": 306,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Captae",
+            "full_name": "sol1560/Captae",
+            "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+            "url": "https://github.com/sol1560/Captae",
+            "stars": 577,
+            "forks": 69,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "clipy",
+            "full_name": "clipy-recorder/clipy",
+            "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+            "url": "https://github.com/clipy-recorder/clipy",
+            "stars": 560,
+            "forks": 2644,
             "score": 99
         },
         {
@@ -62,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "ThreatDefence/agentic-attack-detections",
             "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
             "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-            "stars": 805,
-            "forks": 168,
+            "stars": 813,
+            "forks": 169,
             "score": 97
         },
         {
@@ -73,9 +95,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "w01fb0ss/PiBot",
             "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
             "url": "https://github.com/w01fb0ss/PiBot",
-            "stars": 693,
+            "stars": 712,
             "forks": 101,
-            "score": 84
+            "score": 85
         },
         {
             "main_cat": "AI",
@@ -84,9 +106,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "hoangsvit/google-ai",
             "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
             "url": "https://github.com/hoangsvit/google-ai",
-            "stars": 631,
+            "stars": 636,
             "forks": 147,
-            "score": 80
+            "score": 77
         },
         {
             "main_cat": "AI",
@@ -95,9 +117,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Developing-Gamer/agent-sim",
             "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
             "url": "https://github.com/Developing-Gamer/agent-sim",
-            "stars": 632,
+            "stars": 635,
             "forks": 65,
-            "score": 79
+            "score": 74
         },
         {
             "main_cat": "AI",
@@ -106,7 +128,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "hovocope135-tech/DSH-projects",
             "description": "\u63a2\u7d22\u4eba\u4e0e AI \u7684\u6700\u4f73\u534f\u4f5c\u65b9\u5f0f \u00b7 Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
             "url": "https://github.com/hovocope135-tech/DSH-projects",
-            "stars": 537,
+            "stars": 545,
             "forks": 14,
             "score": 51
         },
@@ -117,9 +139,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "diego3g/craft",
             "description": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML.",
             "url": "https://github.com/diego3g/craft",
-            "stars": 522,
-            "forks": 26,
-            "score": 50
+            "stars": 521,
+            "forks": 27,
+            "score": 49
         },
         {
             "main_cat": "AI",
@@ -128,9 +150,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "lizhenjie137/intelligent-organization",
             "description": "\u667a\u80fd\u7ec4\u7ec7 \u00b7 Intelligent Organization | \u4eba\u4e0e AI Agent \u6309\u539f\u5b50\u80fd\u529b\u534f\u4f5c\uff0c\u8fde\u63a5\u76ee\u6807\u3001\u5206\u5de5\u3001\u8fdb\u5c55\u3001\u6210\u679c\u3001\u9a8c\u6536\u4e0e\u4ea4\u63a5\uff0c\u51cf\u5c11\u91cd\u590d\u6c9f\u901a\u4e0e\u8fd4\u5de5\u3002\u5f53\u524d\u652f\u6301\u672c\u673a\u591a\u8d26\u53f7\uff0c\u8de8\u8bbe\u5907\u534f\u4f5c\u4e3a\u540e\u7eed\u65b9\u5411\u3002",
             "url": "https://github.com/lizhenjie137/intelligent-organization",
-            "stars": 575,
+            "stars": 589,
             "forks": 0,
-            "score": 49
+            "score": 48
         },
         {
             "main_cat": "AI",
@@ -141,7 +163,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
             "stars": 454,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -152,7 +174,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
             "stars": 453,
             "forks": 1,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -163,7 +185,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -174,7 +196,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -185,7 +207,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -196,29 +218,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "TurtleReside/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 45
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "weldbladesmithwharf/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -229,62 +229,29 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/TrooperFilter/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
             "name": "Gemini-Config-Checker-",
-            "full_name": "WharfBoulderColander/Gemini-Config-Checker-",
+            "full_name": "TurtleReside/Gemini-Config-Checker-",
             "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
+            "url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
             "name": "Gemini-Config-Checker-",
-            "full_name": "wisemeadowlarkspike/Gemini-Config-Checker-",
+            "full_name": "weldbladesmithwharf/Gemini-Config-Checker-",
             "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
+            "url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "Watchlespeed/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/Watchlespeed/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 45
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "WingDataVacuum/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 45
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "TypeTyrantScheme/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -295,29 +262,73 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
             "name": "Gemini-Config-Checker-",
-            "full_name": "Violetnyudress/Gemini-Config-Checker-",
+            "full_name": "WharfBoulderColander/Gemini-Config-Checker-",
             "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+            "url": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
             "name": "Gemini-Config-Checker-",
-            "full_name": "WireProvostPucker/Gemini-Config-Checker-",
+            "full_name": "wisemeadowlarkspike/Gemini-Config-Checker-",
             "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+            "url": "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
             "stars": 451,
             "forks": 0,
-            "score": 45
+            "score": 44
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Gemini-Config-Checker-",
+            "full_name": "Watchlespeed/Gemini-Config-Checker-",
+            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+            "url": "https://github.com/Watchlespeed/Gemini-Config-Checker-",
+            "stars": 451,
+            "forks": 0,
+            "score": 44
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Gemini-Config-Checker-",
+            "full_name": "WingDataVacuum/Gemini-Config-Checker-",
+            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+            "url": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
+            "stars": 451,
+            "forks": 0,
+            "score": 44
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Gemini-Config-Checker-",
+            "full_name": "TypeTyrantScheme/Gemini-Config-Checker-",
+            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+            "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
+            "stars": 451,
+            "forks": 0,
+            "score": 44
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "flyx",
+            "full_name": "enwove/flyx",
+            "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+            "url": "https://github.com/enwove/flyx",
+            "stars": 130,
+            "forks": 23,
+            "score": 43
         },
         {
             "main_cat": "DePIN",
@@ -333,23 +344,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "flyx",
-            "full_name": "enwove/flyx",
-            "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-            "url": "https://github.com/enwove/flyx",
-            "stars": 121,
-            "forks": 21,
-            "score": 42
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "inference-optimization-playbook",
             "full_name": "alesha-pro/inference-optimization-playbook",
             "description": "97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): what worked, what failed and why. A playbook for people and a ready skill for coding agents.",
             "url": "https://github.com/alesha-pro/inference-optimization-playbook",
-            "stars": 120,
-            "forks": 21,
+            "stars": 124,
+            "forks": 23,
             "score": 40
         },
         {
@@ -370,7 +370,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "system1970/opencode-antigravity-acp",
             "description": "Use your Antigravity subscription models in OpenCode via the official agy acp protocol, with Code Mode, MCP tools, skills, AGENTS.md, and cross-model context handoff.",
             "url": "https://github.com/system1970/opencode-antigravity-acp",
-            "stars": 36,
+            "stars": 39,
             "forks": 9,
             "score": 33
         },
@@ -381,7 +381,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "HMAKT99/Agasthy",
             "description": "One intelligence layer for your dev machine: every repo, runtime, package and AI tool in a live knowledge graph. Track coding agents (Claude Code, Codex, Cursor), token spend, MCP servers and processes. Impact analysis, safe cleanup, security checks, ask-your-machine AI. Local-first. macOS (Apple silicon + Intel) \u00b7 Windows & Linux x64/ARM64 preview",
             "url": "https://github.com/HMAKT99/Agasthy",
-            "stars": 12,
+            "stars": 13,
             "forks": 1,
             "score": 30
         },
@@ -662,5 +662,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-11-28 12:37"
+    "timestamp": "2026-11-28 20:41"
 };
