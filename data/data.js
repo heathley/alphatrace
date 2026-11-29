@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 2911,
-            "forks": 445,
+            "stars": 2992,
+            "forks": 457,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "pierridotite/mobile-agent-testers",
             "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
             "url": "https://github.com/pierridotite/mobile-agent-testers",
-            "stars": 2698,
-            "forks": 283,
+            "stars": 2711,
+            "forks": 284,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "qianyiai/KuroCat",
             "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android) \u5f00\u6e903D\u684c\u9762\u6253\u5b57\u5c0f\u9ed1\u732b",
             "url": "https://github.com/qianyiai/KuroCat",
-            "stars": 1930,
-            "forks": 269,
+            "stars": 1941,
+            "forks": 272,
             "score": 99
         },
         {
@@ -51,7 +51,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "boringmarketer/boring-marketing-skills",
             "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
             "url": "https://github.com/boringmarketer/boring-marketing-skills",
-            "stars": 898,
+            "stars": 901,
             "forks": 306,
             "score": 99
         },
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sol1560/Captae",
             "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
             "url": "https://github.com/sol1560/Captae",
-            "stars": 577,
-            "forks": 69,
+            "stars": 683,
+            "forks": 85,
             "score": 99
         },
         {
@@ -73,8 +73,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "clipy-recorder/clipy",
             "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
             "url": "https://github.com/clipy-recorder/clipy",
-            "stars": 560,
-            "forks": 2644,
+            "stars": 586,
+            "forks": 2708,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "pequalnp-proofs",
+            "full_name": "open-goat/pequalnp-proofs",
+            "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+            "url": "https://github.com/open-goat/pequalnp-proofs",
+            "stars": 309,
+            "forks": 4590,
             "score": 99
         },
         {
@@ -84,9 +95,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "ThreatDefence/agentic-attack-detections",
             "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
             "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-            "stars": 813,
-            "forks": 169,
-            "score": 97
+            "stars": 818,
+            "forks": 171,
+            "score": 92
         },
         {
             "main_cat": "AI",
@@ -95,9 +106,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "w01fb0ss/PiBot",
             "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
             "url": "https://github.com/w01fb0ss/PiBot",
-            "stars": 712,
-            "forks": 101,
-            "score": 85
+            "stars": 718,
+            "forks": 104,
+            "score": 86
         },
         {
             "main_cat": "AI",
@@ -106,8 +117,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "hoangsvit/google-ai",
             "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
             "url": "https://github.com/hoangsvit/google-ai",
-            "stars": 636,
-            "forks": 147,
+            "stars": 638,
+            "forks": 148,
             "score": 77
         },
         {
@@ -117,9 +128,42 @@ const ALPHA_DATA_V2 = {
             "full_name": "Developing-Gamer/agent-sim",
             "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
             "url": "https://github.com/Developing-Gamer/agent-sim",
-            "stars": 635,
+            "stars": 636,
             "forks": 65,
             "score": 74
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "xiaozao-os",
+            "full_name": "chuspeeism/xiaozao-os",
+            "description": "\u5927\u5e08\u7684AI\u5c0f\u7076\u5b98\u7f51\uff1a\u6a21\u62df\u684c\u9762\u64cd\u4f5c\u7cfb\u7edf\u7684\u4e2a\u4eba\u4e3b\u9875",
+            "url": "https://github.com/chuspeeism/xiaozao-os",
+            "stars": 362,
+            "forks": 75,
+            "score": 57
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "contentskills",
+            "full_name": "blotato/contentskills",
+            "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+            "url": "https://github.com/blotato/contentskills",
+            "stars": 262,
+            "forks": 53,
+            "score": 53
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "claude-shorts-skills",
+            "full_name": "fahniazz/claude-shorts-skills",
+            "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
+            "url": "https://github.com/fahniazz/claude-shorts-skills",
+            "stars": 396,
+            "forks": 47,
+            "score": 52
         },
         {
             "main_cat": "AI",
@@ -128,195 +172,85 @@ const ALPHA_DATA_V2 = {
             "full_name": "hovocope135-tech/DSH-projects",
             "description": "\u63a2\u7d22\u4eba\u4e0e AI \u7684\u6700\u4f73\u534f\u4f5c\u65b9\u5f0f \u00b7 Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
             "url": "https://github.com/hovocope135-tech/DSH-projects",
-            "stars": 545,
+            "stars": 546,
             "forks": 14,
             "score": 51
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "craft",
-            "full_name": "diego3g/craft",
-            "description": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML.",
-            "url": "https://github.com/diego3g/craft",
-            "stars": 521,
-            "forks": 27,
-            "score": 49
+            "name": "agent-theater",
+            "full_name": "tarqmamdouh/agent-theater",
+            "description": "Your AI agents, live on a pixel-art stage. Works with Claude Code.",
+            "url": "https://github.com/tarqmamdouh/agent-theater",
+            "stars": 317,
+            "forks": 31,
+            "score": 50
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "intelligent-organization",
-            "full_name": "lizhenjie137/intelligent-organization",
-            "description": "\u667a\u80fd\u7ec4\u7ec7 \u00b7 Intelligent Organization | \u4eba\u4e0e AI Agent \u6309\u539f\u5b50\u80fd\u529b\u534f\u4f5c\uff0c\u8fde\u63a5\u76ee\u6807\u3001\u5206\u5de5\u3001\u8fdb\u5c55\u3001\u6210\u679c\u3001\u9a8c\u6536\u4e0e\u4ea4\u63a5\uff0c\u51cf\u5c11\u91cd\u590d\u6c9f\u901a\u4e0e\u8fd4\u5de5\u3002\u5f53\u524d\u652f\u6301\u672c\u673a\u591a\u8d26\u53f7\uff0c\u8de8\u8bbe\u5907\u534f\u4f5c\u4e3a\u540e\u7eed\u65b9\u5411\u3002",
-            "url": "https://github.com/lizhenjie137/intelligent-organization",
-            "stars": 589,
-            "forks": 0,
+            "name": "research-sources",
+            "full_name": "SamuelZ12/research-sources",
+            "description": "Lets AI agents read what web search misses on X, Reddit and more",
+            "url": "https://github.com/SamuelZ12/research-sources",
+            "stars": 343,
+            "forks": 17,
             "score": 48
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "YellowLaborerMarket/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-            "stars": 454,
-            "forks": 0,
-            "score": 44
+            "name": "seedance-storyboard-generator-realman",
+            "full_name": "liangdabiao/seedance-storyboard-generator-realman",
+            "description": "\u771f\u4eba\u5b9e\u62cd\u8d28\u611fAI\u77ed\u5267\u5206\u955c\u751f\u6210\u5668 - Seedance Realman Storyboard Skill \u4e00\u4e2a\u5e2e\u4f60\u628a\u6545\u4e8b/\u5267\u672c\u53d8\u6210\u771f\u4eba\u5b9e\u62cd\u8d28\u611f AI \u89c6\u9891\u7684\u6280\u80fd\u5305\u3002  \u7b80\u5355\u8bf4\uff1a\u4f60\u7ed9\u5b83\u4e00\u4e2a\u6545\u4e8b\uff0c\u5b83\u5e2e\u4f60\u8d70\u5b8c\u4ece\u5267\u672c\u5230\u6210\u7247\u7684\u5168\u8fc7\u7a0b\uff0c\u800c\u4e14\u751f\u6210\u7684\u753b\u9762\u5c3d\u91cf\u50cf\u771f\u4eba\u62cd\u7684\u7535\u5f71\uff0c\u800c\u4e0d\u662f\u5361\u901a\u3001\u52a8\u753b\u6216\u5851\u6599\u611f\u7684\u6e38\u620f\u753b\u9762\u3002",
+            "url": "https://github.com/liangdabiao/seedance-storyboard-generator-realman",
+            "stars": 270,
+            "forks": 55,
+            "score": 46
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "weightcashiercupola/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-            "stars": 453,
-            "forks": 1,
-            "score": 44
+            "name": "live2d-studio",
+            "full_name": "dijia9723/live2d-studio",
+            "description": "\u57fa\u4e8e Wails 3 + React / TypeScript + live2d \u7684\u684c\u9762 AI \u4f19\u4f34\u5de5\u4f5c\u5ba4\uff0c\u652f\u6301\u81ea\u5b9a\u4e49\u80cc\u666f\uff0c\u7279\u6548\uff0c\u81ea\u5b9a\u4e49\u622a\u56fe",
+            "url": "https://github.com/dijia9723/live2d-studio",
+            "stars": 328,
+            "forks": 26,
+            "score": 45
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "VortexHostFeel/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
+            "name": "Five-Laws-of-AI-Agents",
+            "full_name": "MoritzPindorek/Five-Laws-of-AI-Agents",
+            "description": "Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028",
+            "url": "https://github.com/MoritzPindorek/Five-Laws-of-AI-Agents",
+            "stars": 305,
+            "forks": 3,
+            "score": 45
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "WinnerSpecialist/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
+            "name": "domain-aware-product-research-skill",
+            "full_name": "Cindyzhan1/domain-aware-product-research-skill",
+            "description": "An open-source AI research partner for discovering hidden UX features, behaviours, and edge cases in unfamiliar domains.",
+            "url": "https://github.com/Cindyzhan1/domain-aware-product-research-skill",
+            "stars": 260,
+            "forks": 26,
+            "score": 45
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "VisionWormStudio/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "WestLocksmithSpout/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "TrooperFilter/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/TrooperFilter/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "TurtleReside/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "weldbladesmithwharf/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "Visionbeyondtrack/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "WharfBoulderColander/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "wisemeadowlarkspike/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "Watchlespeed/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/Watchlespeed/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "WingDataVacuum/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Gemini-Config-Checker-",
-            "full_name": "TypeTyrantScheme/Gemini-Config-Checker-",
-            "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-            "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-            "stars": 451,
-            "forks": 0,
+            "name": "ApexCluster",
+            "full_name": "Johnson-Durui/ApexCluster",
+            "description": "\u9762\u5411\u590d\u6742\u8f6f\u4ef6\u5de5\u7a0b\u4e0e\u4ea7\u54c1\u8bbe\u8ba1\u7684\u65d7\u8230\u7ea7\u8de8\u5382\u5546\u591a Agent \u96c6\u7fa4\uff1a\u67b6\u6784\u5c42\u76f4\u51fa PRD\u3001\u6280\u672f\u67b6\u6784\u4e0e\u4ea4\u4e92\u539f\u578b\uff08\u5b8c\u7f8e\u9002\u914d\u4ea7\u54c1\u7ecf\u7406\u4efb\u52a1\uff09\uff0c\u5b9e\u73b0\u5c42\u8de8\u5382\u4e92\u5ba1\u4e0e\u6c99\u7bb1\u5b9e\u8bc1\u4ea4\u4ed8 | Multi-vendor AI cluster: Architecture layer outputs PRDs & prototypes (built for PMs), Implementation ships Docker-verified code.",
+            "url": "https://github.com/Johnson-Durui/ApexCluster",
+            "stars": 312,
+            "forks": 15,
             "score": 44
         },
         {
@@ -326,9 +260,53 @@ const ALPHA_DATA_V2 = {
             "full_name": "enwove/flyx",
             "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
             "url": "https://github.com/enwove/flyx",
-            "stars": 130,
+            "stars": 135,
             "forks": 23,
+            "score": 44
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "restaurant-ai-skills",
+            "full_name": "heep-ai/restaurant-ai-skills",
+            "description": "Practical AI skills for restaurant marketing, reservations and guest communication. Maintained by Heep.",
+            "url": "https://github.com/heep-ai/restaurant-ai-skills",
+            "stars": 284,
+            "forks": 9,
             "score": 43
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "newHoldem",
+            "full_name": "jianghao-jianghao-jianghao/newHoldem",
+            "description": "Velvet Hold'em \u2014 Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GTO/CFR solver, Bayesian opponent profiling & AI hand review | \u5f00\u6e90 3D \u5fb7\u5dde\u6251\u514b\u79c1\u4eba\u724c\u5ba4\uff08\u514d GPU \u00b7 GTO \u63a8\u6f14 \u00b7 \u8d1d\u53f6\u65af\u5bf9\u624b\u753b\u50cf \u00b7 \u5b9e\u65f6\u590d\u76d8\uff09",
+            "url": "https://github.com/jianghao-jianghao-jianghao/newHoldem",
+            "stars": 261,
+            "forks": 9,
+            "score": 43
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "nihongo",
+            "full_name": "AnIT012/nihongo",
+            "description": "AI\u306e\u51fa\u529b\u3078\u306e\u624b\u76f4\u3057\u3092\u6e1b\u3089\u3059\u65e5\u672c\u8a9e\u30ac\u30fc\u30c9\u3002\u904e\u5270\u306a\u656c\u8a9e\u3084\u610f\u5473\u306e\u30ba\u30ec\u3092\u9632\u304e\u3001\u81ea\u5206\u306e\u66f8\u304d\u65b9\u3092\u6b8b\u305b\u308b\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u30b9\u30ad\u30eb\u3002ChatGPT / Claude / Claude Code / Cursor \u5bfe\u5fdc\u3002",
+            "url": "https://github.com/AnIT012/nihongo",
+            "stars": 332,
+            "forks": 11,
+            "score": 42
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "mydb",
+            "full_name": "yzsind/mydb",
+            "description": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
+            "url": "https://github.com/yzsind/mydb",
+            "stars": 251,
+            "forks": 32,
+            "score": 42
         },
         {
             "main_cat": "DePIN",
@@ -343,13 +321,24 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
+            "sub_cat": null,
+            "name": "holospot",
+            "full_name": "dmitrykurash/holospot",
+            "description": "The holographic materials of holo.spot for your own three.js scenes, made to be handed to an AI agent",
+            "url": "https://github.com/dmitrykurash/holospot",
+            "stars": 239,
+            "forks": 21,
+            "score": 41
+        },
+        {
+            "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "inference-optimization-playbook",
             "full_name": "alesha-pro/inference-optimization-playbook",
             "description": "97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): what worked, what failed and why. A playbook for people and a ready skill for coding agents.",
             "url": "https://github.com/alesha-pro/inference-optimization-playbook",
-            "stars": 124,
-            "forks": 23,
+            "stars": 125,
+            "forks": 24,
             "score": 40
         },
         {
@@ -382,17 +371,6 @@ const ALPHA_DATA_V2 = {
             "description": "One intelligence layer for your dev machine: every repo, runtime, package and AI tool in a live knowledge graph. Track coding agents (Claude Code, Codex, Cursor), token spend, MCP servers and processes. Impact analysis, safe cleanup, security checks, ask-your-machine AI. Local-first. macOS (Apple silicon + Intel) \u00b7 Windows & Linux x64/ARM64 preview",
             "url": "https://github.com/HMAKT99/Agasthy",
             "stars": 13,
-            "forks": 1,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "mindrails-backend",
-            "full_name": "yc-zhang/mindrails-backend",
-            "description": "A self-hosted agent platform for teams to choose their own models, connect tools, and put internal knowledge to work.",
-            "url": "https://github.com/yc-zhang/mindrails-backend",
-            "stars": 7,
             "forks": 1,
             "score": 30
         },
@@ -662,5 +640,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-11-28 20:41"
+    "timestamp": "2026-11-29 01:48"
 };
