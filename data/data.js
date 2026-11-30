@@ -7,19 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 3395,
-            "forks": 521,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "mobile-agent-testers",
-            "full_name": "pierridotite/mobile-agent-testers",
-            "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-            "url": "https://github.com/pierridotite/mobile-agent-testers",
-            "stars": 2805,
-            "forks": 293,
+            "stars": 3563,
+            "forks": 550,
             "score": 99
         },
         {
@@ -29,30 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "qianyiai/KuroCat",
             "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android) \u5f00\u6e903D\u684c\u9762\u6253\u5b57\u5c0f\u9ed1\u732b",
             "url": "https://github.com/qianyiai/KuroCat",
-            "stars": 2090,
-            "forks": 289,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Captae",
-            "full_name": "sol1560/Captae",
-            "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-            "url": "https://github.com/sol1560/Captae",
-            "stars": 1135,
-            "forks": 141,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "waifu2x-image-upscaler-windows",
-            "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
-            "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-            "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-            "stars": 1133,
-            "forks": 0,
+            "stars": 2101,
+            "forks": 293,
             "score": 99
         },
         {
@@ -62,8 +29,30 @@ const ALPHA_DATA_V2 = {
             "full_name": "clipy-recorder/clipy",
             "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
             "url": "https://github.com/clipy-recorder/clipy",
-            "stars": 1025,
-            "forks": 3553,
+            "stars": 1333,
+            "forks": 3880,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Captae",
+            "full_name": "sol1560/Captae",
+            "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+            "url": "https://github.com/sol1560/Captae",
+            "stars": 1188,
+            "forks": 149,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "waifu2x-image-upscaler-windows",
+            "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+            "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+            "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+            "stars": 1178,
+            "forks": 0,
             "score": 99
         },
         {
@@ -73,31 +62,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "open-goat/pequalnp-proofs",
             "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
             "url": "https://github.com/open-goat/pequalnp-proofs",
-            "stars": 339,
-            "forks": 4787,
+            "stars": 347,
+            "forks": 4855,
             "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "boring-marketing-skills",
-            "full_name": "boringmarketer/boring-marketing-skills",
-            "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-            "url": "https://github.com/boringmarketer/boring-marketing-skills",
-            "stars": 914,
-            "forks": 306,
-            "score": 96
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agentic-attack-detections",
-            "full_name": "ThreatDefence/agentic-attack-detections",
-            "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-            "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-            "stars": 841,
-            "forks": 179,
-            "score": 94
         },
         {
             "main_cat": "AI",
@@ -106,9 +73,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/safe-anything",
             "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
             "url": "https://github.com/erkamyaman/safe-anything",
-            "stars": 867,
-            "forks": 103,
-            "score": 93
+            "stars": 876,
+            "forks": 106,
+            "score": 95
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "agentic-attack-detections",
+            "full_name": "ThreatDefence/agentic-attack-detections",
+            "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+            "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+            "stars": 850,
+            "forks": 181,
+            "score": 90
         },
         {
             "main_cat": "AI",
@@ -117,20 +95,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "w01fb0ss/PiBot",
             "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
             "url": "https://github.com/w01fb0ss/PiBot",
-            "stars": 740,
-            "forks": 105,
-            "score": 82
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agent-sim",
-            "full_name": "Developing-Gamer/agent-sim",
-            "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
-            "url": "https://github.com/Developing-Gamer/agent-sim",
-            "stars": 643,
-            "forks": 65,
-            "score": 75
+            "stars": 743,
+            "forks": 106,
+            "score": 83
         },
         {
             "main_cat": "AI",
@@ -139,20 +106,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "hoangsvit/google-ai",
             "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
             "url": "https://github.com/hoangsvit/google-ai",
-            "stars": 646,
+            "stars": 647,
             "forks": 147,
             "score": 74
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "research-sources",
-            "full_name": "SamuelZ12/research-sources",
-            "description": "Lets AI agents read what web search misses on X, Reddit and more",
-            "url": "https://github.com/SamuelZ12/research-sources",
-            "stars": 496,
-            "forks": 22,
-            "score": 56
+            "name": "pokerwise-ai-trainer",
+            "full_name": "Clasponpierce/pokerwise-ai-trainer",
+            "description": "AI poker coach that reads your hand histories: why you lose from the small blind, leak reports in bb/100, and drills built from your own hands.",
+            "url": "https://github.com/Clasponpierce/pokerwise-ai-trainer",
+            "stars": 233,
+            "forks": 29,
+            "score": 73
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "agent-sim",
+            "full_name": "Developing-Gamer/agent-sim",
+            "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
+            "url": "https://github.com/Developing-Gamer/agent-sim",
+            "stars": 645,
+            "forks": 65,
+            "score": 71
         },
         {
             "main_cat": "AI",
@@ -161,7 +139,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "chuspeeism/xiaozao-os",
             "description": "\u5927\u5e08\u7684AI\u5c0f\u7076\u5b98\u7f51\uff1a\u6a21\u62df\u684c\u9762\u64cd\u4f5c\u7cfb\u7edf\u7684\u4e2a\u4eba\u4e3b\u9875",
             "url": "https://github.com/chuspeeism/xiaozao-os",
-            "stars": 372,
+            "stars": 375,
             "forks": 76,
             "score": 56
         },
@@ -172,8 +150,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "blotato/contentskills",
             "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
             "url": "https://github.com/blotato/contentskills",
-            "stars": 304,
-            "forks": 65,
+            "stars": 311,
+            "forks": 67,
+            "score": 56
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "research-sources",
+            "full_name": "SamuelZ12/research-sources",
+            "description": "Lets AI agents read what web search misses on X, Reddit and more",
+            "url": "https://github.com/SamuelZ12/research-sources",
+            "stars": 521,
+            "forks": 24,
             "score": 55
         },
         {
@@ -183,7 +172,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "fahniazz/claude-shorts-skills",
             "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
             "url": "https://github.com/fahniazz/claude-shorts-skills",
-            "stars": 410,
+            "stars": 416,
             "forks": 48,
             "score": 51
         },
@@ -194,9 +183,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "hovocope135-tech/DSH-projects",
             "description": "\u63a2\u7d22\u4eba\u4e0e AI \u7684\u6700\u4f73\u534f\u4f5c\u65b9\u5f0f \u00b7 Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
             "url": "https://github.com/hovocope135-tech/DSH-projects",
-            "stars": 566,
+            "stars": 570,
             "forks": 14,
             "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "caldrin-search-oss",
+            "full_name": "ankurmans/caldrin-search-oss",
+            "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+            "url": "https://github.com/ankurmans/caldrin-search-oss",
+            "stars": 234,
+            "forks": 8,
+            "score": 49
         },
         {
             "main_cat": "AI",
@@ -207,7 +207,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/tarqmamdouh/agent-theater",
             "stars": 318,
             "forks": 31,
-            "score": 50
+            "score": 48
         },
         {
             "main_cat": "AI",
@@ -217,8 +217,8 @@ const ALPHA_DATA_V2 = {
             "description": "\u57fa\u4e8e Wails 3 + React / TypeScript + live2d \u7684\u684c\u9762 AI \u4f19\u4f34\u5de5\u4f5c\u5ba4\uff0c\u652f\u6301\u81ea\u5b9a\u4e49\u80cc\u666f\uff0c\u7279\u6548\uff0c\u81ea\u5b9a\u4e49\u622a\u56fe",
             "url": "https://github.com/dijia9723/live2d-studio",
             "stars": 329,
-            "forks": 39,
-            "score": 46
+            "forks": 47,
+            "score": 47
         },
         {
             "main_cat": "AI",
@@ -227,19 +227,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "Cindyzhan1/domain-aware-product-research-skill",
             "description": "An open-source AI research partner for discovering hidden UX features, behaviours, and edge cases in unfamiliar domains.",
             "url": "https://github.com/Cindyzhan1/domain-aware-product-research-skill",
-            "stars": 299,
-            "forks": 31,
-            "score": 46
+            "stars": 318,
+            "forks": 33,
+            "score": 47
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "seedance-storyboard-generator-realman",
-            "full_name": "liangdabiao/seedance-storyboard-generator-realman",
-            "description": "\u771f\u4eba\u5b9e\u62cd\u8d28\u611fAI\u77ed\u5267\u5206\u955c\u751f\u6210\u5668 - Seedance Realman Storyboard Skill \u4e00\u4e2a\u5e2e\u4f60\u628a\u6545\u4e8b/\u5267\u672c\u53d8\u6210\u771f\u4eba\u5b9e\u62cd\u8d28\u611f AI \u89c6\u9891\u7684\u6280\u80fd\u5305\u3002  \u7b80\u5355\u8bf4\uff1a\u4f60\u7ed9\u5b83\u4e00\u4e2a\u6545\u4e8b\uff0c\u5b83\u5e2e\u4f60\u8d70\u5b8c\u4ece\u5267\u672c\u5230\u6210\u7247\u7684\u5168\u8fc7\u7a0b\uff0c\u800c\u4e14\u751f\u6210\u7684\u753b\u9762\u5c3d\u91cf\u50cf\u771f\u4eba\u62cd\u7684\u7535\u5f71\uff0c\u800c\u4e0d\u662f\u5361\u901a\u3001\u52a8\u753b\u6216\u5851\u6599\u611f\u7684\u6e38\u620f\u753b\u9762\u3002",
-            "url": "https://github.com/liangdabiao/seedance-storyboard-generator-realman",
-            "stars": 272,
-            "forks": 55,
+            "name": "aigc-paper-rewrite",
+            "full_name": "vanh83ec-sys/aigc-paper-rewrite",
+            "description": "\ud83d\udca5\ud83d\udca5\ud83d\udca5\u8bba\u6587AIGC\u68c0\u6d4b\u3001\u964dAIGC\u7387\u3001\u964dai\u7387\u3001\u964d\u4f4eai\u68c0\u6d4b\u7387\u3001\u964d\u77e5\u7f51ai\u3001\u964d\u7ef4\u666eai\u3001\u964d\u683c\u5b50\u8fbeai\u3001\u53bbai\u7387\u3001\u8bed\u4e49\u964d\u91cd\u4e0e\u8bba\u6587\u6da6\u8272\u5de5\u5177\u7ad9\u3002\u964d\u77e5\u7f51AI/\u7ef4\u666eAI/\u683c\u5b50\u8fbeAI\uff0c\u964d\u4f4e\u77e5\u7f51\u3001\u7ef4\u666e\u3001\u683c\u5b50\u8fbe\u5e73\u53f0\u7684AIGC\u68c0\u6d4b\u7387\uff1b\u53bbai\u5473\u513f\u3001\u514d\u8d39\u67e5ai\u7387\u3002",
+            "url": "https://github.com/vanh83ec-sys/aigc-paper-rewrite",
+            "stars": 279,
+            "forks": 0,
             "score": 45
         },
         {
@@ -249,7 +249,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "Johnson-Durui/ApexCluster",
             "description": "\u9762\u5411\u590d\u6742\u8f6f\u4ef6\u5de5\u7a0b\u4e0e\u4ea7\u54c1\u8bbe\u8ba1\u7684\u65d7\u8230\u7ea7\u8de8\u5382\u5546\u591a Agent \u96c6\u7fa4\uff1a\u67b6\u6784\u5c42\u76f4\u51fa PRD\u3001\u6280\u672f\u67b6\u6784\u4e0e\u4ea4\u4e92\u539f\u578b\uff08\u5b8c\u7f8e\u9002\u914d\u4ea7\u54c1\u7ecf\u7406\u4efb\u52a1\uff09\uff0c\u5b9e\u73b0\u5c42\u8de8\u5382\u4e92\u5ba1\u4e0e\u6c99\u7bb1\u5b9e\u8bc1\u4ea4\u4ed8 | Multi-vendor AI cluster: Architecture layer outputs PRDs & prototypes (built for PMs), Implementation ships Docker-verified code.",
             "url": "https://github.com/Johnson-Durui/ApexCluster",
-            "stars": 314,
+            "stars": 316,
             "forks": 15,
             "score": 44
         },
@@ -266,24 +266,13 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "aigc-paper-rewrite",
-            "full_name": "vanh83ec-sys/aigc-paper-rewrite",
-            "description": "\ud83d\udca5\ud83d\udca5\ud83d\udca5\u8bba\u6587AIGC\u68c0\u6d4b\u3001\u964dAIGC\u7387\u3001\u964dai\u7387\u3001\u964d\u4f4eai\u68c0\u6d4b\u7387\u3001\u964d\u77e5\u7f51ai\u3001\u964d\u7ef4\u666eai\u3001\u964d\u683c\u5b50\u8fbeai\u3001\u53bbai\u7387\u3001\u8bed\u4e49\u964d\u91cd\u4e0e\u8bba\u6587\u6da6\u8272\u5de5\u5177\u7ad9\u3002\u964d\u77e5\u7f51AI/\u7ef4\u666eAI/\u683c\u5b50\u8fbeAI\uff0c\u964d\u4f4e\u77e5\u7f51\u3001\u7ef4\u666e\u3001\u683c\u5b50\u8fbe\u5e73\u53f0\u7684AIGC\u68c0\u6d4b\u7387\uff1b\u53bbai\u5473\u513f\u3001\u514d\u8d39\u67e5ai\u7387\u3002",
-            "url": "https://github.com/vanh83ec-sys/aigc-paper-rewrite",
-            "stars": 269,
-            "forks": 0,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "flyx",
             "full_name": "enwove/flyx",
             "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
             "url": "https://github.com/enwove/flyx",
-            "stars": 160,
-            "forks": 23,
+            "stars": 167,
+            "forks": 25,
             "score": 44
         },
         {
@@ -293,8 +282,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "jianghao-jianghao-jianghao/newHoldem",
             "description": "Velvet Hold'em \u2014 Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GTO/CFR solver, Bayesian opponent profiling & AI hand review | \u5f00\u6e90 3D \u5fb7\u5dde\u6251\u514b\u79c1\u4eba\u724c\u5ba4\uff08\u514d GPU \u00b7 GTO \u63a8\u6f14 \u00b7 \u8d1d\u53f6\u65af\u5bf9\u624b\u753b\u50cf \u00b7 \u5b9e\u65f6\u590d\u76d8\uff09",
             "url": "https://github.com/jianghao-jianghao-jianghao/newHoldem",
-            "stars": 276,
+            "stars": 285,
             "forks": 9,
+            "score": 43
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "ai-software-factory",
+            "full_name": "piomin/ai-software-factory",
+            "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
+            "url": "https://github.com/piomin/ai-software-factory",
+            "stars": 228,
+            "forks": 40,
             "score": 43
         },
         {
@@ -309,17 +309,6 @@ const ALPHA_DATA_V2 = {
             "score": 42
         },
         {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "nihongo",
-            "full_name": "AnIT012/nihongo",
-            "description": "AI\u306e\u51fa\u529b\u3078\u306e\u624b\u76f4\u3057\u3092\u6e1b\u3089\u3059\u65e5\u672c\u8a9e\u30ac\u30fc\u30c9\u3002\u904e\u5270\u306a\u656c\u8a9e\u3084\u610f\u5473\u306e\u30ba\u30ec\u3092\u9632\u304e\u3001\u81ea\u5206\u306e\u66f8\u304d\u65b9\u3092\u6b8b\u305b\u308b\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u30b9\u30ad\u30eb\u3002ChatGPT / Claude / Claude Code / Cursor \u5bfe\u5fdc\u3002",
-            "url": "https://github.com/AnIT012/nihongo",
-            "stars": 333,
-            "forks": 12,
-            "score": 41
-        },
-        {
             "main_cat": "DePIN",
             "sub_cat": null,
             "name": "Crypto-Miner-Silent",
@@ -332,14 +321,25 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
+            "sub_cat": null,
+            "name": "holospot",
+            "full_name": "dmitrykurash/holospot",
+            "description": "The holographic materials of holo.spot for your own three.js scenes, made to be handed to an AI agent",
+            "url": "https://github.com/dmitrykurash/holospot",
+            "stars": 241,
+            "forks": 21,
+            "score": 40
+        },
+        {
+            "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "inference-optimization-playbook",
             "full_name": "alesha-pro/inference-optimization-playbook",
             "description": "97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): what worked, what failed and why. A playbook for people and a ready skill for coding agents.",
             "url": "https://github.com/alesha-pro/inference-optimization-playbook",
-            "stars": 129,
-            "forks": 24,
-            "score": 40
+            "stars": 131,
+            "forks": 25,
+            "score": 39
         },
         {
             "main_cat": "AI",
@@ -359,31 +359,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "system1970/opencode-antigravity-acp",
             "description": "Use your Antigravity subscription models in OpenCode via the official agy acp protocol, with Code Mode, MCP tools, skills, AGENTS.md, and cross-model context handoff.",
             "url": "https://github.com/system1970/opencode-antigravity-acp",
-            "stars": 40,
+            "stars": 41,
             "forks": 9,
-            "score": 33
+            "score": 32
         },
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "Agasthy",
-            "full_name": "HMAKT99/Agasthy",
-            "description": "One intelligence layer for your dev machine: every repo, runtime, package and AI tool in a live knowledge graph. Track coding agents (Claude Code, Codex, Cursor), token spend, MCP servers and processes. Impact analysis, safe cleanup, security checks, ask-your-machine AI. Local-first. macOS (Apple silicon + Intel) \u00b7 Windows & Linux x64/ARM64 preview",
-            "url": "https://github.com/HMAKT99/Agasthy",
-            "stars": 14,
-            "forks": 1,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "bet-builder",
-            "full_name": "jjliu2008/bet-builder",
-            "description": "Bet builder for crypto prediction markets: cheapest route across Gemini Predictions + Kalshi, Deribit-implied fair value, stale-quote flags",
-            "url": "https://github.com/jjliu2008/bet-builder",
-            "stars": 0,
+            "name": "maktabah-knowledge-base",
+            "full_name": "warifmust/maktabah-knowledge-base",
+            "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
+            "url": "https://github.com/warifmust/maktabah-knowledge-base",
+            "stars": 9,
             "forks": 0,
-            "score": 30
+            "score": 31
         },
         {
             "main_cat": "AI",
@@ -415,28 +404,6 @@ const ALPHA_DATA_V2 = {
             "description": "Ergo Sigma v6 (treeVersion=3) tokenized YES/NO pari-mutuel prediction market & anti-herding commit-reveal blind betting pool",
             "url": "https://github.com/a-shannon/ergo-prediction-market",
             "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "on-the-house",
-            "full_name": "MuckyH20/on-the-house",
-            "description": "Free if your team wins, without the shop betting the register: each sale's refund is hedged on Gemini prediction markets and paid out on Solana. UBC 2026.",
-            "url": "https://github.com/MuckyH20/on-the-house",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "smaj-payguard",
-            "full_name": "SMAJORG/smaj-payguard",
-            "description": "SMAJ PayGuard \u2014 Verified stablecoin payments, invoice management and smart-contract escrow on QDay Aevum Testnet. Built for Aevum Builder Challenge 2026.",
-            "url": "https://github.com/SMAJORG/smaj-payguard",
-            "stars": 1,
             "forks": 0,
             "score": 30
         },
@@ -487,17 +454,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Stablecoin Infrastructure",
             "sub_cat": null,
-            "name": "aevum-checkout",
-            "full_name": "DimasFrR/aevum-checkout",
-            "description": "Aevum Checkout \u2014 simple stablecoin payment checkout on Aevum testnet (tUSD8)",
-            "url": "https://github.com/DimasFrR/aevum-checkout",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
             "name": "aevum-pay",
             "full_name": "Tiannuryadins/aevum-pay",
             "description": "AevumPay \u2014 tUSD8 invoice escrow for stablecoin payments on Aevum testnet (Aevum Builder Challenge #1 entry).",
@@ -513,6 +469,17 @@ const ALPHA_DATA_V2 = {
             "full_name": "orja12/paidonchain",
             "description": "Verify stablecoin (USDC) payments on-chain. Open-source library + hosted API. No Stripe, no custody.",
             "url": "https://github.com/orja12/paidonchain",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "agentpay",
+            "full_name": "andiPangeranm142/agentpay",
+            "description": "AgentPay \u2014 autonomous stablecoin bill payments on Aevum testnet (Aevum Builder Challenge #1, Native AI Assistants)",
+            "url": "https://github.com/andiPangeranm142/agentpay",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -537,17 +504,6 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/Wapreye/PAYZATI",
             "stars": 1,
             "forks": 1,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "token-launch-radar",
-            "full_name": "jackdems/token-launch-radar",
-            "description": "Ranks pre-token protocols by a valuation calibrated on the same snapshot's live tokens, with the fit's cross-validated error stated. Built by an AI agent for make.fun's token launch radar bounty, $1,325 in USDC.",
-            "url": "https://github.com/jackdems/token-launch-radar",
-            "stars": 1,
-            "forks": 0,
             "score": 30
         },
         {
@@ -586,17 +542,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "dex-swap-invoker",
-            "full_name": "enesanz/dex-swap-invoker",
-            "description": "A native Solana on-chain program for executing direct and multi-hop token swaps across multiple DEX protocols through Cross-Program Invocations (CPI).",
-            "url": "https://github.com/enesanz/dex-swap-invoker",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "covenant",
             "full_name": "Sharon-dev-create/covenant",
             "description": "Covenant is an autonomous cross-chain liquidity backstop protocol that allows users to secure pre-committed credit against assets held on another blockchain.",
@@ -617,12 +562,23 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
-            "main_cat": "Cross-chain / Interoperability",
-            "sub_cat": null,
-            "name": "crosstool-proverif-tamarin",
-            "full_name": "mienotakehiko/crosstool-proverif-tamarin",
-            "description": "Cross-tool verification of iterative cryptographic protocols.",
-            "url": "https://github.com/mienotakehiko/crosstool-proverif-tamarin",
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "mcp-firewall",
+            "full_name": "Chiranthan-ganig-m/mcp-firewall",
+            "description": "Zero-trust JSON-RPC security proxy for Model Context Protocol (MCP) featuring cross-tool taint tracking, PII redaction, and human-in-the-loop approval gates.",
+            "url": "https://github.com/Chiranthan-ganig-m/mcp-firewall",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "AITOOLS-contracts",
+            "full_name": "ARBORNUX/AITOOLS-contracts",
+            "description": "Cross-repo contracts: Gateway-Runtime proto, Connector protocol, OpenAPI, and manifest schema",
+            "url": "https://github.com/ARBORNUX/AITOOLS-contracts",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -651,5 +607,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-11-29 18:26"
+    "timestamp": "2026-11-30 01:00"
 };
