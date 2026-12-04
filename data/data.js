@@ -2,24 +2,24 @@ const ALPHA_DATA_V2 = {
     "projects": [
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "opengame",
-            "full_name": "nexu-io/opengame",
-            "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-            "url": "https://github.com/nexu-io/opengame",
-            "stars": 5178,
-            "forks": 783,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": "AI Agents",
             "name": "forma",
             "full_name": "wrong-nebula/forma",
             "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
             "url": "https://github.com/wrong-nebula/forma",
-            "stars": 3511,
-            "forks": 285,
+            "stars": 6201,
+            "forks": 500,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "opengame",
+            "full_name": "nexu-io/opengame",
+            "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+            "url": "https://github.com/nexu-io/opengame",
+            "stars": 5336,
+            "forks": 811,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "qianyiai/KuroCat",
             "description": "KuroCat (\u552f\u4e00\u5b98\u7f51 kurocat.org) \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android)",
             "url": "https://github.com/qianyiai/KuroCat",
-            "stars": 2637,
-            "forks": 363,
+            "stars": 2669,
+            "forks": 370,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "clipy-recorder/clipy",
             "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
             "url": "https://github.com/clipy-recorder/clipy",
-            "stars": 1905,
-            "forks": 4279,
+            "stars": 1926,
+            "forks": 4283,
             "score": 99
         },
         {
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sol1560/Captae",
             "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
             "url": "https://github.com/sol1560/Captae",
-            "stars": 1820,
-            "forks": 229,
+            "stars": 1853,
+            "forks": 230,
             "score": 99
         },
         {
@@ -62,8 +62,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "paipiange/uncensored-nsfw-ai-zh",
             "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
             "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-            "stars": 1049,
-            "forks": 222,
+            "stars": 1161,
+            "forks": 241,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "g1-multiline-research",
+            "full_name": "RX-003/g1-multiline-research",
+            "description": "Google One \u591a\u5546\u54c1\u8ba2\u9605\u94fe\u8def\u590d\u73b0\u7b14\u8bb0\uff1aAI \u53ef\u6267\u884c\u624b\u518c + \u8e29\u5751\u6e05\u5355",
+            "url": "https://github.com/RX-003/g1-multiline-research",
+            "stars": 555,
+            "forks": 302,
             "score": 99
         },
         {
@@ -73,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "open-goat/pequalnp-proofs",
             "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
             "url": "https://github.com/open-goat/pequalnp-proofs",
-            "stars": 381,
-            "forks": 5233,
+            "stars": 385,
+            "forks": 5275,
             "score": 99
         },
         {
@@ -84,20 +95,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "BarrierPupa58/Upscayl",
             "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4\u00d7 (or 16\u00d7) offline with no watermarks and no uploads. Installer and portable build.",
             "url": "https://github.com/BarrierPupa58/Upscayl",
-            "stars": 214,
+            "stars": 213,
             "forks": 153,
             "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agentic-attack-detections",
-            "full_name": "ThreatDefence/agentic-attack-detections",
-            "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-            "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-            "stars": 1137,
-            "forks": 243,
-            "score": 95
         },
         {
             "main_cat": "AI",
@@ -106,20 +106,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/safe-anything",
             "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
             "url": "https://github.com/erkamyaman/safe-anything",
-            "stars": 984,
-            "forks": 126,
-            "score": 87
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "PiBot",
-            "full_name": "w01fb0ss/PiBot",
-            "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
-            "url": "https://github.com/w01fb0ss/PiBot",
-            "stars": 821,
-            "forks": 121,
-            "score": 73
+            "stars": 993,
+            "forks": 127,
+            "score": 83
         },
         {
             "main_cat": "AI",
@@ -128,20 +117,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "mocasus/unprompted",
             "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
             "url": "https://github.com/mocasus/unprompted",
-            "stars": 553,
-            "forks": 9,
-            "score": 72
+            "stars": 624,
+            "forks": 18,
+            "score": 79
         },
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agent-sim",
-            "full_name": "Developing-Gamer/agent-sim",
-            "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
-            "url": "https://github.com/Developing-Gamer/agent-sim",
-            "stars": 686,
-            "forks": 67,
-            "score": 64
+            "sub_cat": "AI General",
+            "name": "PiBot",
+            "full_name": "w01fb0ss/PiBot",
+            "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+            "url": "https://github.com/w01fb0ss/PiBot",
+            "stars": 840,
+            "forks": 124,
+            "score": 71
         },
         {
             "main_cat": "AI",
@@ -150,31 +139,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "blotato/contentskills",
             "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
             "url": "https://github.com/blotato/contentskills",
-            "stars": 461,
-            "forks": 122,
-            "score": 63
+            "stars": 489,
+            "forks": 125,
+            "score": 62
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "research-sources",
-            "full_name": "SamuelZ12/research-sources",
-            "description": "Lets AI agents read what web search misses on X, Reddit and more",
-            "url": "https://github.com/SamuelZ12/research-sources",
-            "stars": 734,
-            "forks": 41,
-            "score": 59
-        },
-        {
-            "main_cat": "DePIN",
-            "sub_cat": null,
-            "name": "Crypto-Miner-Silent",
-            "full_name": "bjekuipers2004/Crypto-Miner-Silent",
-            "description": "Configurable CPU/GPU mining engine with multi-algorithm support and smart resource controls. Build cross-platform miners with live performance monitoring, persistent sessions, thermal throttling, scheduling, and hashrate tuning for transparent, authorized operation.",
-            "url": "https://github.com/bjekuipers2004/Crypto-Miner-Silent",
-            "stars": 446,
-            "forks": 81,
-            "score": 54
+            "name": "agent-sim",
+            "full_name": "Developing-Gamer/agent-sim",
+            "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+            "url": "https://github.com/Developing-Gamer/agent-sim",
+            "stars": 687,
+            "forks": 67,
+            "score": 61
         },
         {
             "main_cat": "AI",
@@ -185,7 +163,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/nileshgroup1991/izotope-nectar-4",
             "stars": 334,
             "forks": 0,
-            "score": 53
+            "score": 50
         },
         {
             "main_cat": "AI",
@@ -196,7 +174,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/webstudiocode9/pika-art-pro",
             "stars": 332,
             "forks": 0,
-            "score": 53
+            "score": 50
         },
         {
             "main_cat": "AI",
@@ -207,51 +185,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/walkerjoko/lovo-ai-pro-2026",
             "stars": 331,
             "forks": 0,
-            "score": 53
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "freepik-ai-pro-2026",
-            "full_name": "riverstudio29/freepik-ai-pro-2026",
-            "description": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace.",
-            "url": "https://github.com/riverstudio29/freepik-ai-pro-2026",
-            "stars": 330,
-            "forks": 0,
-            "score": 53
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "topaz-video-ai-5",
-            "full_name": "Rituwijaya/topaz-video-ai-5",
-            "description": "Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K, removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.",
-            "url": "https://github.com/Rituwijaya/topaz-video-ai-5",
-            "stars": 330,
-            "forks": 0,
-            "score": 53
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "haiper-ai-pro",
-            "full_name": "sidorov67/haiper-ai-pro",
-            "description": "Haiper AI Pro for Windows 10/11. Generates short AI video clips from text prompts and still images, letting creators storyboard scenes, animate concepts and export clips for social posts or client previews.",
-            "url": "https://github.com/sidorov67/haiper-ai-pro",
-            "stars": 329,
-            "forks": 0,
-            "score": 53
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "genmo-ai-pro",
-            "full_name": "VaibhavErdogan/genmo-ai-pro",
-            "description": "Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts or still images, letting creators prototype scenes, storyboards and social media content quickly.",
-            "url": "https://github.com/VaibhavErdogan/genmo-ai-pro",
-            "stars": 328,
-            "forks": 0,
-            "score": 53
+            "score": 50
         },
         {
             "main_cat": "AI",
@@ -278,11 +212,55 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
+            "name": "freepik-ai-pro-2026",
+            "full_name": "riverstudio29/freepik-ai-pro-2026",
+            "description": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace.",
+            "url": "https://github.com/riverstudio29/freepik-ai-pro-2026",
+            "stars": 330,
+            "forks": 0,
+            "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "topaz-video-ai-5",
+            "full_name": "Rituwijaya/topaz-video-ai-5",
+            "description": "Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K, removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.",
+            "url": "https://github.com/Rituwijaya/topaz-video-ai-5",
+            "stars": 330,
+            "forks": 0,
+            "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
             "name": "fakeyou-pro",
             "full_name": "YashRamirez/fakeyou-pro",
             "description": "Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voices and languages.",
             "url": "https://github.com/YashRamirez/fakeyou-pro",
             "stars": 330,
+            "forks": 0,
+            "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "haiper-ai-pro",
+            "full_name": "sidorov67/haiper-ai-pro",
+            "description": "Haiper AI Pro for Windows 10/11. Generates short AI video clips from text prompts and still images, letting creators storyboard scenes, animate concepts and export clips for social posts or client previews.",
+            "url": "https://github.com/sidorov67/haiper-ai-pro",
+            "stars": 329,
+            "forks": 0,
+            "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "genmo-ai-pro",
+            "full_name": "VaibhavErdogan/genmo-ai-pro",
+            "description": "Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts or still images, letting creators prototype scenes, storyboards and social media content quickly.",
+            "url": "https://github.com/VaibhavErdogan/genmo-ai-pro",
+            "stars": 328,
             "forks": 0,
             "score": 50
         },
@@ -304,9 +282,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "ankurmans/caldrin-search-oss",
             "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
             "url": "https://github.com/ankurmans/caldrin-search-oss",
-            "stars": 388,
-            "forks": 12,
+            "stars": 417,
+            "forks": 13,
             "score": 49
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI Agents",
+            "name": "gameautoresearch.github.io",
+            "full_name": "gameautoresearch/gameautoresearch.github.io",
+            "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+            "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+            "stars": 411,
+            "forks": 27,
+            "score": 47
         },
         {
             "main_cat": "AI",
@@ -317,7 +306,18 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/PoojaCruz/topaz-studio",
             "stars": 332,
             "forks": 0,
-            "score": 46
+            "score": 45
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "adobe-firefly",
+            "full_name": "orlovchinedu/adobe-firefly",
+            "description": "Adobe Firefly: generative AI image creation tool for Windows 10/11, with text-to-image generation, generative fill, text effects and vector recoloring for marketing and social media design teams.",
+            "url": "https://github.com/orlovchinedu/adobe-firefly",
+            "stars": 329,
+            "forks": 0,
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -326,31 +326,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "enwove/flyx",
             "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
             "url": "https://github.com/enwove/flyx",
-            "stars": 234,
+            "stars": 235,
             "forks": 33,
-            "score": 44
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "newHoldem",
-            "full_name": "jianghao-jianghao-jianghao/newHoldem",
-            "description": "Velvet Hold'em \u2014 Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GTO/CFR solver, Bayesian opponent profiling & AI hand review | \u5f00\u6e90 3D \u5fb7\u5dde\u6251\u514b\u79c1\u4eba\u724c\u5ba4\uff08\u514d GPU \u00b7 GTO \u63a8\u6f14 \u00b7 \u8d1d\u53f6\u65af\u5bf9\u624b\u753b\u50cf \u00b7 \u5b9e\u65f6\u590d\u76d8\uff09",
-            "url": "https://github.com/jianghao-jianghao-jianghao/newHoldem",
-            "stars": 366,
-            "forks": 12,
-            "score": 42
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "inference-optimization-playbook",
-            "full_name": "alesha-pro/inference-optimization-playbook",
-            "description": "97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): what worked, what failed and why. A playbook for people and a ready skill for coding agents.",
-            "url": "https://github.com/alesha-pro/inference-optimization-playbook",
-            "stars": 148,
-            "forks": 26,
-            "score": 38
+            "score": 43
         },
         {
             "main_cat": "AI",
@@ -359,20 +337,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "dsolobalani-bot/coregold-usdt-vcc-open-weight-models-cloud-gpu-billing-guide",
             "description": "With open-weight AI models surging in November 2026\u2014including Ant Group's November 23 release of LingSante medical models\u2014teams spinning up multi-GPU cloud servers need predictable, capped payment rails for hourly compute billing.",
             "url": "https://github.com/dsolobalani-bot/coregold-usdt-vcc-open-weight-models-cloud-gpu-billing-guide",
-            "stars": 107,
+            "stars": 110,
             "forks": 0,
             "score": 34
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "coregold-usdt-vcc-ai-transparency-card-hygiene-guide",
-            "full_name": "lisaebay94-svg/coregold-usdt-vcc-ai-transparency-card-hygiene-guide",
-            "description": "Inspired by November 2026 focus on AI transparency and traceability, this guide covers practical card-hygiene knowledge\u2014TRC20 checks, credential safety, and wallet OTP steps\u2014with a CoreGold tutorial.",
-            "url": "https://github.com/lisaebay94-svg/coregold-usdt-vcc-ai-transparency-card-hygiene-guide",
-            "stars": 113,
-            "forks": 0,
-            "score": 33
         },
         {
             "main_cat": "AI",
@@ -381,9 +348,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "ayushcmd/AyushLM",
             "description": "AyushLM is a personal AI platform for Ayush Raj, built with verified knowledge, ai models Inference, and Cloudflare infrastructure.",
             "url": "https://github.com/ayushcmd/AyushLM",
-            "stars": 59,
+            "stars": 61,
             "forks": 0,
             "score": 32
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "maktabah-knowledge-base",
+            "full_name": "warifmust/maktabah-knowledge-base",
+            "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
+            "url": "https://github.com/warifmust/maktabah-knowledge-base",
+            "stars": 10,
+            "forks": 0,
+            "score": 30
         },
         {
             "main_cat": "AI",
@@ -443,10 +421,32 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Prediction Markets",
             "sub_cat": null,
+            "name": "edge-desk",
+            "full_name": "vanshwadhwa24/edge-desk",
+            "description": "Trade-cost and bet-sizing desk for Solana prediction markets (Jupiter API). Live: https://edge-desk.vanshreads.workers.dev",
+            "url": "https://github.com/vanshwadhwa24/edge-desk",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Prediction Markets",
+            "sub_cat": null,
             "name": "duga",
             "full_name": "profit44/duga",
             "description": "Duga: bilingual (ID/EN) mobile-first prediction markets & friend bet rooms on the Solana pm-AMM (devnet demo, burner wallets)",
             "url": "https://github.com/profit44/duga",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Prediction Markets",
+            "sub_cat": null,
+            "name": "bands",
+            "full_name": "udaysehgal/bands",
+            "description": "Range prediction markets on Solana: bet on the band SOL closes in, with up to 3x leverage (PREDICT pm-AMM, devnet)",
+            "url": "https://github.com/udaysehgal/bands",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -458,17 +458,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "SKorhacker/imo",
             "description": "in my opinion , Turn every match, market move or crazy bet between friends into an onchain prediction game on Solana. Create a prediction in seconds, invite your crew, and let the blockchain settle who was right. No disputes, instant payouts.",
             "url": "https://github.com/SKorhacker/imo",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "football-intelligence-ai",
-            "full_name": "davidlesion05-dev/football-intelligence-ai",
-            "description": "Ultra-Safety Football Prediction & Betting Analytics Platform. AI-powered match analysis, high-confidence market selection, probability modelling, risk assessment, and a target of 6\u201310 carefully qualified picks per day",
-            "url": "https://github.com/davidlesion05-dev/football-intelligence-ai",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -518,6 +507,17 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "CryptoZach",
+            "full_name": "CryptoZach/CryptoZach",
+            "description": "Research on tokenized payments, stablecoin regulation, and AI fleet infrastructure.",
+            "url": "https://github.com/CryptoZach/CryptoZach",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
             "main_cat": "Stablecoin Infrastructure",
             "sub_cat": null,
             "name": "aevumpay",
@@ -546,17 +546,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "trilltino/alfrd-solana-kit",
             "description": "TypeScript starter for stablecoin payments on Solana devnet with Solana Developer Platform",
             "url": "https://github.com/trilltino/alfrd-solana-kit",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "agentpay",
-            "full_name": "andiPangeranm142/agentpay",
-            "description": "AgentPay \u2014 autonomous stablecoin bill payments on Aevum testnet (Aevum Builder Challenge #1, Native AI Assistants)",
-            "url": "https://github.com/andiPangeranm142/agentpay",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -619,17 +608,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "allswap-crosschain-protocol",
-            "full_name": "alive-worker/allswap-crosschain-protocol",
-            "description": "Non-custodial cross-chain crypto swap protocol across 46+ blockchains. Official: https://allswap.io",
-            "url": "https://github.com/alive-worker/allswap-crosschain-protocol",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "moona-integrations",
             "full_name": "moona-1-dev/moona-integrations",
             "description": "Official MOONA protocol integration documentation, contract ABIs, deployment registries and cross-chain execution examples.",
@@ -645,17 +623,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "Sharon-dev-create/covenant",
             "description": "Covenant is an autonomous cross-chain liquidity backstop protocol that allows users to secure pre-committed credit against assets held on another blockchain.",
             "url": "https://github.com/Sharon-dev-create/covenant",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "lockstep",
-            "full_name": "hridambasu/lockstep",
-            "description": "Rust-based rollup protocol with Solidity contracts and TypeScript services, featuring preconfirmations, slashing, parallel execution, TEE attestations, ZK confidential transfers, and cross-chain settlement.",
-            "url": "https://github.com/hridambasu/lockstep",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -685,18 +652,18 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
-            "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+            "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.04309v1"
+            "url": "http://arxiv.org/abs/2612.06234v1"
         },
         {
-            "title": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
+            "title": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.04147v1"
+            "url": "http://arxiv.org/abs/2612.06198v1"
         },
         {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
@@ -706,5 +673,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-03 15:29"
+    "timestamp": "2026-12-04 08:49"
 };
