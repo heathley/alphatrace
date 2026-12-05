@@ -7,8 +7,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "wrong-nebula/forma",
             "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
             "url": "https://github.com/wrong-nebula/forma",
-            "stars": 7238,
-            "forks": 593,
+            "stars": 7724,
+            "forks": 630,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "llm.asm",
+            "full_name": "alesha-pro/llm.asm",
+            "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+            "url": "https://github.com/alesha-pro/llm.asm",
+            "stars": 5834,
+            "forks": 867,
             "score": 99
         },
         {
@@ -18,19 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 5427,
-            "forks": 833,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "KuroCat",
-            "full_name": "qianyiai/KuroCat",
-            "description": "KuroCat (\u552f\u4e00\u5b98\u7f51 kurocat.org) \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android)",
-            "url": "https://github.com/qianyiai/KuroCat",
-            "stars": 2694,
-            "forks": 374,
+            "stars": 5460,
+            "forks": 841,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "clipy-recorder/clipy",
             "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
             "url": "https://github.com/clipy-recorder/clipy",
-            "stars": 1948,
-            "forks": 4291,
+            "stars": 1959,
+            "forks": 4294,
             "score": 99
         },
         {
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sol1560/Captae",
             "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
             "url": "https://github.com/sol1560/Captae",
-            "stars": 1909,
-            "forks": 239,
+            "stars": 1922,
+            "forks": 240,
             "score": 99
         },
         {
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "paipiange/uncensored-nsfw-ai-zh",
             "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
             "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-            "stars": 1206,
-            "forks": 248,
+            "stars": 1214,
+            "forks": 249,
             "score": 99
         },
         {
@@ -73,8 +73,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sarvarbekabdupattoyev/dictator-win",
             "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
             "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-            "stars": 750,
-            "forks": 3,
+            "stars": 751,
+            "forks": 4,
             "score": 99
         },
         {
@@ -84,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "seeARMS/keystone",
             "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
             "url": "https://github.com/seeARMS/keystone",
-            "stars": 454,
-            "forks": 61,
+            "stars": 624,
+            "forks": 79,
             "score": 99
         },
         {
@@ -95,8 +95,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "open-goat/pequalnp-proofs",
             "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
             "url": "https://github.com/open-goat/pequalnp-proofs",
-            "stars": 385,
-            "forks": 5285,
+            "stars": 387,
+            "forks": 5287,
             "score": 99
         },
         {
@@ -117,8 +117,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/safe-anything",
             "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
             "url": "https://github.com/erkamyaman/safe-anything",
-            "stars": 1002,
-            "forks": 127,
+            "stars": 1006,
+            "forks": 129,
             "score": 80
         },
         {
@@ -128,20 +128,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "mocasus/unprompted",
             "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
             "url": "https://github.com/mocasus/unprompted",
-            "stars": 641,
-            "forks": 18,
-            "score": 74
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "PiBot",
-            "full_name": "w01fb0ss/PiBot",
-            "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
-            "url": "https://github.com/w01fb0ss/PiBot",
-            "stars": 846,
-            "forks": 124,
-            "score": 71
+            "stars": 650,
+            "forks": 19,
+            "score": 75
         },
         {
             "main_cat": "AI",
@@ -150,31 +139,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/wechat-notify-agent",
             "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
             "url": "https://github.com/xuliang2024/wechat-notify-agent",
-            "stars": 354,
-            "forks": 47,
-            "score": 68
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agent-sim",
-            "full_name": "Developing-Gamer/agent-sim",
-            "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
-            "url": "https://github.com/Developing-Gamer/agent-sim",
-            "stars": 687,
-            "forks": 67,
-            "score": 61
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "contentskills",
-            "full_name": "blotato/contentskills",
-            "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
-            "url": "https://github.com/blotato/contentskills",
-            "stars": 491,
-            "forks": 128,
-            "score": 61
+            "stars": 413,
+            "forks": 52,
+            "score": 74
         },
         {
             "main_cat": "AI",
@@ -183,8 +150,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "ankurmans/caldrin-search-oss",
             "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
             "url": "https://github.com/ankurmans/caldrin-search-oss",
-            "stars": 432,
-            "forks": 13,
+            "stars": 442,
+            "forks": 14,
             "score": 50
         },
         {
@@ -194,8 +161,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "gameautoresearch/gameautoresearch.github.io",
             "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
             "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
-            "stars": 442,
-            "forks": 27,
+            "stars": 450,
+            "forks": 28,
             "score": 48
         },
         {
@@ -234,10 +201,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "pictory-ai-pro",
-            "full_name": "ronalde2781/pictory-ai-pro",
-            "description": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
-            "url": "https://github.com/ronalde2781/pictory-ai-pro",
+            "name": "typecast-ai-pro",
+            "full_name": "manuelsolutions/typecast-ai-pro",
+            "description": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
+            "url": "https://github.com/manuelsolutions/typecast-ai-pro",
             "stars": 330,
             "forks": 0,
             "score": 48
@@ -245,10 +212,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "typecast-ai-pro",
-            "full_name": "manuelsolutions/typecast-ai-pro",
-            "description": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
-            "url": "https://github.com/manuelsolutions/typecast-ai-pro",
+            "name": "pictory-ai-pro",
+            "full_name": "ronalde2781/pictory-ai-pro",
+            "description": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
+            "url": "https://github.com/ronalde2781/pictory-ai-pro",
             "stars": 330,
             "forks": 0,
             "score": 48
@@ -311,13 +278,46 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
+            "name": "genmo-ai-pro",
+            "full_name": "roy4794/genmo-ai-pro",
+            "description": "Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts or still images, letting creators prototype scenes, storyboards and social media content quickly.",
+            "url": "https://github.com/roy4794/genmo-ai-pro",
+            "stars": 328,
+            "forks": 0,
+            "score": 48
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "invideo-ai-pro",
+            "full_name": "serkanstewart/invideo-ai-pro",
+            "description": "Invideo AI Pro for Windows 10/11. Generates narrated videos from text prompts by assembling stock clips, voiceovers and captions, so you can produce social ads and explainers without editing footage by hand.",
+            "url": "https://github.com/serkanstewart/invideo-ai-pro",
+            "stars": 328,
+            "forks": 0,
+            "score": 48
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
             "name": "topaz-studio",
             "full_name": "PoojaCruz/topaz-studio",
             "description": "Topaz Studio: AI-powered photo and image editor for Windows 10/11, with layered effect stacks, brush-based selective adjustments, presets and masking tools for photography retouching and print workflows.",
             "url": "https://github.com/PoojaCruz/topaz-studio",
             "stars": 332,
             "forks": 0,
-            "score": 45
+            "score": 43
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "nvidia-omniverse-create",
+            "full_name": "north-cli55/nvidia-omniverse-create",
+            "description": "Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assisted extension building for 3D artists and designers.",
+            "url": "https://github.com/north-cli55/nvidia-omniverse-create",
+            "stars": 328,
+            "forks": 0,
+            "score": 43
         },
         {
             "main_cat": "AI",
@@ -326,7 +326,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "enwove/flyx",
             "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
             "url": "https://github.com/enwove/flyx",
-            "stars": 238,
+            "stars": 240,
             "forks": 33,
             "score": 43
         },
@@ -340,6 +340,17 @@ const ALPHA_DATA_V2 = {
             "stars": 114,
             "forks": 0,
             "score": 34
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+            "full_name": "danielarum740-lab/coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+            "description": "With Magnitude running a 66B model on a single 24GB GPU via SSD offloading (Nov 26) alongside lightweight releases like Ling-3.2-air, builders combining local open models with on-demand cloud flagships save money using pay-as-you-go CoreGold cards.  Markdown",
+            "url": "https://github.com/danielarum740-lab/coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+            "stars": 70,
+            "forks": 0,
+            "score": 33
         },
         {
             "main_cat": "AI",
@@ -485,6 +496,17 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "aevumpay",
+            "full_name": "Nifemi0/aevumpay",
+            "description": "AevumPay \u2014 stablecoin payment app on QDay Aevum testnet (tUSD8): username payments + storefront + gasless",
+            "url": "https://github.com/Nifemi0/aevumpay",
+            "stars": 1,
+            "forks": 0,
+            "score": 30
+        },
+        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "aevum-pay",
@@ -542,17 +564,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Stablecoin Infrastructure",
             "sub_cat": null,
-            "name": "aevumpay",
-            "full_name": "Nifemi0/aevumpay",
-            "description": "AevumPay \u2014 stablecoin payment app on QDay Aevum testnet (tUSD8): username payments + storefront + gasless",
-            "url": "https://github.com/Nifemi0/aevumpay",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
             "name": "aevum-invoicepay",
             "full_name": "garrs27/aevum-invoicepay",
             "description": "InvoicePay \u2014 stablecoin invoice payments on QDay Aevum Testnet (Aevum Builder Challenge #1)",
@@ -586,11 +597,44 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
+            "name": "PAYBRIDGE",
+            "full_name": "Sammy316410/PAYBRIDGE",
+            "description": "Multi-network stablecoin and cryptocurrency payment platform with QR payments, shareable checkout links, and automatic onchain transaction verification.",
+            "url": "https://github.com/Sammy316410/PAYBRIDGE",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "aevum-payguard",
+            "full_name": "0xrifu/aevum-payguard",
+            "description": "Stablecoin invoice payments on QDay Aevum testnet with confirmation of payee, escrowed release, and payer spending controls.",
+            "url": "https://github.com/0xrifu/aevum-payguard",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
             "name": "AnyLink-Agent",
             "full_name": "windowssr/AnyLink-Agent",
             "description": "Device-local agents with unified cloud memory, optional model proxy and granted cross-device tasks. Harness-independent protocol and SDK; Mac and Android reference clients.",
             "url": "https://github.com/windowssr/AnyLink-Agent",
             "stars": 3,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "covenant",
+            "full_name": "Sharon-dev-create/covenant",
+            "description": "Covenant is an autonomous cross-chain liquidity backstop protocol that allows users to secure pre-committed credit against assets held on another blockchain.",
+            "url": "https://github.com/Sharon-dev-create/covenant",
+            "stars": 1,
             "forks": 0,
             "score": 30
         },
@@ -641,17 +685,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "covenant",
-            "full_name": "Sharon-dev-create/covenant",
-            "description": "Covenant is an autonomous cross-chain liquidity backstop protocol that allows users to secure pre-committed credit against assets held on another blockchain.",
-            "url": "https://github.com/Sharon-dev-create/covenant",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "mcp-firewall",
             "full_name": "Chiranthan-ganig-m/mcp-firewall",
             "description": "Zero-trust JSON-RPC security proxy for Model Context Protocol (MCP) featuring cross-tool taint tracking, PII redaction, and human-in-the-loop approval gates.",
@@ -695,5 +728,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-04 17:37"
+    "timestamp": "2026-12-05 00:28"
 };
