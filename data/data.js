@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "wrong-nebula/forma",
             "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
             "url": "https://github.com/wrong-nebula/forma",
-            "stars": 10116,
-            "forks": 805,
+            "stars": 10803,
+            "forks": 853,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "alesha-pro/llm.asm",
             "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
             "url": "https://github.com/alesha-pro/llm.asm",
-            "stars": 6172,
-            "forks": 911,
+            "stars": 6280,
+            "forks": 926,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 5679,
-            "forks": 871,
+            "stars": 5768,
+            "forks": 883,
             "score": 99
         },
         {
@@ -40,19 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sol1560/Captae",
             "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
             "url": "https://github.com/sol1560/Captae",
-            "stars": 2048,
-            "forks": 253,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "uncensored-nsfw-ai-zh",
-            "full_name": "paipiange/uncensored-nsfw-ai-zh",
-            "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
-            "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-            "stars": 1266,
-            "forks": 261,
+            "stars": 2073,
+            "forks": 260,
             "score": 99
         },
         {
@@ -62,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "rinbayconra1977/mit-institute-free-ai-api",
             "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
             "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-            "stars": 1169,
-            "forks": 26,
+            "stars": 1451,
+            "forks": 31,
             "score": 99
         },
         {
@@ -73,8 +62,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "okimesem1983/blender-ai-mcp-addon",
             "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
             "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-            "stars": 1156,
-            "forks": 3,
+            "stars": 1422,
+            "forks": 4,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "uncensored-nsfw-ai-zh",
+            "full_name": "paipiange/uncensored-nsfw-ai-zh",
+            "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
+            "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+            "stars": 1283,
+            "forks": 263,
             "score": 99
         },
         {
@@ -84,19 +84,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "seeARMS/keystone",
             "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
             "url": "https://github.com/seeARMS/keystone",
-            "stars": 1112,
-            "forks": 125,
+            "stars": 1146,
+            "forks": 129,
             "score": 99
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "dictator-win",
-            "full_name": "sarvarbekabdupattoyev/dictator-win",
-            "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-            "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-            "stars": 759,
-            "forks": 5,
+            "sub_cat": null,
+            "name": "gora",
+            "full_name": "coytx/gora",
+            "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+            "url": "https://github.com/coytx/gora",
+            "stars": 410,
+            "forks": 2,
             "score": 99
         },
         {
@@ -106,20 +106,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "BarrierPupa58/Upscayl",
             "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4\u00d7 (or 16\u00d7) offline with no watermarks and no uploads. Installer and portable build.",
             "url": "https://github.com/BarrierPupa58/Upscayl",
-            "stars": 212,
+            "stars": 209,
             "forks": 152,
             "score": 98
         },
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "wechat-notify-agent",
-            "full_name": "xuliang2024/wechat-notify-agent",
-            "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
-            "url": "https://github.com/xuliang2024/wechat-notify-agent",
-            "stars": 505,
-            "forks": 63,
-            "score": 77
+            "sub_cat": "AI General",
+            "name": "dictator-win",
+            "full_name": "sarvarbekabdupattoyev/dictator-win",
+            "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+            "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+            "stars": 753,
+            "forks": 5,
+            "score": 94
         },
         {
             "main_cat": "AI",
@@ -128,9 +128,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "mocasus/unprompted",
             "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
             "url": "https://github.com/mocasus/unprompted",
-            "stars": 688,
-            "forks": 22,
+            "stars": 697,
+            "forks": 23,
             "score": 73
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "wechat-notify-agent",
+            "full_name": "xuliang2024/wechat-notify-agent",
+            "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
+            "url": "https://github.com/xuliang2024/wechat-notify-agent",
+            "stars": 507,
+            "forks": 64,
+            "score": 72
         },
         {
             "main_cat": "AI",
@@ -139,20 +150,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Donglai-Wang/scholar-board",
             "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
             "url": "https://github.com/Donglai-Wang/scholar-board",
-            "stars": 412,
+            "stars": 430,
             "forks": 12,
-            "score": 58
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "caldrin-search-oss",
-            "full_name": "ankurmans/caldrin-search-oss",
-            "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
-            "url": "https://github.com/ankurmans/caldrin-search-oss",
-            "stars": 487,
-            "forks": 14,
-            "score": 50
+            "score": 56
         },
         {
             "main_cat": "AI",
@@ -161,9 +161,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "andrewngcanton-gif/MCP-SuperAssistant-G",
             "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP \u2014 read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
             "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-            "stars": 358,
-            "forks": 36,
-            "score": 47
+            "stars": 428,
+            "forks": 42,
+            "score": 51
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "caldrin-search-oss",
+            "full_name": "ankurmans/caldrin-search-oss",
+            "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+            "url": "https://github.com/ankurmans/caldrin-search-oss",
+            "stars": 499,
+            "forks": 15,
+            "score": 49
         },
         {
             "main_cat": "AI",
@@ -295,7 +306,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/roy4794/genmo-ai-pro",
             "stars": 328,
             "forks": 0,
-            "score": 46
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -310,23 +321,12 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "nvidia-omniverse-create",
-            "full_name": "north-cli55/nvidia-omniverse-create",
-            "description": "Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assisted extension building for 3D artists and designers.",
-            "url": "https://github.com/north-cli55/nvidia-omniverse-create",
-            "stars": 328,
-            "forks": 0,
-            "score": 42
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "flyx",
             "full_name": "enwove/flyx",
             "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
             "url": "https://github.com/enwove/flyx",
-            "stars": 253,
+            "stars": 254,
             "forks": 34,
             "score": 42
         },
@@ -351,17 +351,6 @@ const ALPHA_DATA_V2 = {
             "stars": 61,
             "forks": 0,
             "score": 32
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "maktabah-knowledge-base",
-            "full_name": "warifmust/maktabah-knowledge-base",
-            "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
-            "url": "https://github.com/warifmust/maktabah-knowledge-base",
-            "stars": 10,
-            "forks": 0,
-            "score": 30
         },
         {
             "main_cat": "AI",
@@ -575,10 +564,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "paidonchain",
-            "full_name": "orja12/paidonchain",
-            "description": "Verify stablecoin (USDC) payments on-chain. Open-source library + hosted API. No Stripe, no custody.",
-            "url": "https://github.com/orja12/paidonchain",
+            "name": "d-sdk",
+            "full_name": "Paymos-labs/d-sdk",
+            "description": "Official Paymos Merchant API SDK for D (DUB) \u2014 non-custodial stablecoin payments across 13 blockchains",
+            "url": "https://github.com/Paymos-labs/d-sdk",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -586,10 +575,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "PAYBRIDGE",
-            "full_name": "Sammy316410/PAYBRIDGE",
-            "description": "Multi-network stablecoin and cryptocurrency payment platform with QR payments, shareable checkout links, and automatic onchain transaction verification.",
-            "url": "https://github.com/Sammy316410/PAYBRIDGE",
+            "name": "paidonchain",
+            "full_name": "orja12/paidonchain",
+            "description": "Verify stablecoin (USDC) payments on-chain. Open-source library + hosted API. No Stripe, no custody.",
+            "url": "https://github.com/orja12/paidonchain",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -695,5 +684,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-06 05:16"
+    "timestamp": "2026-12-06 15:00"
 };
