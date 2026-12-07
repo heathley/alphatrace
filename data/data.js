@@ -3,12 +3,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI Agents",
-            "name": "forma",
-            "full_name": "wrong-nebula/forma",
+            "name": "sculta",
+            "full_name": "wrong-nebula/sculta",
             "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-            "url": "https://github.com/wrong-nebula/forma",
-            "stars": 11470,
-            "forks": 934,
+            "url": "https://github.com/wrong-nebula/sculta",
+            "stars": 12301,
+            "forks": 989,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "alesha-pro/llm.asm",
             "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
             "url": "https://github.com/alesha-pro/llm.asm",
-            "stars": 6423,
-            "forks": 942,
+            "stars": 6525,
+            "forks": 960,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 5867,
-            "forks": 897,
+            "stars": 5998,
+            "forks": 918,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sol1560/Captae",
             "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
             "url": "https://github.com/sol1560/Captae",
-            "stars": 2095,
-            "forks": 264,
+            "stars": 2129,
+            "forks": 268,
             "score": 99
         },
         {
@@ -51,7 +51,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "okimesem1983/blender-ai-mcp-addon",
             "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
             "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-            "stars": 1579,
+            "stars": 1581,
             "forks": 5,
             "score": 99
         },
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "paipiange/uncensored-nsfw-ai-zh",
             "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
             "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-            "stars": 1295,
-            "forks": 264,
+            "stars": 1348,
+            "forks": 274,
             "score": 99
         },
         {
@@ -73,20 +73,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "seeARMS/keystone",
             "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
             "url": "https://github.com/seeARMS/keystone",
-            "stars": 1213,
-            "forks": 138,
+            "stars": 1261,
+            "forks": 139,
             "score": 99
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
+            "sub_cat": null,
             "name": "dictator-win",
             "full_name": "sarvarbekabdupattoyev/dictator-win",
-            "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+            "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
             "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-            "stars": 757,
+            "stars": 814,
             "forks": 5,
-            "score": 94
+            "score": 89
         },
         {
             "main_cat": "AI",
@@ -95,7 +95,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "BarrierPupa58/Upscayl",
             "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4\u00d7 (or 16\u00d7) offline with no watermarks and no uploads. Installer and portable build.",
             "url": "https://github.com/BarrierPupa58/Upscayl",
-            "stars": 208,
+            "stars": 206,
             "forks": 152,
             "score": 88
         },
@@ -106,9 +106,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "coytx/gora",
             "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
             "url": "https://github.com/coytx/gora",
-            "stars": 412,
-            "forks": 2,
-            "score": 82
+            "stars": 418,
+            "forks": 4,
+            "score": 84
         },
         {
             "main_cat": "AI",
@@ -117,7 +117,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "mocasus/unprompted",
             "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
             "url": "https://github.com/mocasus/unprompted",
-            "stars": 701,
+            "stars": 707,
             "forks": 25,
             "score": 70
         },
@@ -128,20 +128,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/wechat-notify-agent",
             "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
             "url": "https://github.com/xuliang2024/wechat-notify-agent",
-            "stars": 491,
-            "forks": 61,
-            "score": 70
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "scholar-board",
-            "full_name": "Donglai-Wang/scholar-board",
-            "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-            "url": "https://github.com/Donglai-Wang/scholar-board",
-            "stars": 463,
-            "forks": 12,
-            "score": 58
+            "stars": 493,
+            "forks": 62,
+            "score": 67
         },
         {
             "main_cat": "AI",
@@ -150,9 +139,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "andrewngcanton-gif/MCP-SuperAssistant-G",
             "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP \u2014 read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
             "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-            "stars": 538,
-            "forks": 59,
-            "score": 55
+            "stars": 594,
+            "forks": 63,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "scholar-board",
+            "full_name": "Donglai-Wang/scholar-board",
+            "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+            "url": "https://github.com/Donglai-Wang/scholar-board",
+            "stars": 484,
+            "forks": 12,
+            "score": 56
         },
         {
             "main_cat": "AI",
@@ -161,7 +161,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "ankurmans/caldrin-search-oss",
             "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
             "url": "https://github.com/ankurmans/caldrin-search-oss",
-            "stars": 513,
+            "stars": 537,
             "forks": 16,
             "score": 50
         },
@@ -172,9 +172,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "synvia-corp/Open-Higgsfield",
             "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
             "url": "https://github.com/synvia-corp/Open-Higgsfield",
-            "stars": 108,
-            "forks": 21,
-            "score": 46
+            "stars": 133,
+            "forks": 25,
+            "score": 49
         },
         {
             "main_cat": "AI",
@@ -212,10 +212,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "pictory-ai-pro",
-            "full_name": "ronalde2781/pictory-ai-pro",
-            "description": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
-            "url": "https://github.com/ronalde2781/pictory-ai-pro",
+            "name": "typecast-ai-pro",
+            "full_name": "manuelsolutions/typecast-ai-pro",
+            "description": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
+            "url": "https://github.com/manuelsolutions/typecast-ai-pro",
             "stars": 330,
             "forks": 0,
             "score": 45
@@ -223,10 +223,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "typecast-ai-pro",
-            "full_name": "manuelsolutions/typecast-ai-pro",
-            "description": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
-            "url": "https://github.com/manuelsolutions/typecast-ai-pro",
+            "name": "pictory-ai-pro",
+            "full_name": "ronalde2781/pictory-ai-pro",
+            "description": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
+            "url": "https://github.com/ronalde2781/pictory-ai-pro",
             "stars": 330,
             "forks": 0,
             "score": 45
@@ -306,7 +306,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/roy4794/genmo-ai-pro",
             "stars": 328,
             "forks": 0,
-            "score": 44
+            "score": 43
         },
         {
             "main_cat": "AI",
@@ -322,13 +322,46 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "nvidia-omniverse-create",
-            "full_name": "north-cli55/nvidia-omniverse-create",
-            "description": "Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assisted extension building for 3D artists and designers.",
-            "url": "https://github.com/north-cli55/nvidia-omniverse-create",
-            "stars": 328,
-            "forks": 0,
+            "name": "google-trends-for-agent",
+            "full_name": "meka-im/google-trends-for-agent",
+            "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP \u2014 calibrated daily search volume via 59 Google Ads anchors",
+            "url": "https://github.com/meka-im/google-trends-for-agent",
+            "stars": 329,
+            "forks": 3,
             "score": 41
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "seppia",
+            "full_name": "sfumato-ai/seppia",
+            "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini \u2014 568 tok/s DFlash2, 1M native context + CUDA W4A8 vision on one 24 GiB GPU, zero Python",
+            "url": "https://github.com/sfumato-ai/seppia",
+            "stars": 98,
+            "forks": 14,
+            "score": 39
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "kagllm",
+            "full_name": "abdullahhsamir/kagllm",
+            "description": "Run any GGUF model on Kaggle's free T4 GPUs and get an OpenAI-compatible URL",
+            "url": "https://github.com/abdullahhsamir/kagllm",
+            "stars": 72,
+            "forks": 11,
+            "score": 35
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+            "full_name": "danielarum740-lab/coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+            "description": "With Magnitude running a 66B model on a single 24GB GPU via SSD offloading (Nov 26) alongside lightweight releases like Ling-3.2-air, builders combining local open models with on-demand cloud flagships save money using pay-as-you-go CoreGold cards.  Markdown",
+            "url": "https://github.com/danielarum740-lab/coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+            "stars": 81,
+            "forks": 0,
+            "score": 33
         },
         {
             "main_cat": "AI",
@@ -337,9 +370,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "ayushcmd/AyushLM",
             "description": "AyushLM is a personal AI platform for Ayush Raj, built with verified knowledge, ai models Inference, and Cloudflare infrastructure.",
             "url": "https://github.com/ayushcmd/AyushLM",
-            "stars": 61,
+            "stars": 60,
             "forks": 0,
-            "score": 32
+            "score": 31
         },
         {
             "main_cat": "AI",
@@ -432,6 +465,17 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Prediction Markets",
             "sub_cat": null,
+            "name": "fineprint",
+            "full_name": "whizztimmy/fineprint",
+            "description": "Read the fine print before you bet. Pre-trade and portfolio check for prediction markets on Solana (Jupiter Predict).",
+            "url": "https://github.com/whizztimmy/fineprint",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Prediction Markets",
+            "sub_cat": null,
             "name": "edge-desk",
             "full_name": "vanshwadhwa24/edge-desk",
             "description": "Trade-cost and bet-sizing desk for Solana prediction markets (Jupiter API). Live: https://edge-desk.vanshreads.workers.dev",
@@ -458,17 +502,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "profit44/duga",
             "description": "Duga: bilingual (ID/EN) mobile-first prediction markets & friend bet rooms on the Solana pm-AMM (devnet demo, burner wallets)",
             "url": "https://github.com/profit44/duga",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Prediction Markets",
-            "sub_cat": null,
-            "name": "bands",
-            "full_name": "udaysehgal/bands",
-            "description": "Range prediction markets on Solana: bet on the band SOL closes in, with up to 3x leverage (PREDICT pm-AMM, devnet)",
-            "url": "https://github.com/udaysehgal/bands",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -564,10 +597,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "d-sdk",
-            "full_name": "Paymos-labs/d-sdk",
-            "description": "Official Paymos Merchant API SDK for D (DUB) \u2014 non-custodial stablecoin payments across 13 blockchains",
-            "url": "https://github.com/Paymos-labs/d-sdk",
+            "name": "paidonchain",
+            "full_name": "orja12/paidonchain",
+            "description": "Verify stablecoin (USDC) payments on-chain. Open-source library + hosted API. No Stripe, no custody.",
+            "url": "https://github.com/orja12/paidonchain",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -575,10 +608,21 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "paidonchain",
-            "full_name": "orja12/paidonchain",
-            "description": "Verify stablecoin (USDC) payments on-chain. Open-source library + hosted API. No Stripe, no custody.",
-            "url": "https://github.com/orja12/paidonchain",
+            "name": "PAYBRIDGE",
+            "full_name": "Sammy316410/PAYBRIDGE",
+            "description": "Multi-network stablecoin and cryptocurrency payment platform with QR payments, shareable checkout links, and automatic onchain transaction verification.",
+            "url": "https://github.com/Sammy316410/PAYBRIDGE",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "aevum-payguard",
+            "full_name": "0xrifu/aevum-payguard",
+            "description": "Stablecoin invoice payments on QDay Aevum testnet with confirmation of payee, escrowed release, and payer spending controls.",
+            "url": "https://github.com/0xrifu/aevum-payguard",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -613,17 +657,6 @@ const ALPHA_DATA_V2 = {
             "description": "Cross-platform Go CLI and stdio Model Context Protocol (MCP) server for Domail",
             "url": "https://github.com/domail-io/domail-cli",
             "stars": 1,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "across-protocol-bridge-liquidity-mcp",
-            "full_name": "theluckystrike/across-protocol-bridge-liquidity-mcp",
-            "description": "Cross-chain ERC-7683 intent bridge routes, relayer fee quotes, and transfer limits across Ethereum L2s via Across Protocol over MCP.",
-            "url": "https://github.com/theluckystrike/across-protocol-bridge-liquidity-mcp",
-            "stars": 0,
             "forks": 0,
             "score": 30
         },
@@ -674,18 +707,18 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
-            "title": "Nonvanishing flats of Boolean functions and higher-order sum-freedom",
+            "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.07480v1"
+            "url": "http://arxiv.org/abs/2612.07974v1"
         },
         {
-            "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+            "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.07467v1"
+            "url": "http://arxiv.org/abs/2612.07943v1"
         },
         {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
@@ -695,5 +728,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-07 03:56"
+    "timestamp": "2026-12-07 14:39"
 };
