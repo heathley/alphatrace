@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "wrong-nebula/forma",
             "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
             "url": "https://github.com/wrong-nebula/forma",
-            "stars": 11125,
-            "forks": 894,
+            "stars": 11470,
+            "forks": 934,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "alesha-pro/llm.asm",
             "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
             "url": "https://github.com/alesha-pro/llm.asm",
-            "stars": 6364,
-            "forks": 933,
+            "stars": 6423,
+            "forks": 942,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "nexu-io/opengame",
             "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
             "url": "https://github.com/nexu-io/opengame",
-            "stars": 5807,
-            "forks": 889,
+            "stars": 5867,
+            "forks": 897,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sol1560/Captae",
             "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
             "url": "https://github.com/sol1560/Captae",
-            "stars": 2078,
-            "forks": 260,
+            "stars": 2095,
+            "forks": 264,
             "score": 99
         },
         {
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "okimesem1983/blender-ai-mcp-addon",
             "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
             "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-            "stars": 1574,
-            "forks": 4,
+            "stars": 1579,
+            "forks": 5,
             "score": 99
         },
         {
@@ -62,7 +62,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "paipiange/uncensored-nsfw-ai-zh",
             "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
             "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-            "stars": 1289,
+            "stars": 1295,
             "forks": 264,
             "score": 99
         },
@@ -73,8 +73,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "seeARMS/keystone",
             "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
             "url": "https://github.com/seeARMS/keystone",
-            "stars": 1188,
-            "forks": 135,
+            "stars": 1213,
+            "forks": 138,
             "score": 99
         },
         {
@@ -84,7 +84,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "sarvarbekabdupattoyev/dictator-win",
             "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
             "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-            "stars": 755,
+            "stars": 757,
             "forks": 5,
             "score": 94
         },
@@ -106,9 +106,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "coytx/gora",
             "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
             "url": "https://github.com/coytx/gora",
-            "stars": 409,
+            "stars": 412,
             "forks": 2,
             "score": 82
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "unprompted",
+            "full_name": "mocasus/unprompted",
+            "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+            "url": "https://github.com/mocasus/unprompted",
+            "stars": 701,
+            "forks": 25,
+            "score": 70
         },
         {
             "main_cat": "AI",
@@ -124,24 +135,13 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "unprompted",
-            "full_name": "mocasus/unprompted",
-            "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-            "url": "https://github.com/mocasus/unprompted",
-            "stars": 698,
-            "forks": 24,
-            "score": 69
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
             "name": "scholar-board",
             "full_name": "Donglai-Wang/scholar-board",
             "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
             "url": "https://github.com/Donglai-Wang/scholar-board",
-            "stars": 449,
+            "stars": 463,
             "forks": 12,
-            "score": 57
+            "score": 58
         },
         {
             "main_cat": "AI",
@@ -150,9 +150,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "andrewngcanton-gif/MCP-SuperAssistant-G",
             "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP \u2014 read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
             "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-            "stars": 494,
-            "forks": 48,
-            "score": 54
+            "stars": 538,
+            "forks": 59,
+            "score": 55
         },
         {
             "main_cat": "AI",
@@ -161,9 +161,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "ankurmans/caldrin-search-oss",
             "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
             "url": "https://github.com/ankurmans/caldrin-search-oss",
-            "stars": 510,
+            "stars": 513,
             "forks": 16,
             "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "Open-Higgsfield",
+            "full_name": "synvia-corp/Open-Higgsfield",
+            "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+            "url": "https://github.com/synvia-corp/Open-Higgsfield",
+            "stars": 108,
+            "forks": 21,
+            "score": 46
         },
         {
             "main_cat": "AI",
@@ -299,17 +310,6 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "flyx",
-            "full_name": "enwove/flyx",
-            "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-            "url": "https://github.com/enwove/flyx",
-            "stars": 255,
-            "forks": 34,
-            "score": 42
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": null,
             "name": "topaz-studio",
             "full_name": "PoojaCruz/topaz-studio",
@@ -432,21 +432,21 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Prediction Markets",
             "sub_cat": null,
-            "name": "twofaced",
-            "full_name": "cnpierrepapi/twofaced",
-            "description": "A prediction market where you're allowed to lie. Hidden bets, public calls, Solana.",
-            "url": "https://github.com/cnpierrepapi/twofaced",
+            "name": "edge-desk",
+            "full_name": "vanshwadhwa24/edge-desk",
+            "description": "Trade-cost and bet-sizing desk for Solana prediction markets (Jupiter API). Live: https://edge-desk.vanshreads.workers.dev",
+            "url": "https://github.com/vanshwadhwa24/edge-desk",
             "stars": 0,
             "forks": 0,
             "score": 30
         },
         {
-            "main_cat": "Prediction Markets",
-            "sub_cat": null,
-            "name": "edge-desk",
-            "full_name": "vanshwadhwa24/edge-desk",
-            "description": "Trade-cost and bet-sizing desk for Solana prediction markets (Jupiter API). Live: https://edge-desk.vanshreads.workers.dev",
-            "url": "https://github.com/vanshwadhwa24/edge-desk",
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "solana-pm-risk-dashboard",
+            "full_name": "Whenruq/solana-pm-risk-dashboard",
+            "description": "Read-only risk dashboard for Drift prediction (BET) markets on Solana mainnet \u2014 health scores from public on-chain data",
+            "url": "https://github.com/Whenruq/solana-pm-risk-dashboard",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -491,17 +491,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "Ibnu3456787/aevum-pay",
             "description": "Aevum Pay \u2014 stablecoin payment links and AI agent payments on Aevum testnet (QDay hackathon)",
             "url": "https://github.com/Ibnu3456787/aevum-pay",
-            "stars": 1,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "paygate-usdt",
-            "full_name": "EzequielLech/paygate-usdt",
-            "description": "Non-custodial crypto & stablecoin payment gateway (USDT, USDC, ETH, BNB, POL, SOL, BTC) with Python & TypeScript SDKs, hosted invoices, HMAC webhooks, FastAPI/Express x402 v2 paywall, Telegram VIP bot, and MCP server.",
-            "url": "https://github.com/EzequielLech/paygate-usdt",
             "stars": 1,
             "forks": 0,
             "score": 30
@@ -586,6 +575,17 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
+            "name": "paidonchain",
+            "full_name": "orja12/paidonchain",
+            "description": "Verify stablecoin (USDC) payments on-chain. Open-source library + hosted API. No Stripe, no custody.",
+            "url": "https://github.com/orja12/paidonchain",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
             "name": "covenant",
             "full_name": "Sharon-dev-create/covenant",
             "description": "Covenant is an autonomous cross-chain liquidity backstop protocol that allows users to secure pre-committed credit against assets held on another blockchain.",
@@ -613,6 +613,17 @@ const ALPHA_DATA_V2 = {
             "description": "Cross-platform Go CLI and stdio Model Context Protocol (MCP) server for Domail",
             "url": "https://github.com/domail-io/domail-cli",
             "stars": 1,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "across-protocol-bridge-liquidity-mcp",
+            "full_name": "theluckystrike/across-protocol-bridge-liquidity-mcp",
+            "description": "Cross-chain ERC-7683 intent bridge routes, relayer fee quotes, and transfer limits across Ethereum L2s via Across Protocol over MCP.",
+            "url": "https://github.com/theluckystrike/across-protocol-bridge-liquidity-mcp",
+            "stars": 0,
             "forks": 0,
             "score": 30
         },
@@ -663,18 +674,18 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
-            "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
+            "title": "Nonvanishing flats of Boolean functions and higher-order sum-freedom",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.06234v1"
+            "url": "http://arxiv.org/abs/2612.07480v1"
         },
         {
-            "title": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
+            "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.06198v1"
+            "url": "http://arxiv.org/abs/2612.07467v1"
         },
         {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
@@ -684,5 +695,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-06 22:18"
+    "timestamp": "2026-12-07 03:56"
 };
