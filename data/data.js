@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "wrong-nebula/sculta",
             "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
             "url": "https://github.com/wrong-nebula/sculta",
-            "stars": 21293,
-            "forks": 1667,
+            "stars": 23467,
+            "forks": 1822,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/all-uncensored-ai",
             "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
             "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 5972,
-            "forks": 612,
+            "stars": 6236,
+            "forks": 634,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sai2fast/zword",
             "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
             "url": "https://github.com/sai2fast/zword",
-            "stars": 2718,
-            "forks": 340,
+            "stars": 2799,
+            "forks": 352,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-ai-apis",
             "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
             "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 2626,
-            "forks": 316,
+            "stars": 2728,
+            "forks": 328,
             "score": 99
         },
         {
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "paipiange/uncensored-nsfw-ai-zh",
             "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
             "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-            "stars": 1764,
-            "forks": 349,
+            "stars": 1805,
+            "forks": 357,
             "score": 99
         },
         {
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "seeARMS/keystone",
             "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
             "url": "https://github.com/seeARMS/keystone",
-            "stars": 1483,
-            "forks": 169,
+            "stars": 1508,
+            "forks": 174,
             "score": 99
         },
         {
@@ -73,8 +73,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "liebridunin1973/meshmuse",
             "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
             "url": "https://github.com/liebridunin1973/meshmuse",
-            "stars": 1438,
-            "forks": 23,
+            "stars": 1446,
+            "forks": 25,
             "score": 99
         },
         {
@@ -84,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/sleepytoken",
             "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
             "url": "https://github.com/erkamyaman/sleepytoken",
-            "stars": 1111,
-            "forks": 106,
+            "stars": 1218,
+            "forks": 117,
             "score": 99
         },
         {
@@ -95,20 +95,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/awesome-chatgpt-trading",
             "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
             "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-            "stars": 925,
-            "forks": 104,
+            "stars": 990,
+            "forks": 117,
             "score": 99
         },
         {
-            "main_cat": "DePIN",
+            "main_cat": "AI",
             "sub_cat": null,
-            "name": "btcrecover-Enhanced",
-            "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
-            "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
-            "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
-            "stars": 474,
-            "forks": 52,
-            "score": 98
+            "name": "GPT-code-video-skills",
+            "full_name": "zhenbai123/GPT-code-video-skills",
+            "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
+            "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+            "stars": 440,
+            "forks": 55,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "agx",
+            "full_name": "xsser/agx",
+            "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+            "url": "https://github.com/xsser/agx",
+            "stars": 335,
+            "forks": 41,
+            "score": 92
         },
         {
             "main_cat": "AI",
@@ -117,9 +128,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "DominikScholz/walzer",
             "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
             "url": "https://github.com/DominikScholz/walzer",
-            "stars": 761,
-            "forks": 63,
-            "score": 93
+            "stars": 787,
+            "forks": 65,
+            "score": 88
         },
         {
             "main_cat": "AI",
@@ -128,9 +139,42 @@ const ALPHA_DATA_V2 = {
             "full_name": "aporiafox/AI-Xue",
             "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
             "url": "https://github.com/aporiafox/AI-Xue",
-            "stars": 888,
-            "forks": 109,
-            "score": 85
+            "stars": 908,
+            "forks": 110,
+            "score": 86
+        },
+        {
+            "main_cat": "DePIN",
+            "sub_cat": null,
+            "name": "btcrecover-Enhanced",
+            "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
+            "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+            "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+            "stars": 475,
+            "forks": 52,
+            "score": 86
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "AI-API-Gateway-Rankings",
+            "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+            "description": "Compare AI API gateways worldwide by pricing and overall value.",
+            "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+            "stars": 392,
+            "forks": 32,
+            "score": 82
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "P-Accept",
+            "full_name": "mikutyan4/P-Accept",
+            "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues \u2014 blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+            "url": "https://github.com/mikutyan4/P-Accept",
+            "stars": 658,
+            "forks": 43,
+            "score": 81
         },
         {
             "main_cat": "AI",
@@ -141,28 +185,6 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
             "stars": 716,
             "forks": 8,
-            "score": 76
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "weiyu-vibevideo-skills",
-            "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
-            "description": "\u5582\u9c7c\u7684 AI \u526a\u8f91 Skills\uff0c\u5355\u6708\u6da8\u7c896w\uff1a\u4eba\u540e\u5927\u5b57 + \u5706\u7a97\u5173\u7cfb\u56fe\uff08Claude Code / Codex\uff09\uff0c\u4e2a\u4eba\u514d\u8d39\uff0c\u7981\u6b62\u5546\u7528 CC BY-NC-SA 4.0",
-            "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-            "stars": 520,
-            "forks": 78,
-            "score": 71
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-API-Gateway-Rankings",
-            "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-            "description": "Compare AI API gateways worldwide by pricing and overall value.",
-            "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-            "stars": 332,
-            "forks": 20,
             "score": 71
         },
         {
@@ -172,9 +194,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "mingzi206-gh/GemBridge",
             "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
             "url": "https://github.com/mingzi206-gh/GemBridge",
-            "stars": 504,
-            "forks": 55,
-            "score": 70
+            "stars": 584,
+            "forks": 62,
+            "score": 71
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "weiyu-vibevideo-skills",
+            "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+            "description": "\u5582\u9c7c\u7684 AI \u526a\u8f91 Skills\uff0c\u5355\u6708\u6da8\u7c896w\uff1a\u4eba\u540e\u5927\u5b57 + \u5706\u7a97\u5173\u7cfb\u56fe\uff08Claude Code / Codex\uff09\uff0c\u4e2a\u4eba\u514d\u8d39\uff0c\u7981\u6b62\u5546\u7528 CC BY-NC-SA 4.0",
+            "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+            "stars": 528,
+            "forks": 78,
+            "score": 68
         },
         {
             "main_cat": "AI",
@@ -183,9 +216,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "sarvarbekabdupattoyev/dictator-win",
             "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
             "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-            "stars": 830,
-            "forks": 8,
-            "score": 65
+            "stars": 828,
+            "forks": 9,
+            "score": 63
         },
         {
             "main_cat": "AI",
@@ -194,9 +227,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "agnogad/ohmyrust",
             "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
             "url": "https://github.com/agnogad/ohmyrust",
-            "stars": 514,
-            "forks": 38,
-            "score": 63
+            "stars": 526,
+            "forks": 40,
+            "score": 61
         },
         {
             "main_cat": "AI",
@@ -205,30 +238,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "sfumato-ai/seppia",
             "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini \u2014 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
             "url": "https://github.com/sfumato-ai/seppia",
-            "stars": 557,
-            "forks": 69,
-            "score": 62
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "vipeak-ai-intro",
-            "full_name": "vipeak/vipeak-ai-intro",
-            "description": "Uncensored NSFW AI video API & generator for adults \u2014 Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. \u6210\u4eba\u5411 AI \u89c6\u9891\u751f\u6210 API\uff1aSeedance Spicy\u3001Wan NSFW\u3001HappyWan\u3001MAGI 2.0\u3001\u6587\u751f/\u56fe\u751f\u89c6\u9891\u3001\u79ef\u5206\u8ba1\u8d39\u3002",
-            "url": "https://github.com/vipeak/vipeak-ai-intro",
-            "stars": 297,
-            "forks": 37,
+            "stars": 598,
+            "forks": 73,
             "score": 61
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "gora",
-            "full_name": "coytx/gora",
-            "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
-            "url": "https://github.com/coytx/gora",
-            "stars": 496,
-            "forks": 30,
+            "name": "the-burrow",
+            "full_name": "theNetworkChuck/the-burrow",
+            "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+            "url": "https://github.com/theNetworkChuck/the-burrow",
+            "stars": 444,
+            "forks": 116,
             "score": 60
         },
         {
@@ -240,29 +262,29 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/BarrierPupa58/Upscayl",
             "stars": 198,
             "forks": 149,
-            "score": 60
+            "score": 58
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "the-burrow",
-            "full_name": "theNetworkChuck/the-burrow",
-            "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
-            "url": "https://github.com/theNetworkChuck/the-burrow",
-            "stars": 426,
-            "forks": 112,
-            "score": 59
+            "name": "gora",
+            "full_name": "coytx/gora",
+            "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+            "url": "https://github.com/coytx/gora",
+            "stars": 495,
+            "forks": 30,
+            "score": 57
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "wechat-notify-agent",
-            "full_name": "xuliang2024/wechat-notify-agent",
-            "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
-            "url": "https://github.com/xuliang2024/wechat-notify-agent",
-            "stars": 461,
-            "forks": 62,
-            "score": 53
+            "name": "vipeak-ai-intro",
+            "full_name": "vipeak/vipeak-ai-intro",
+            "description": "Uncensored NSFW AI video API & generator for adults \u2014 Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. \u6210\u4eba\u5411 AI \u89c6\u9891\u751f\u6210 API\uff1aSeedance Spicy\u3001Wan NSFW\u3001HappyWan\u3001MAGI 2.0\u3001\u6587\u751f/\u56fe\u751f\u89c6\u9891\u3001\u79ef\u5206\u8ba1\u8d39\u3002",
+            "url": "https://github.com/vipeak/vipeak-ai-intro",
+            "stars": 298,
+            "forks": 37,
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -271,20 +293,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "synvia-corp/Open-Higgsfield",
             "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
             "url": "https://github.com/synvia-corp/Open-Higgsfield",
-            "stars": 289,
-            "forks": 69,
+            "stars": 291,
+            "forks": 70,
             "score": 53
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "scholar-board",
-            "full_name": "Donglai-Wang/scholar-board",
-            "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-            "url": "https://github.com/Donglai-Wang/scholar-board",
-            "stars": 618,
-            "forks": 11,
-            "score": 52
         },
         {
             "main_cat": "AI",
@@ -293,20 +304,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "panxxpan/Tela-H3-Studio",
             "description": "A webUI terminal for sfumato-ai/tela with automatic downloading of necessary parts.",
             "url": "https://github.com/panxxpan/Tela-H3-Studio",
-            "stars": 337,
-            "forks": 62,
-            "score": 52
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "geefox",
-            "full_name": "gee-fox/geefox",
-            "description": "GeeFox \u2014 An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing. / AI Agent \u9a71\u52a8\u7684\u65e0\u4ee3\u7801\u53ef\u89c6\u5316\u722c\u866b\uff0c\u4e00\u53e5\u8bdd\u5373\u53ef\u751f\u6210/\u4fee\u590d/\u8fed\u4ee3\u722c\u866b\u5de5\u4f5c\u6d41\u7a0b\uff0c\u9002\u7528\u4e8e\u6570\u636e\u91c7\u96c6\u3001\u7f51\u9875\u6293\u53d6\u548c\u81ea\u52a8\u5316\u6d4b\u8bd5\u3002",
-            "url": "https://github.com/gee-fox/geefox",
-            "stars": 315,
-            "forks": 76,
-            "score": 50
+            "stars": 347,
+            "forks": 63,
+            "score": 51
         },
         {
             "main_cat": "AI",
@@ -315,8 +315,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "ethanplusai/designtaste",
             "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
             "url": "https://github.com/ethanplusai/designtaste",
-            "stars": 347,
-            "forks": 38,
+            "stars": 350,
+            "forks": 39,
             "score": 49
         },
         {
@@ -326,9 +326,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "LucasLuchetta/GeoMeshy",
             "description": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
             "url": "https://github.com/LucasLuchetta/GeoMeshy",
-            "stars": 191,
-            "forks": 23,
-            "score": 45
+            "stars": 197,
+            "forks": 25,
+            "score": 44
         },
         {
             "main_cat": "AI",
@@ -337,7 +337,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "SaschaHeyer/model-bunker",
             "description": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
             "url": "https://github.com/SaschaHeyer/model-bunker",
-            "stars": 63,
+            "stars": 64,
             "forks": 13,
             "score": 41
         },
@@ -348,20 +348,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "sungkue/FormFrame",
             "description": "Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional 5.5x OpenGL GPU): Forma modeling, auto-rig, NPR ink wash, silhouette mocap, cinematic camera & AI motion QA.",
             "url": "https://github.com/sungkue/FormFrame",
-            "stars": 156,
+            "stars": 160,
             "forks": 19,
             "score": 39
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "xe-serve",
-            "full_name": "SergiioB/xe-serve",
-            "description": "Standalone C++20 / Intel Level Zero LLM inference engine and OpenAI HTTP/SSE server for Intel Arc Xe2 GPUs (B50/B60/B65/B70).",
-            "url": "https://github.com/SergiioB/xe-serve",
-            "stars": 88,
-            "forks": 21,
-            "score": 37
         },
         {
             "main_cat": "AI",
@@ -370,9 +359,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "BinCVER/nostos",
             "description": "Interactive AI world model with persistent 3D scene memory \u2014 explore, leave, and return to a consistent world while actors keep moving (Open Weights + Windows 11 single-GPU playable app)",
             "url": "https://github.com/BinCVER/nostos",
-            "stars": 113,
-            "forks": 0,
-            "score": 35
+            "stars": 145,
+            "forks": 1,
+            "score": 36
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "xe-serve",
+            "full_name": "SergiioB/xe-serve",
+            "description": "Standalone C++20 / Intel Level-Zero LLM inference engine with native EXL3 & XeBit support for Intel Arc Battlemage Xe2 GPUs (B570/B580/Pro B50/B60/B65/B65 Super/B70).",
+            "url": "https://github.com/SergiioB/xe-serve",
+            "stars": 92,
+            "forks": 22,
+            "score": 36
         },
         {
             "main_cat": "AI",
@@ -381,20 +381,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Hazrat-Ali9/API-Endpoint-Design-HTTP-Method",
             "description": "\ud83d\udc54 API \ud83e\uddba Endpoint \ud83d\udcd2 Design \ud83d\udcd3 HTTP \ud83d\udcda Methods \ud83d\udcd9 Engineering \ud83d\udcd8 is \ud83d\udcd7 a \ud83d\udcd5 knowledge \ud83d\udcd4 hub \ud83c\udfeefocused \ud83c\udfa5 on \u260e designing \ud83d\udcdf predictable \ud83d\udcfb maintainable \ud83c\udf92 secure \ud83d\udc57 scalable \ud83d\udecd HTTP \ud83d\udc60 APIs \ud83e\ude73 It \ud83d\udce0 explores \ud83d\udcfd how \u2696 to \ud83d\udd11 structure \ud83e\udea3 endpoints \ud83e\udeac standardize \ud83d\udcb0 responses \ud83d\udcf2 manage \ud83d\udca0 errors \ud83e\udd4e establish \ud83c\udf81 consistent \ud83c\udfc0 API \ud83c\udfae contracts \ud83e\uddf8",
             "url": "https://github.com/Hazrat-Ali9/API-Endpoint-Design-HTTP-Method",
-            "stars": 55,
+            "stars": 56,
             "forks": 0,
             "score": 34
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "RWA_tokenization",
-            "full_name": "ahmed-shaikh-70/RWA_tokenization",
-            "description": "This project implements a permissioned Real World Asset (RWA) tokenization and automated yield distribution engine on Polygon Amoy  paired with a React 19 + Vite frontend and a Convex reactive backend.",
-            "url": "https://github.com/ahmed-shaikh-70/RWA_tokenization",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
         },
         {
             "main_cat": "Prediction Markets",
@@ -520,17 +509,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "aevum-pay",
-            "full_name": "Ibnu3456787/aevum-pay",
-            "description": "Aevum Pay \u2014 stablecoin payment links and AI agent payments on Aevum testnet (QDay hackathon)",
-            "url": "https://github.com/Ibnu3456787/aevum-pay",
-            "stars": 1,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "Mintrail",
             "full_name": "T5A111/Mintrail",
             "description": "Self-Hosted, Zero-Private-Key, Single-Binary Stablecoin Payment Gateway \u2014 accept USDC & USDT across Base, Arbitrum, Polygon, BNB Smart Chain (BSC), TRON (TRC-20), and Solana (SPL) with 0% platform fees.",
@@ -613,7 +591,7 @@ const ALPHA_DATA_V2 = {
             "description": "Non-custodial recurring payments (subscriptions) with stablecoins on Cardano, built on contracts-library smart wallets.",
             "url": "https://github.com/ivokoby/allowance",
             "stars": 0,
-            "forks": 0,
+            "forks": 1,
             "score": 30
         },
         {
@@ -667,6 +645,28 @@ const ALPHA_DATA_V2 = {
             "full_name": "danisefa/aevum-payables-agent",
             "description": "Aevum Payables Agent: stablecoin invoice payments for humans and AI agents on QDay Aevum testnet (Aevum Builder Challenge #1)",
             "url": "https://github.com/danisefa/aevum-payables-agent",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "blockchainiq-bankr-skills",
+            "full_name": "BerryCreativ/blockchainiq-bankr-skills",
+            "description": "Bankr skills for the Blockchain IQ x402 API: market brief, stablecoin watch, chain pulse. Guarded USDC-on-Base payments.",
+            "url": "https://github.com/BerryCreativ/blockchainiq-bankr-skills",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "settlement-leg-evidence",
+            "full_name": "MsingathiM/settlement-leg-evidence",
+            "description": "Instrument-neutral settlement-leg evidence profile and validator for ISO 20022 payments settled on tokenised money (stablecoins, tokenised deposits)",
+            "url": "https://github.com/MsingathiM/settlement-leg-evidence",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -750,5 +750,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-13 08:57"
+    "timestamp": "2026-12-14 00:33"
 };
