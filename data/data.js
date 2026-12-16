@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/all-uncensored-ai",
             "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
             "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 7125,
-            "forks": 735,
+            "stars": 7159,
+            "forks": 741,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sai2fast/zword",
             "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
             "url": "https://github.com/sai2fast/zword",
-            "stars": 3134,
-            "forks": 387,
+            "stars": 3153,
+            "forks": 389,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-ai-apis",
             "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
             "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 3030,
-            "forks": 362,
+            "stars": 3041,
+            "forks": 364,
             "score": 99
         },
         {
@@ -40,7 +40,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/sleepytoken",
             "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
             "url": "https://github.com/erkamyaman/sleepytoken",
-            "stars": 1985,
+            "stars": 2030,
             "forks": 195,
             "score": 99
         },
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "future-agi/omega",
             "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
             "url": "https://github.com/future-agi/omega",
-            "stars": 1335,
-            "forks": 48,
+            "stars": 1454,
+            "forks": 52,
             "score": 99
         },
         {
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "mikutyan4/P-Accept",
             "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues \u2014 blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
             "url": "https://github.com/mikutyan4/P-Accept",
-            "stars": 1229,
-            "forks": 80,
+            "stars": 1238,
+            "forks": 81,
             "score": 99
         },
         {
@@ -73,7 +73,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/awesome-chatgpt-trading",
             "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
             "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-            "stars": 1144,
+            "stars": 1150,
             "forks": 138,
             "score": 99
         },
@@ -84,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "zhenbai123/GPT-code-video-skills",
             "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
             "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-            "stars": 1001,
-            "forks": 126,
+            "stars": 1008,
+            "forks": 129,
             "score": 99
         },
         {
@@ -95,8 +95,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "xsser/agx",
             "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
             "url": "https://github.com/xsser/agx",
-            "stars": 691,
-            "forks": 77,
+            "stars": 695,
+            "forks": 78,
             "score": 99
         },
         {
@@ -106,7 +106,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-fable",
             "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
             "url": "https://github.com/RitOnchain/awesome-free-fable",
-            "stars": 436,
+            "stars": 437,
             "forks": 59,
             "score": 97
         },
@@ -117,9 +117,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "lmdk321321/AI-API-Gateway-Rankings",
             "description": "AI API gateway ranking \u00b7 OpenAI API reseller \u00b7 Claude API relay \u00b7 cheapest OpenAI API gateway \u00b7 Claude API discount \u00b7 AI API proxy ranking \u00b7 GPT API gateway worldwide \u00b7 Codex API gateway \u00b7 Claude Code API relay \u00b7 AI API gateway comparison \u00b7 best AI API gateways \u00b7 AI API provider rankings \u00b7 third-party AI API providers \u00b7 LLM API provider comparison ",
             "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-            "stars": 707,
+            "stars": 725,
             "forks": 34,
-            "score": 82
+            "score": 83
         },
         {
             "main_cat": "AI",
@@ -135,24 +135,24 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
+            "name": "AI-Xue",
+            "full_name": "aporiafox/AI-Xue",
+            "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+            "url": "https://github.com/aporiafox/AI-Xue",
+            "stars": 942,
+            "forks": 116,
+            "score": 76
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
             "name": "walzer",
             "full_name": "DominikScholz/walzer",
             "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
             "url": "https://github.com/DominikScholz/walzer",
             "stars": 811,
             "forks": 69,
-            "score": 79
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-Xue",
-            "full_name": "aporiafox/AI-Xue",
-            "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-            "url": "https://github.com/aporiafox/AI-Xue",
-            "stars": 941,
-            "forks": 116,
-            "score": 76
+            "score": 75
         },
         {
             "main_cat": "DePIN",
@@ -168,24 +168,13 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "fde-cookbook",
-            "full_name": "priyankavergadia/fde-cookbook",
-            "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-            "url": "https://github.com/priyankavergadia/fde-cookbook",
-            "stars": 317,
-            "forks": 87,
-            "score": 71
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
             "name": "droidpod",
             "full_name": "HyunSeob/droidpod",
             "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
             "url": "https://github.com/HyunSeob/droidpod",
-            "stars": 440,
-            "forks": 72,
-            "score": 70
+            "stars": 457,
+            "forks": 74,
+            "score": 71
         },
         {
             "main_cat": "AI",
@@ -194,7 +183,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "mingzi206-gh/GemBridge",
             "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
             "url": "https://github.com/mingzi206-gh/GemBridge",
-            "stars": 672,
+            "stars": 677,
             "forks": 74,
             "score": 67
         },
@@ -216,7 +205,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
             "description": "\u5582\u9c7c\u7684 AI \u526a\u8f91 Skills\uff0c\u5355\u6708\u6da8\u7c896w\uff1a\u4eba\u540e\u5927\u5b57 + \u5706\u7a97\u5173\u7cfb\u56fe\uff08Claude Code / Codex\uff09\uff0c\u4e2a\u4eba\u514d\u8d39\uff0c\u7981\u6b62\u5546\u7528 CC BY-NC-SA 4.0",
             "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-            "stars": 558,
+            "stars": 560,
             "forks": 81,
             "score": 61
         },
@@ -227,9 +216,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "agnogad/ohmyrust",
             "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
             "url": "https://github.com/agnogad/ohmyrust",
-            "stars": 557,
+            "stars": 558,
             "forks": 44,
-            "score": 58
+            "score": 56
         },
         {
             "main_cat": "AI",
@@ -249,9 +238,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "bubugx/lumo",
             "description": "Lumo \u00b7 \u672c\u5730\u4f18\u5148\u7684 AI \u5de5\u4f5c\u53f0\uff0c\u652f\u6301 Agent \u534f\u4f5c\u3001\u63d2\u4ef6\u6269\u5c55\u4e0e\u79c1\u6709\u90e8\u7f72",
             "url": "https://github.com/bubugx/lumo",
-            "stars": 435,
+            "stars": 451,
             "forks": 3,
-            "score": 50
+            "score": 51
         },
         {
             "main_cat": "AI",
@@ -260,9 +249,42 @@ const ALPHA_DATA_V2 = {
             "full_name": "synvia-corp/Open-Higgsfield",
             "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
             "url": "https://github.com/synvia-corp/Open-Higgsfield",
-            "stars": 302,
+            "stars": 305,
             "forks": 79,
             "score": 50
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "threejs-cinematic-skill-for-agents",
+            "full_name": "michaelheina/threejs-cinematic-skill-for-agents",
+            "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+            "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+            "stars": 340,
+            "forks": 43,
+            "score": 47
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "tastelab",
+            "full_name": "PostHog/tastelab",
+            "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+            "url": "https://github.com/PostHog/tastelab",
+            "stars": 322,
+            "forks": 8,
+            "score": 47
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "mirabase",
+            "full_name": "mirabase/mirabase",
+            "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+            "url": "https://github.com/mirabase/mirabase",
+            "stars": 381,
+            "forks": 4,
+            "score": 46
         },
         {
             "main_cat": "AI",
@@ -271,7 +293,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "ethanplusai/designtaste",
             "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
             "url": "https://github.com/ethanplusai/designtaste",
-            "stars": 363,
+            "stars": 364,
             "forks": 39,
             "score": 46
         },
@@ -285,28 +307,6 @@ const ALPHA_DATA_V2 = {
             "stars": 336,
             "forks": 45,
             "score": 46
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "threejs-cinematic-skill-for-agents",
-            "full_name": "michaelheina/threejs-cinematic-skill-for-agents",
-            "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
-            "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
-            "stars": 333,
-            "forks": 42,
-            "score": 46
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "mirabase",
-            "full_name": "mirabase/mirabase",
-            "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-            "url": "https://github.com/mirabase/mirabase",
-            "stars": 355,
-            "forks": 4,
-            "score": 45
         },
         {
             "main_cat": "AI",
@@ -326,7 +326,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "TaoJinkai/Awesome-RSI4Science",
             "description": "Recursive self-improvement in AI for science: papers, benchmarks and a reading roadmap.",
             "url": "https://github.com/TaoJinkai/Awesome-RSI4Science",
-            "stars": 348,
+            "stars": 350,
             "forks": 2,
             "score": 41
         },
@@ -337,9 +337,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "sungkue/FormFrame",
             "description": "Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional 5.5x OpenGL GPU): Forma modeling, auto-rig, NPR ink wash, silhouette mocap, cinematic camera & AI motion QA.",
             "url": "https://github.com/sungkue/FormFrame",
-            "stars": 205,
+            "stars": 206,
             "forks": 19,
-            "score": 39
+            "score": 38
         },
         {
             "main_cat": "AI",
@@ -452,23 +452,23 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
-            "main_cat": "Prediction Markets",
-            "sub_cat": null,
-            "name": "edge-desk",
-            "full_name": "vanshwadhwa24/edge-desk",
-            "description": "Trade-cost and bet-sizing desk for Solana prediction markets (Jupiter API). Live: https://edge-desk.vanshreads.workers.dev",
-            "url": "https://github.com/vanshwadhwa24/edge-desk",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "solana-pm-risk-dashboard",
             "full_name": "Whenruq/solana-pm-risk-dashboard",
             "description": "Read-only risk dashboard for Drift prediction (BET) markets on Solana mainnet \u2014 health scores from public on-chain data",
             "url": "https://github.com/Whenruq/solana-pm-risk-dashboard",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Prediction Markets",
+            "sub_cat": null,
+            "name": "edge-desk",
+            "full_name": "vanshwadhwa24/edge-desk",
+            "description": "Trade-cost and bet-sizing desk for Solana prediction markets (Jupiter API). Live: https://edge-desk.vanshreads.workers.dev",
+            "url": "https://github.com/vanshwadhwa24/edge-desk",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -606,23 +606,23 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "Japcoinpay_App",
-            "full_name": "japcoinx/Japcoinpay_App",
-            "description": "Crypto and web3 payments App , powering individuals and businesses to accept stablecoins payments and other crypto,  easy onramp and offramp with mobile money .",
-            "url": "https://github.com/japcoinx/Japcoinpay_App",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "blockchainiq-bankr-skills",
             "full_name": "BerryCreativ/blockchainiq-bankr-skills",
             "description": "Bankr skills for the Blockchain IQ x402 API: market brief, stablecoin watch, chain pulse. Guarded USDC-on-Base payments.",
             "url": "https://github.com/BerryCreativ/blockchainiq-bankr-skills",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "Japcoinpay_App",
+            "full_name": "japcoinx/Japcoinpay_App",
+            "description": "Crypto and web3 payments App , powering individuals and businesses to accept stablecoins payments and other crypto,  easy onramp and offramp with mobile money .",
+            "url": "https://github.com/japcoinx/Japcoinpay_App",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -717,5 +717,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-16 17:43"
+    "timestamp": "2026-12-16 23:42"
 };
