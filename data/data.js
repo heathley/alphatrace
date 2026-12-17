@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/all-uncensored-ai",
             "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
             "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 7179,
-            "forks": 744,
+            "stars": 7227,
+            "forks": 751,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "sai2fast/zword",
             "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
             "url": "https://github.com/sai2fast/zword",
-            "stars": 3168,
-            "forks": 391,
+            "stars": 3199,
+            "forks": 394,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-ai-apis",
             "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
             "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 3051,
-            "forks": 366,
+            "stars": 3086,
+            "forks": 369,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/sleepytoken",
             "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
             "url": "https://github.com/erkamyaman/sleepytoken",
-            "stars": 2050,
-            "forks": 202,
+            "stars": 2075,
+            "forks": 204,
             "score": 99
         },
         {
@@ -51,19 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "future-agi/omega",
             "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
             "url": "https://github.com/future-agi/omega",
-            "stars": 1501,
-            "forks": 52,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "P-Accept",
-            "full_name": "mikutyan4/P-Accept",
-            "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues \u2014 blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-            "url": "https://github.com/mikutyan4/P-Accept",
-            "stars": 1251,
-            "forks": 81,
+            "stars": 1660,
+            "forks": 57,
             "score": 99
         },
         {
@@ -73,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/awesome-chatgpt-trading",
             "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
             "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-            "stars": 1153,
-            "forks": 138,
+            "stars": 1156,
+            "forks": 137,
             "score": 99
         },
         {
@@ -84,9 +73,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "zhenbai123/GPT-code-video-skills",
             "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
             "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-            "stars": 1027,
-            "forks": 129,
+            "stars": 1062,
+            "forks": 132,
             "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "P-Accept",
+            "full_name": "mikutyan4/P-Accept",
+            "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues \u2014 blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+            "url": "https://github.com/mikutyan4/P-Accept",
+            "stars": 1270,
+            "forks": 81,
+            "score": 96
         },
         {
             "main_cat": "AI",
@@ -95,9 +95,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "xsser/agx",
             "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
             "url": "https://github.com/xsser/agx",
-            "stars": 705,
-            "forks": 78,
-            "score": 99
+            "stars": 717,
+            "forks": 79,
+            "score": 94
         },
         {
             "main_cat": "AI",
@@ -106,9 +106,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-fable",
             "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
             "url": "https://github.com/RitOnchain/awesome-free-fable",
-            "stars": 440,
+            "stars": 441,
             "forks": 59,
-            "score": 97
+            "score": 86
         },
         {
             "main_cat": "AI",
@@ -117,20 +117,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "lmdk321321/AI-API-Gateway-Rankings",
             "description": "AI API gateway ranking \u00b7 OpenAI API reseller \u00b7 Claude API relay \u00b7 cheapest OpenAI API gateway \u00b7 Claude API discount \u00b7 AI API proxy ranking \u00b7 GPT API gateway worldwide \u00b7 Codex API gateway \u00b7 Claude Code API relay \u00b7 AI API gateway comparison \u00b7 best AI API gateways \u00b7 AI API provider rankings \u00b7 third-party AI API providers \u00b7 LLM API provider comparison ",
             "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-            "stars": 737,
-            "forks": 34,
-            "score": 84
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-Xue",
-            "full_name": "aporiafox/AI-Xue",
-            "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-            "url": "https://github.com/aporiafox/AI-Xue",
-            "stars": 942,
-            "forks": 118,
-            "score": 77
+            "stars": 765,
+            "forks": 35,
+            "score": 80
         },
         {
             "main_cat": "AI",
@@ -139,20 +128,42 @@ const ALPHA_DATA_V2 = {
             "full_name": "DominikScholz/walzer",
             "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
             "url": "https://github.com/DominikScholz/walzer",
-            "stars": 813,
+            "stars": 818,
             "forks": 69,
             "score": 75
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "fde-cookbook",
-            "full_name": "priyankavergadia/fde-cookbook",
-            "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-            "url": "https://github.com/priyankavergadia/fde-cookbook",
-            "stars": 320,
-            "forks": 89,
-            "score": 72
+            "name": "AI-Xue",
+            "full_name": "aporiafox/AI-Xue",
+            "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+            "url": "https://github.com/aporiafox/AI-Xue",
+            "stars": 944,
+            "forks": 118,
+            "score": 74
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Uncensored-AI-Image-Video-Generator",
+            "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+            "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+            "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+            "stars": 351,
+            "forks": 0,
+            "score": 73
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "NSFW-AI-Image-Generator",
+            "full_name": "anissasandi17/NSFW-AI-Image-Generator",
+            "description": "NSFW AI image generator: realistic and anime photos of your own AI character, plus a prompt cheat sheet that fixes the usual misses. 18+ only. Start free: https://dchai.in/g/github.com/sn",
+            "url": "https://github.com/anissasandi17/NSFW-AI-Image-Generator",
+            "stars": 350,
+            "forks": 0,
+            "score": 73
         },
         {
             "main_cat": "AI",
@@ -161,20 +172,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "HyunSeob/droidpod",
             "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
             "url": "https://github.com/HyunSeob/droidpod",
-            "stars": 470,
-            "forks": 77,
-            "score": 68
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "GemBridge",
-            "full_name": "mingzi206-gh/GemBridge",
-            "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-            "url": "https://github.com/mingzi206-gh/GemBridge",
-            "stars": 685,
-            "forks": 74,
-            "score": 67
+            "stars": 494,
+            "forks": 81,
+            "score": 70
         },
         {
             "main_cat": "DePIN",
@@ -190,13 +190,35 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "RustXNG",
-            "full_name": "sahenjp/RustXNG",
-            "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
-            "url": "https://github.com/sahenjp/RustXNG",
-            "stars": 306,
-            "forks": 20,
+            "name": "GemBridge",
+            "full_name": "mingzi206-gh/GemBridge",
+            "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+            "url": "https://github.com/mingzi206-gh/GemBridge",
+            "stars": 707,
+            "forks": 74,
+            "score": 65
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "awesome-muse-prompts",
+            "full_name": "museaigen/awesome-muse-prompts",
+            "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+            "url": "https://github.com/museaigen/awesome-muse-prompts",
+            "stars": 382,
+            "forks": 49,
             "score": 62
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "weiyu-vibevideo-skills",
+            "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+            "description": "\u5582\u9c7c\u7684 AI \u526a\u8f91 Skills\uff0c\u5355\u6708\u6da8\u7c896w\uff1a\u4eba\u540e\u5927\u5b57 + \u5706\u7a97\u5173\u7cfb\u56fe\uff08Claude Code / Codex\uff09\uff0c\u4e2a\u4eba\u514d\u8d39\uff0c\u7981\u6b62\u5546\u7528 CC BY-NC-SA 4.0",
+            "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+            "stars": 565,
+            "forks": 80,
+            "score": 61
         },
         {
             "main_cat": "AI",
@@ -207,28 +229,6 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
             "stars": 717,
             "forks": 8,
-            "score": 61
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "weiyu-vibevideo-skills",
-            "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
-            "description": "\u5582\u9c7c\u7684 AI \u526a\u8f91 Skills\uff0c\u5355\u6708\u6da8\u7c896w\uff1a\u4eba\u540e\u5927\u5b57 + \u5706\u7a97\u5173\u7cfb\u56fe\uff08Claude Code / Codex\uff09\uff0c\u4e2a\u4eba\u514d\u8d39\uff0c\u7981\u6b62\u5546\u7528 CC BY-NC-SA 4.0",
-            "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-            "stars": 563,
-            "forks": 80,
-            "score": 61
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "jailbreak-ai",
-            "full_name": "51bodila/jailbreak-ai",
-            "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
-            "url": "https://github.com/51bodila/jailbreak-ai",
-            "stars": 324,
-            "forks": 49,
             "score": 58
         },
         {
@@ -238,9 +238,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "agnogad/ohmyrust",
             "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
             "url": "https://github.com/agnogad/ohmyrust",
-            "stars": 558,
+            "stars": 561,
             "forks": 45,
             "score": 56
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "lumo",
+            "full_name": "bubugx/lumo",
+            "description": "Lumo \u00b7 \u672c\u5730\u4f18\u5148\u7684 AI \u5de5\u4f5c\u53f0\uff0c\u652f\u6301 Agent \u534f\u4f5c\u3001\u63d2\u4ef6\u6269\u5c55\u4e0e\u79c1\u6709\u90e8\u7f72",
+            "url": "https://github.com/bubugx/lumo",
+            "stars": 479,
+            "forks": 3,
+            "score": 52
         },
         {
             "main_cat": "AI",
@@ -256,12 +267,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "lumo",
-            "full_name": "bubugx/lumo",
-            "description": "Lumo \u00b7 \u672c\u5730\u4f18\u5148\u7684 AI \u5de5\u4f5c\u53f0\uff0c\u652f\u6301 Agent \u534f\u4f5c\u3001\u63d2\u4ef6\u6269\u5c55\u4e0e\u79c1\u6709\u90e8\u7f72",
-            "url": "https://github.com/bubugx/lumo",
-            "stars": 461,
-            "forks": 3,
+            "name": "tastelab",
+            "full_name": "PostHog/tastelab",
+            "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+            "url": "https://github.com/PostHog/tastelab",
+            "stars": 437,
+            "forks": 11,
             "score": 51
         },
         {
@@ -271,20 +282,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "synvia-corp/Open-Higgsfield",
             "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
             "url": "https://github.com/synvia-corp/Open-Higgsfield",
-            "stars": 306,
-            "forks": 80,
+            "stars": 308,
+            "forks": 81,
             "score": 49
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "tastelab",
-            "full_name": "PostHog/tastelab",
-            "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
-            "url": "https://github.com/PostHog/tastelab",
-            "stars": 381,
-            "forks": 8,
-            "score": 48
         },
         {
             "main_cat": "AI",
@@ -293,7 +293,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "mirabase/mirabase",
             "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
             "url": "https://github.com/mirabase/mirabase",
-            "stars": 403,
+            "stars": 440,
             "forks": 4,
             "score": 47
         },
@@ -304,8 +304,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "michaelheina/threejs-cinematic-skill-for-agents",
             "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
             "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
-            "stars": 345,
-            "forks": 43,
+            "stars": 357,
+            "forks": 44,
             "score": 47
         },
         {
@@ -322,35 +322,13 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "namd",
-            "full_name": "bestbranchfast02/namd",
-            "description": "Runs local AI models with CPU and GPU backends plus an OpenAI-compatible API server in the Windows app Namd.",
-            "url": "https://github.com/bestbranchfast02/namd",
-            "stars": 169,
-            "forks": 0,
-            "score": 42
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "model-bunker",
             "full_name": "SaschaHeyer/model-bunker",
             "description": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
             "url": "https://github.com/SaschaHeyer/model-bunker",
             "stars": 70,
-            "forks": 13,
+            "forks": 14,
             "score": 37
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "nostos",
-            "full_name": "BinCVER/nostos",
-            "description": "Interactive AI world model with persistent 3D scene memory \u2014 explore, leave, and return to a consistent world while actors keep moving (Open Weights + Windows 11 single-GPU playable app)",
-            "url": "https://github.com/BinCVER/nostos",
-            "stars": 173,
-            "forks": 2,
-            "score": 36
         },
         {
             "main_cat": "AI",
@@ -361,7 +339,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/Hazrat-Ali9/API-Endpoint-Design-HTTP-Method",
             "stars": 57,
             "forks": 0,
-            "score": 33
+            "score": 32
         },
         {
             "main_cat": "Prediction Markets",
@@ -459,7 +437,7 @@ const ALPHA_DATA_V2 = {
             "description": "Top Stablecoin Crypto Payments (Opensource)  Star if you like it! ",
             "url": "https://github.com/ishandutta2007/Awesome-Stablecoin-Crypto-Payments",
             "stars": 0,
-            "forks": 3,
+            "forks": 4,
             "score": 30
         },
         {
@@ -641,6 +619,20 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
+            "title": "The Synchronic Web: Version 2",
+            "source": "ArXiv",
+            "type": "Research Alpha",
+            "color": "text-indigo-600",
+            "url": "http://arxiv.org/abs/2612.27152v1"
+        },
+        {
+            "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+            "source": "ArXiv",
+            "type": "Research Alpha",
+            "color": "text-indigo-600",
+            "url": "http://arxiv.org/abs/2612.27116v1"
+        },
+        {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
             "source": "Polymarket",
             "type": "Expectation",
@@ -648,5 +640,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-17 04:14"
+    "timestamp": "2026-12-17 11:24"
 };
