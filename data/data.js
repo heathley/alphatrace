@@ -7,19 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/all-uncensored-ai",
             "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
             "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 8245,
-            "forks": 893,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "zword",
-            "full_name": "sai2fast/zword",
-            "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-            "url": "https://github.com/sai2fast/zword",
-            "stars": 4477,
-            "forks": 536,
+            "stars": 8263,
+            "forks": 896,
             "score": 99
         },
         {
@@ -29,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-ai-apis",
             "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
             "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 3301,
-            "forks": 395,
+            "stars": 3304,
+            "forks": 396,
             "score": 99
         },
         {
@@ -40,8 +29,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "future-agi/omega",
             "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
             "url": "https://github.com/future-agi/omega",
-            "stars": 2481,
-            "forks": 86,
+            "stars": 2492,
+            "forks": 88,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI Agents",
+            "name": "bob",
+            "full_name": "Bndrwe/bob",
+            "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
+            "url": "https://github.com/Bndrwe/bob",
+            "stars": 2403,
+            "forks": 210,
             "score": 99
         },
         {
@@ -51,19 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "erkamyaman/sleepytoken",
             "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
             "url": "https://github.com/erkamyaman/sleepytoken",
-            "stars": 2332,
-            "forks": 219,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI Agents",
-            "name": "bob",
-            "full_name": "Bndrwe/bob",
-            "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-            "url": "https://github.com/Bndrwe/bob",
-            "stars": 2331,
-            "forks": 199,
+            "stars": 2345,
+            "forks": 220,
             "score": 99
         },
         {
@@ -84,7 +73,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "zhenbai123/GPT-code-video-skills",
             "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
             "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-            "stars": 1225,
+            "stars": 1230,
             "forks": 147,
             "score": 99
         },
@@ -95,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/awesome-chatgpt-trading",
             "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
             "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-            "stars": 1210,
-            "forks": 143,
+            "stars": 1212,
+            "forks": 142,
             "score": 99
         },
         {
@@ -106,19 +95,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "museaigen/awesome-muse-prompts",
             "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
             "url": "https://github.com/museaigen/awesome-muse-prompts",
-            "stars": 1144,
-            "forks": 154,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Global-AI-API-Gateway-Rankings",
-            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
-            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "stars": 866,
-            "forks": 23,
+            "stars": 1168,
+            "forks": 158,
             "score": 99
         },
         {
@@ -128,8 +106,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "huizhi-ai/AI-IAM",
             "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
             "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 862,
+            "stars": 877,
             "forks": 40,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Global-AI-API-Gateway-Rankings",
+            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
+            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "stars": 870,
+            "forks": 24,
             "score": 99
         },
         {
@@ -139,7 +128,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/lowb",
             "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
             "url": "https://github.com/xuliang2024/lowb",
-            "stars": 847,
+            "stars": 856,
             "forks": 99,
             "score": 99
         },
@@ -161,9 +150,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "rustyardorg/rustyard",
             "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
             "url": "https://github.com/rustyardorg/rustyard",
-            "stars": 887,
-            "forks": 73,
-            "score": 95
+            "stars": 900,
+            "forks": 75,
+            "score": 96
         },
         {
             "main_cat": "AI",
@@ -172,9 +161,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "mikutyan4/P-Accept",
             "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues \u2014 blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
             "url": "https://github.com/mikutyan4/P-Accept",
-            "stars": 1473,
+            "stars": 1480,
             "forks": 89,
-            "score": 90
+            "score": 91
         },
         {
             "main_cat": "AI",
@@ -194,7 +183,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "voyager-so/physika",
             "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
             "url": "https://github.com/voyager-so/physika",
-            "stars": 568,
+            "stars": 578,
             "forks": 40,
             "score": 82
         },
@@ -205,7 +194,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "xsser/agx",
             "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
             "url": "https://github.com/xsser/agx",
-            "stars": 778,
+            "stars": 779,
             "forks": 89,
             "score": 81
         },
@@ -216,20 +205,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "lmdk321321/AI-API-Gateway-Rankings",
             "description": "AI API gateway ranking \u00b7 OpenAI API reseller \u00b7 Claude API relay \u00b7 cheapest OpenAI API gateway \u00b7 Claude API discount \u00b7 AI API proxy ranking \u00b7 GPT API gateway worldwide \u00b7 Codex API gateway \u00b7 Claude Code API relay \u00b7 AI API gateway comparison \u00b7 best AI API gateways \u00b7 AI API provider rankings \u00b7 third-party AI API providers \u00b7 LLM API provider comparison ",
             "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-            "stars": 1023,
+            "stars": 1030,
             "forks": 37,
-            "score": 78
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "walzer",
-            "full_name": "DominikScholz/walzer",
-            "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-            "url": "https://github.com/DominikScholz/walzer",
-            "stars": 976,
-            "forks": 82,
-            "score": 73
+            "score": 79
         },
         {
             "main_cat": "AI",
@@ -249,42 +227,42 @@ const ALPHA_DATA_V2 = {
             "full_name": "HyunSeob/droidpod",
             "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
             "url": "https://github.com/HyunSeob/droidpod",
-            "stars": 626,
+            "stars": 633,
             "forks": 104,
             "score": 70
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "mirabase",
-            "full_name": "mirabase/mirabase",
-            "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-            "url": "https://github.com/mirabase/mirabase",
-            "stars": 1037,
-            "forks": 48,
-            "score": 68
-        },
-        {
-            "main_cat": "DePIN",
-            "sub_cat": null,
-            "name": "btcrecover-Enhanced",
-            "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
-            "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
-            "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
-            "stars": 474,
-            "forks": 52,
-            "score": 58
+            "name": "get-cheap-claude",
+            "full_name": "getcheap-dev/get-cheap-claude",
+            "description": "Claude API \u4e2d\u8f6c\u6d4b\u8bc4\uff5cAI\u4e2d\u8f6c\u7ad9\u5206\u7ec4\u5bf9\u6bd4",
+            "url": "https://github.com/getcheap-dev/get-cheap-claude",
+            "stars": 559,
+            "forks": 31,
+            "score": 67
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "unity-sentis",
-            "full_name": "patricia-alekseev/unity-sentis",
-            "description": "Unity Sentis runs neural network inference inside Unity projects, letting developers import ONNX models and use GPU compute for real-time AI in games and Windows apps.",
-            "url": "https://github.com/patricia-alekseev/unity-sentis",
-            "stars": 391,
-            "forks": 0,
-            "score": 57
+            "sub_cat": null,
+            "name": "get-cheap-ai",
+            "full_name": "getcheap-dev/get-cheap-ai",
+            "description": "AI\u4e2d\u8f6c\u7ad9\u63a8\u8350\uff5cAPI\u4e2d\u8f6c\u7ad9\u6d4b\u8bc4\u6392\u884c\u699c",
+            "url": "https://github.com/getcheap-dev/get-cheap-ai",
+            "stars": 553,
+            "forks": 31,
+            "score": 67
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "get-cheap-gpt",
+            "full_name": "getcheap-dev/get-cheap-gpt",
+            "description": "GPT / Codex \u4e2d\u8f6c\u6d4b\u8bc4\uff5cAI\u4e2d\u8f6c\u7ad9\u4e03\u65e5\u8d70\u52bf\u4e0e API \u4ef7\u683c",
+            "url": "https://github.com/getcheap-dev/get-cheap-gpt",
+            "stars": 539,
+            "forks": 34,
+            "score": 67
         },
         {
             "main_cat": "AI",
@@ -298,15 +276,26 @@ const ALPHA_DATA_V2 = {
             "score": 56
         },
         {
-            "main_cat": "AI",
+            "main_cat": "DePIN",
             "sub_cat": null,
-            "name": "patchmind-free-api-for-blender",
-            "full_name": "onuncapca1973/patchmind-free-api-for-blender",
-            "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-            "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-            "stars": 717,
-            "forks": 8,
-            "score": 53
+            "name": "btcrecover-Enhanced",
+            "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
+            "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+            "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+            "stars": 474,
+            "forks": 52,
+            "score": 56
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "unity-sentis",
+            "full_name": "patricia-alekseev/unity-sentis",
+            "description": "Unity Sentis runs neural network inference inside Unity projects, letting developers import ONNX models and use GPU compute for real-time AI in games and Windows apps.",
+            "url": "https://github.com/patricia-alekseev/unity-sentis",
+            "stars": 391,
+            "forks": 0,
+            "score": 54
         },
         {
             "main_cat": "AI",
@@ -315,8 +304,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "bubugx/lumo",
             "description": "Lumo \u00b7 \u672c\u5730\u4f18\u5148\u7684 AI \u5de5\u4f5c\u53f0\uff0c\u652f\u6301 Agent \u534f\u4f5c\u3001\u63d2\u4ef6\u6269\u5c55\u4e0e\u79c1\u6709\u90e8\u7f72",
             "url": "https://github.com/bubugx/lumo",
-            "stars": 654,
-            "forks": 11,
+            "stars": 661,
+            "forks": 13,
             "score": 53
         },
         {
@@ -328,6 +317,17 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/aisite209-dev/ai-model",
             "stars": 639,
             "forks": 5,
+            "score": 51
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "tastelab",
+            "full_name": "PostHog/tastelab",
+            "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+            "url": "https://github.com/PostHog/tastelab",
+            "stars": 560,
+            "forks": 19,
             "score": 51
         },
         {
@@ -364,56 +364,12 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
-            "main_cat": "Prediction Markets",
-            "sub_cat": null,
-            "name": "frontrow",
-            "full_name": "letranminhdat1516/frontrow",
-            "description": "Game-day mode for Solana prediction markets: every match you bet on, live on one 3D screen. Built on the Jupiter Prediction API.",
-            "url": "https://github.com/letranminhdat1516/frontrow",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Prediction Markets",
-            "sub_cat": null,
-            "name": "fineprint",
-            "full_name": "whizztimmy/fineprint",
-            "description": "Read the fine print before you bet. Pre-trade and portfolio check for prediction markets on Solana (Jupiter Predict).",
-            "url": "https://github.com/whizztimmy/fineprint",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "solana-pm-risk-dashboard",
-            "full_name": "Whenruq/solana-pm-risk-dashboard",
-            "description": "Read-only risk dashboard for Drift prediction (BET) markets on Solana mainnet \u2014 health scores from public on-chain data",
-            "url": "https://github.com/Whenruq/solana-pm-risk-dashboard",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "NBA_Over_Under_Models",
             "full_name": "logan-ge/NBA_Over_Under_Models",
             "description": "NBA Over/Under betting prediction model using neural networks trained on advanced boxscores and O/U betting data.",
             "url": "https://github.com/logan-ge/NBA_Over_Under_Models",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "9japr3dict",
-            "full_name": "Black-Samson/9japr3dict",
-            "description": "Naija prediction markets inside Telegram: bet YES/NO on Nigerian football, the naira and crypto from your group chat, settled on Solana via the PREDICT pm-AMM. Built for the Solana Perps & Prediction Markets Hackathon (devnet demo).",
-            "url": "https://github.com/Black-Samson/9japr3dict",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -432,23 +388,23 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
+            "name": "oracle-archive",
+            "full_name": "ArchibongHQ/oracle-archive",
+            "description": "ORACLE Agent is a football prediction engine to help a single power user test betting selections against a deterministic model with hard code-level gates that a language model cannot override.",
+            "url": "https://github.com/ArchibongHQ/oracle-archive",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
             "name": "StablePay",
             "full_name": "kyoya3510/StablePay",
             "description": "Stablecoin payment reconciliation under blockchain reorganizations",
             "url": "https://github.com/kyoya3510/StablePay",
             "stars": 0,
             "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "Awesome-Stablecoin-Crypto-Payments",
-            "full_name": "ishandutta2007/Awesome-Stablecoin-Crypto-Payments",
-            "description": "Top Stablecoin Crypto Payments (Opensource)  Star if you like it! ",
-            "url": "https://github.com/ishandutta2007/Awesome-Stablecoin-Crypto-Payments",
-            "stars": 0,
-            "forks": 5,
             "score": 30
         },
         {
@@ -502,17 +458,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "li-zimeng/AdaptivePay",
             "description": "Stablecoin payment scheduling research and reproducible testnet evaluation",
             "url": "https://github.com/li-zimeng/AdaptivePay",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "universal-payments",
-            "full_name": "georgia-borison/universal-payments",
-            "description": "MBA blockchain project: UUSD stablecoin P2P payments prototype on Arbitrum (Foundry + React)",
-            "url": "https://github.com/georgia-borison/universal-payments",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -684,5 +629,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-20 22:03"
+    "timestamp": "2026-12-21 01:45"
 };
