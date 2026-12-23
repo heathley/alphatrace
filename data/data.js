@@ -7,19 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/all-uncensored-ai",
             "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
             "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 8440,
-            "forks": 928,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "awesome-free-ai-apis",
-            "full_name": "RitOnchain/awesome-free-ai-apis",
-            "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-            "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 3363,
-            "forks": 403,
+            "stars": 8497,
+            "forks": 940,
             "score": 99
         },
         {
@@ -29,8 +18,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "Bndrwe/bob",
             "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 3241,
-            "forks": 282,
+            "stars": 3372,
+            "forks": 302,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "awesome-free-ai-apis",
+            "full_name": "RitOnchain/awesome-free-ai-apis",
+            "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+            "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+            "stars": 3369,
+            "forks": 403,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "future-agi/omega",
             "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
             "url": "https://github.com/future-agi/omega",
-            "stars": 2875,
-            "forks": 98,
+            "stars": 2943,
+            "forks": 104,
             "score": 99
         },
         {
@@ -51,7 +51,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
             "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
             "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-            "stars": 2238,
+            "stars": 2239,
             "forks": 5,
             "score": 99
         },
@@ -84,7 +84,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
             "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
             "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-            "stars": 1673,
+            "stars": 1672,
             "forks": 1,
             "score": 99
         },
@@ -95,30 +95,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "museaigen/awesome-muse-prompts",
             "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
             "url": "https://github.com/museaigen/awesome-muse-prompts",
-            "stars": 1507,
-            "forks": 205,
+            "stars": 1536,
+            "forks": 207,
             "score": 99
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "uncensored-ai-photo-video-generator",
-            "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
-            "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-            "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-            "stars": 1447,
-            "forks": 2,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "GPT-code-video-skills",
-            "full_name": "zhenbai123/GPT-code-video-skills",
-            "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
-            "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-            "stars": 1308,
-            "forks": 160,
+            "name": "rustyard",
+            "full_name": "rustyardorg/rustyard",
+            "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+            "url": "https://github.com/rustyardorg/rustyard",
+            "stars": 1330,
+            "forks": 119,
             "score": 99
         },
         {
@@ -145,13 +134,13 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "rustyard",
-            "full_name": "rustyardorg/rustyard",
-            "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-            "url": "https://github.com/rustyardorg/rustyard",
-            "stars": 1247,
-            "forks": 111,
+            "sub_cat": "AI General",
+            "name": "skyfall",
+            "full_name": "PycKamil/skyfall",
+            "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+            "url": "https://github.com/PycKamil/skyfall",
+            "stars": 1264,
+            "forks": 70,
             "score": 99
         },
         {
@@ -161,7 +150,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/lowb",
             "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
             "url": "https://github.com/xuliang2024/lowb",
-            "stars": 1041,
+            "stars": 1071,
             "forks": 121,
             "score": 99
         },
@@ -178,36 +167,25 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI Agents",
-            "name": "AI-IAM",
-            "full_name": "huizhi-ai/AI-IAM",
-            "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-            "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 823,
-            "forks": 37,
-            "score": 83
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Global-AI-API-Gateway-Rankings",
-            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
-            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "stars": 624,
-            "forks": 25,
-            "score": 81
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": null,
             "name": "Sharkode",
             "full_name": "challmy/Sharkode",
             "description": "\u7528\u624b\u673a\u63a5\u624b\u7535\u8111\u4e0a\u7684 Codex \u548c Cursor\uff0c\u67e5\u770b\u8fdb\u5ea6\u3001\u8bed\u97f3\u56de\u590d\u3001\u8fdc\u7a0b\u64cd\u4f5c\u3002Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
             "url": "https://github.com/challmy/Sharkode",
-            "stars": 513,
-            "forks": 98,
-            "score": 80
+            "stars": 519,
+            "forks": 100,
+            "score": 81
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI Agents",
+            "name": "AI-IAM",
+            "full_name": "huizhi-ai/AI-IAM",
+            "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+            "url": "https://github.com/huizhi-ai/AI-IAM",
+            "stars": 841,
+            "forks": 37,
+            "score": 79
         },
         {
             "main_cat": "AI",
@@ -216,9 +194,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "alesha-pro/weird-silicon",
             "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
             "url": "https://github.com/alesha-pro/weird-silicon",
-            "stars": 567,
+            "stars": 569,
             "forks": 78,
             "score": 78
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Global-AI-API-Gateway-Rankings",
+            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
+            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "stars": 630,
+            "forks": 28,
+            "score": 76
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "ai-motion-studio",
+            "full_name": "gmidave/ai-motion-studio",
+            "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+            "url": "https://github.com/gmidave/ai-motion-studio",
+            "stars": 478,
+            "forks": 65,
+            "score": 76
         },
         {
             "main_cat": "AI",
@@ -227,31 +227,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "HyunSeob/droidpod",
             "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
             "url": "https://github.com/HyunSeob/droidpod",
-            "stars": 884,
-            "forks": 132,
-            "score": 74
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agx",
-            "full_name": "xsser/agx",
-            "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-            "url": "https://github.com/xsser/agx",
-            "stars": 806,
-            "forks": 89,
-            "score": 74
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-API-Gateway-Rankings",
-            "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-            "description": "AI API gateway ranking \u00b7 OpenAI API reseller \u00b7 Claude API relay \u00b7 cheapest OpenAI API gateway \u00b7 Claude API discount \u00b7 AI API proxy ranking \u00b7 GPT API gateway worldwide \u00b7 Codex API gateway \u00b7 Claude Code API relay \u00b7 AI API gateway comparison \u00b7 best AI API gateways \u00b7 AI API provider rankings \u00b7 third-party AI API providers \u00b7 LLM API provider comparison ",
-            "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-            "stars": 1089,
-            "forks": 36,
-            "score": 71
+            "stars": 907,
+            "forks": 134,
+            "score": 75
         },
         {
             "main_cat": "AI",
@@ -260,8 +238,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "crispens/fanqiecli",
             "description": "\ud83c\udf45 \u756a\u8304\u5c0f\u8bf4\u4e0b\u8f7d\u5668 & \u514d\u8d39\u5728\u7ebf\u9605\u8bfb\u5668 \u00b7 \u5355\u6587\u4ef6 CLI \u4e0e AI Agent Skill | Fanqie Novel Downloader",
             "url": "https://github.com/crispens/fanqiecli",
-            "stars": 703,
-            "forks": 76,
+            "stars": 774,
+            "forks": 81,
+            "score": 72
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "agx",
+            "full_name": "xsser/agx",
+            "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+            "url": "https://github.com/xsser/agx",
+            "stars": 807,
+            "forks": 88,
             "score": 71
         },
         {
@@ -271,31 +260,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "voyager-so/physika",
             "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
             "url": "https://github.com/voyager-so/physika",
-            "stars": 630,
-            "forks": 45,
-            "score": 70
+            "stars": 640,
+            "forks": 46,
+            "score": 71
         },
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "awesome-free-ai",
-            "full_name": "KhairallahA/awesome-free-ai",
-            "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
-            "url": "https://github.com/KhairallahA/awesome-free-ai",
-            "stars": 545,
-            "forks": 64,
-            "score": 70
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "awesome-free-fable",
-            "full_name": "RitOnchain/awesome-free-fable",
-            "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-            "url": "https://github.com/RitOnchain/awesome-free-fable",
-            "stars": 531,
-            "forks": 71,
-            "score": 67
+            "name": "artex",
+            "full_name": "vunokfertoas/artex",
+            "description": "artex: an AI autonomous penetration-testing system \u2014 self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+            "url": "https://github.com/vunokfertoas/artex",
+            "stars": 512,
+            "forks": 11,
+            "score": 69
         },
         {
             "main_cat": "AI",
@@ -304,9 +282,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "loperdev/wingsuit",
             "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
             "url": "https://github.com/loperdev/wingsuit",
-            "stars": 568,
-            "forks": 27,
-            "score": 63
+            "stars": 570,
+            "forks": 39,
+            "score": 66
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "awesome-free-ai",
+            "full_name": "KhairallahA/awesome-free-ai",
+            "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+            "url": "https://github.com/KhairallahA/awesome-free-ai",
+            "stars": 547,
+            "forks": 66,
+            "score": 66
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "awesome-free-fable",
+            "full_name": "RitOnchain/awesome-free-fable",
+            "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+            "url": "https://github.com/RitOnchain/awesome-free-fable",
+            "stars": 532,
+            "forks": 71,
+            "score": 64
         },
         {
             "main_cat": "AI",
@@ -340,6 +340,17 @@ const ALPHA_DATA_V2 = {
             "stars": 391,
             "forks": 0,
             "score": 49
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI Agents",
+            "name": "phidata",
+            "full_name": "Celiknaledi1987/phidata",
+            "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+            "url": "https://github.com/Celiknaledi1987/phidata",
+            "stars": 34,
+            "forks": 0,
+            "score": 35
         },
         {
             "main_cat": "AI",
@@ -476,23 +487,23 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Stablecoin Infrastructure",
             "sub_cat": null,
-            "name": "liddie-woocommerce",
-            "full_name": "Liddie-dot-io/liddie-woocommerce",
-            "description": "Liddie Crypto Payments for WooCommerce: accept Bitcoin, stablecoins and other cryptocurrencies in your WooCommerce store.",
-            "url": "https://github.com/Liddie-dot-io/liddie-woocommerce",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
             "name": "allowance",
             "full_name": "ivokoby/allowance",
             "description": "Non-custodial recurring payments (subscriptions) with stablecoins on Cardano, built on contracts-library smart wallets.",
             "url": "https://github.com/ivokoby/allowance",
             "stars": 0,
             "forks": 1,
+            "score": 30
+        },
+        {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "liddie-woocommerce",
+            "full_name": "Liddie-dot-io/liddie-woocommerce",
+            "description": "Liddie Crypto Payments for WooCommerce: accept Bitcoin, stablecoins and other cryptocurrencies in your WooCommerce store.",
+            "url": "https://github.com/Liddie-dot-io/liddie-woocommerce",
+            "stars": 0,
+            "forks": 0,
             "score": 30
         },
         {
@@ -641,6 +652,20 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
+            "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+            "source": "ArXiv",
+            "type": "Research Alpha",
+            "color": "text-indigo-600",
+            "url": "http://arxiv.org/abs/2612.37740v1"
+        },
+        {
+            "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+            "source": "ArXiv",
+            "type": "Research Alpha",
+            "color": "text-indigo-600",
+            "url": "http://arxiv.org/abs/2612.37731v1"
+        },
+        {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
             "source": "Polymarket",
             "type": "Expectation",
@@ -648,5 +673,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-23 08:10"
+    "timestamp": "2026-12-23 16:12"
 };
