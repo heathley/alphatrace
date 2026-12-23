@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "51bodila/all-uncensored-ai",
             "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
             "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 8497,
-            "forks": 940,
+            "stars": 8522,
+            "forks": 944,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "Bndrwe/bob",
             "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 3372,
-            "forks": 302,
+            "stars": 3447,
+            "forks": 308,
             "score": 99
         },
         {
@@ -29,7 +29,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/awesome-free-ai-apis",
             "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
             "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 3369,
+            "stars": 3367,
             "forks": 403,
             "score": 99
         },
@@ -40,19 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "future-agi/omega",
             "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
             "url": "https://github.com/future-agi/omega",
-            "stars": 2943,
-            "forks": 104,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Anime-AI-Image-Video-Generator",
-            "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-            "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-            "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-            "stars": 2239,
-            "forks": 5,
+            "stars": 2982,
+            "forks": 106,
             "score": 99
         },
         {
@@ -69,67 +58,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Uncensored-AI-Image-Video-Generator",
-            "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-            "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-            "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
-            "stars": 1724,
-            "forks": 2,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-Girlfriend-Photo-Video-Generator",
-            "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-            "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-            "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-            "stars": 1672,
-            "forks": 1,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "awesome-muse-prompts",
-            "full_name": "museaigen/awesome-muse-prompts",
-            "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
-            "url": "https://github.com/museaigen/awesome-muse-prompts",
-            "stars": 1536,
-            "forks": 207,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "rustyard",
-            "full_name": "rustyardorg/rustyard",
-            "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-            "url": "https://github.com/rustyardorg/rustyard",
-            "stars": 1330,
-            "forks": 119,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-Futa-Manhwa-Generator",
-            "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
-            "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-            "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-            "stars": 1303,
-            "forks": 1,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "AI-Waifu-Generator",
-            "full_name": "arkanapatrick/AI-Waifu-Generator",
-            "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-            "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-            "stars": 1298,
-            "forks": 1,
+            "name": "Anime-AI-Image-Video-Generator",
+            "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+            "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+            "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+            "stars": 1928,
+            "forks": 6,
             "score": 99
         },
         {
@@ -139,8 +73,30 @@ const ALPHA_DATA_V2 = {
             "full_name": "PycKamil/skyfall",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "url": "https://github.com/PycKamil/skyfall",
-            "stars": 1264,
-            "forks": 70,
+            "stars": 1728,
+            "forks": 102,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "awesome-muse-prompts",
+            "full_name": "museaigen/awesome-muse-prompts",
+            "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+            "url": "https://github.com/museaigen/awesome-muse-prompts",
+            "stars": 1545,
+            "forks": 210,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "rustyard",
+            "full_name": "rustyardorg/rustyard",
+            "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+            "url": "https://github.com/rustyardorg/rustyard",
+            "stars": 1364,
+            "forks": 124,
             "score": 99
         },
         {
@@ -157,13 +113,57 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
+            "name": "Uncensored-AI-Image-Video-Generator",
+            "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+            "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+            "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+            "stars": 1430,
+            "forks": 2,
+            "score": 95
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "AI-Girlfriend-Photo-Video-Generator",
+            "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+            "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+            "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+            "stars": 1424,
+            "forks": 1,
+            "score": 94
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
             "name": "awesome-chatgpt-trading",
             "full_name": "51bodila/awesome-chatgpt-trading",
             "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
             "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-            "stars": 1225,
+            "stars": 1226,
             "forks": 147,
-            "score": 94
+            "score": 90
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "AI-Futa-Manhwa-Generator",
+            "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
+            "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+            "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+            "stars": 950,
+            "forks": 1,
+            "score": 83
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "AI-Waifu-Generator",
+            "full_name": "arkanapatrick/AI-Waifu-Generator",
+            "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+            "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+            "stars": 946,
+            "forks": 1,
+            "score": 82
         },
         {
             "main_cat": "AI",
@@ -172,7 +172,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "challmy/Sharkode",
             "description": "\u7528\u624b\u673a\u63a5\u624b\u7535\u8111\u4e0a\u7684 Codex \u548c Cursor\uff0c\u67e5\u770b\u8fdb\u5ea6\u3001\u8bed\u97f3\u56de\u590d\u3001\u8fdc\u7a0b\u64cd\u4f5c\u3002Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
             "url": "https://github.com/challmy/Sharkode",
-            "stars": 519,
+            "stars": 520,
             "forks": 100,
             "score": 81
         },
@@ -183,9 +183,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "huizhi-ai/AI-IAM",
             "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
             "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 841,
+            "stars": 846,
             "forks": 37,
             "score": 79
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Global-AI-API-Gateway-Rankings",
+            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
+            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "stars": 632,
+            "forks": 28,
+            "score": 76
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "droidpod",
+            "full_name": "HyunSeob/droidpod",
+            "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
+            "url": "https://github.com/HyunSeob/droidpod",
+            "stars": 924,
+            "forks": 135,
+            "score": 75
         },
         {
             "main_cat": "AI",
@@ -196,40 +218,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/alesha-pro/weird-silicon",
             "stars": 569,
             "forks": 78,
-            "score": 78
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Global-AI-API-Gateway-Rankings",
-            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
-            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "stars": 630,
-            "forks": 28,
-            "score": 76
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "ai-motion-studio",
-            "full_name": "gmidave/ai-motion-studio",
-            "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-            "url": "https://github.com/gmidave/ai-motion-studio",
-            "stars": 478,
-            "forks": 65,
-            "score": 76
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "droidpod",
-            "full_name": "HyunSeob/droidpod",
-            "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
-            "url": "https://github.com/HyunSeob/droidpod",
-            "stars": 907,
-            "forks": 134,
-            "score": 75
+            "score": 74
         },
         {
             "main_cat": "AI",
@@ -238,9 +227,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "crispens/fanqiecli",
             "description": "\ud83c\udf45 \u756a\u8304\u5c0f\u8bf4\u4e0b\u8f7d\u5668 & \u514d\u8d39\u5728\u7ebf\u9605\u8bfb\u5668 \u00b7 \u5355\u6587\u4ef6 CLI \u4e0e AI Agent Skill | Fanqie Novel Downloader",
             "url": "https://github.com/crispens/fanqiecli",
-            "stars": 774,
-            "forks": 81,
-            "score": 72
+            "stars": 792,
+            "forks": 84,
+            "score": 73
         },
         {
             "main_cat": "AI",
@@ -249,7 +238,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "xsser/agx",
             "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
             "url": "https://github.com/xsser/agx",
-            "stars": 807,
+            "stars": 808,
             "forks": 88,
             "score": 71
         },
@@ -260,9 +249,53 @@ const ALPHA_DATA_V2 = {
             "full_name": "voyager-so/physika",
             "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
             "url": "https://github.com/voyager-so/physika",
-            "stars": 640,
+            "stars": 642,
             "forks": 46,
             "score": 71
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "ai-motion-studio",
+            "full_name": "gmidave/ai-motion-studio",
+            "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+            "url": "https://github.com/gmidave/ai-motion-studio",
+            "stars": 491,
+            "forks": 65,
+            "score": 71
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "awesome-free-ai",
+            "full_name": "KhairallahA/awesome-free-ai",
+            "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+            "url": "https://github.com/KhairallahA/awesome-free-ai",
+            "stars": 552,
+            "forks": 66,
+            "score": 67
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "wingsuit",
+            "full_name": "loperdev/wingsuit",
+            "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
+            "url": "https://github.com/loperdev/wingsuit",
+            "stars": 572,
+            "forks": 45,
+            "score": 64
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "awesome-free-fable",
+            "full_name": "RitOnchain/awesome-free-fable",
+            "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+            "url": "https://github.com/RitOnchain/awesome-free-fable",
+            "stars": 533,
+            "forks": 71,
+            "score": 64
         },
         {
             "main_cat": "AI",
@@ -273,39 +306,6 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/vunokfertoas/artex",
             "stars": 512,
             "forks": 11,
-            "score": 69
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "wingsuit",
-            "full_name": "loperdev/wingsuit",
-            "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
-            "url": "https://github.com/loperdev/wingsuit",
-            "stars": 570,
-            "forks": 39,
-            "score": 66
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "awesome-free-ai",
-            "full_name": "KhairallahA/awesome-free-ai",
-            "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
-            "url": "https://github.com/KhairallahA/awesome-free-ai",
-            "stars": 547,
-            "forks": 66,
-            "score": 66
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "awesome-free-fable",
-            "full_name": "RitOnchain/awesome-free-fable",
-            "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-            "url": "https://github.com/RitOnchain/awesome-free-fable",
-            "stars": 532,
-            "forks": 71,
             "score": 64
         },
         {
@@ -318,17 +318,6 @@ const ALPHA_DATA_V2 = {
             "stars": 521,
             "forks": 7,
             "score": 54
-        },
-        {
-            "main_cat": "DePIN",
-            "sub_cat": null,
-            "name": "btcrecover-Enhanced",
-            "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
-            "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
-            "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
-            "stars": 422,
-            "forks": 48,
-            "score": 50
         },
         {
             "main_cat": "AI",
@@ -348,9 +337,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Celiknaledi1987/phidata",
             "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
             "url": "https://github.com/Celiknaledi1987/phidata",
-            "stars": 34,
+            "stars": 65,
             "forks": 0,
-            "score": 35
+            "score": 40
         },
         {
             "main_cat": "AI",
@@ -392,17 +381,6 @@ const ALPHA_DATA_V2 = {
             "full_name": "shubham-Alhat/lobotrades",
             "description": "A crypto trading game which allow users to bet up/down predictions and placce buy/sell market orders",
             "url": "https://github.com/shubham-Alhat/lobotrades",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "oracle-archive",
-            "full_name": "ArchibongHQ/oracle-archive",
-            "description": "ORACLE Agent is a football prediction engine to help a single power user test betting selections against a deterministic model with hard code-level gates that a language model cannot override.",
-            "url": "https://github.com/ArchibongHQ/oracle-archive",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -487,23 +465,23 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Stablecoin Infrastructure",
             "sub_cat": null,
-            "name": "allowance",
-            "full_name": "ivokoby/allowance",
-            "description": "Non-custodial recurring payments (subscriptions) with stablecoins on Cardano, built on contracts-library smart wallets.",
-            "url": "https://github.com/ivokoby/allowance",
-            "stars": 0,
-            "forks": 1,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
             "name": "liddie-woocommerce",
             "full_name": "Liddie-dot-io/liddie-woocommerce",
             "description": "Liddie Crypto Payments for WooCommerce: accept Bitcoin, stablecoins and other cryptocurrencies in your WooCommerce store.",
             "url": "https://github.com/Liddie-dot-io/liddie-woocommerce",
             "stars": 0,
             "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "allowance",
+            "full_name": "ivokoby/allowance",
+            "description": "Non-custodial recurring payments (subscriptions) with stablecoins on Cardano, built on contracts-library smart wallets.",
+            "url": "https://github.com/ivokoby/allowance",
+            "stars": 0,
+            "forks": 1,
             "score": 30
         },
         {
@@ -673,5 +651,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-23 16:12"
+    "timestamp": "2026-12-23 21:46"
 };
