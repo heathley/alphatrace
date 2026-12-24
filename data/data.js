@@ -2,46 +2,24 @@ const ALPHA_DATA_V2 = {
     "projects": [
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "all-uncensored-ai",
-            "full_name": "51bodila/all-uncensored-ai",
-            "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-            "url": "https://github.com/51bodila/all-uncensored-ai",
-            "stars": 8522,
-            "forks": 944,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": "AI Agents",
             "name": "bob",
             "full_name": "Bndrwe/bob",
             "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 3447,
-            "forks": 308,
+            "stars": 3521,
+            "forks": 317,
             "score": 99
         },
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "awesome-free-ai-apis",
-            "full_name": "RitOnchain/awesome-free-ai-apis",
-            "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-            "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-            "stars": 3367,
-            "forks": 403,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "omega",
-            "full_name": "future-agi/omega",
-            "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-            "url": "https://github.com/future-agi/omega",
-            "stars": 2982,
-            "forks": 106,
+            "name": "skyfall",
+            "full_name": "PycKamil/skyfall",
+            "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+            "url": "https://github.com/PycKamil/skyfall",
+            "stars": 1965,
+            "forks": 114,
             "score": 99
         },
         {
@@ -68,24 +46,13 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "skyfall",
-            "full_name": "PycKamil/skyfall",
-            "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-            "url": "https://github.com/PycKamil/skyfall",
-            "stars": 1728,
-            "forks": 102,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": null,
             "name": "awesome-muse-prompts",
             "full_name": "museaigen/awesome-muse-prompts",
             "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
             "url": "https://github.com/museaigen/awesome-muse-prompts",
-            "stars": 1545,
-            "forks": 210,
+            "stars": 1547,
+            "forks": 212,
             "score": 99
         },
         {
@@ -95,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "rustyardorg/rustyard",
             "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
             "url": "https://github.com/rustyardorg/rustyard",
-            "stars": 1364,
-            "forks": 124,
+            "stars": 1386,
+            "forks": 126,
             "score": 99
         },
         {
@@ -106,8 +73,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/lowb",
             "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
             "url": "https://github.com/xuliang2024/lowb",
-            "stars": 1071,
-            "forks": 121,
+            "stars": 1078,
+            "forks": 122,
             "score": 99
         },
         {
@@ -146,12 +113,34 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
+            "name": "slopsans",
+            "full_name": "context-dot-dev/slopsans",
+            "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
+            "url": "https://github.com/context-dot-dev/slopsans",
+            "stars": 443,
+            "forks": 10,
+            "score": 90
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
             "name": "AI-Futa-Manhwa-Generator",
             "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
             "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
             "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
             "stars": 950,
             "forks": 1,
+            "score": 83
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "Skypro",
+            "full_name": "tu95/Skypro",
+            "description": "Prevent target apps from detecting AI Computer Use clicks on macOS \u2014 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
+            "url": "https://github.com/tu95/Skypro",
+            "stars": 453,
+            "forks": 154,
             "score": 83
         },
         {
@@ -183,9 +172,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "huizhi-ai/AI-IAM",
             "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
             "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 846,
+            "stars": 856,
             "forks": 37,
-            "score": 79
+            "score": 80
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "piratecontextprotocol",
+            "full_name": "thom-heinrich/piratecontextprotocol",
+            "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+            "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+            "stars": 514,
+            "forks": 14,
+            "score": 77
         },
         {
             "main_cat": "AI",
@@ -201,13 +201,13 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "droidpod",
-            "full_name": "HyunSeob/droidpod",
-            "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
-            "url": "https://github.com/HyunSeob/droidpod",
-            "stars": 924,
-            "forks": 135,
-            "score": 75
+            "name": "fanqiecli",
+            "full_name": "crispens/fanqiecli",
+            "description": "\ud83c\udf45 \u756a\u8304\u5c0f\u8bf4\u4e0b\u8f7d\u5668 & \u514d\u8d39\u5728\u7ebf\u9605\u8bfb\u5668 \u00b7 \u5355\u6587\u4ef6 CLI \u4e0e AI Agent Skill | Fanqie Novel Downloader",
+            "url": "https://github.com/crispens/fanqiecli",
+            "stars": 800,
+            "forks": 87,
+            "score": 74
         },
         {
             "main_cat": "AI",
@@ -216,20 +216,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "alesha-pro/weird-silicon",
             "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
             "url": "https://github.com/alesha-pro/weird-silicon",
-            "stars": 569,
+            "stars": 572,
             "forks": 78,
             "score": 74
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "fanqiecli",
-            "full_name": "crispens/fanqiecli",
-            "description": "\ud83c\udf45 \u756a\u8304\u5c0f\u8bf4\u4e0b\u8f7d\u5668 & \u514d\u8d39\u5728\u7ebf\u9605\u8bfb\u5668 \u00b7 \u5355\u6587\u4ef6 CLI \u4e0e AI Agent Skill | Fanqie Novel Downloader",
-            "url": "https://github.com/crispens/fanqiecli",
-            "stars": 792,
-            "forks": 84,
-            "score": 73
+            "name": "ai-motion-studio",
+            "full_name": "gmidave/ai-motion-studio",
+            "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+            "url": "https://github.com/gmidave/ai-motion-studio",
+            "stars": 497,
+            "forks": 66,
+            "score": 72
         },
         {
             "main_cat": "AI",
@@ -249,19 +249,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "voyager-so/physika",
             "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
             "url": "https://github.com/voyager-so/physika",
-            "stars": 642,
+            "stars": 644,
             "forks": 46,
-            "score": 71
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "ai-motion-studio",
-            "full_name": "gmidave/ai-motion-studio",
-            "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-            "url": "https://github.com/gmidave/ai-motion-studio",
-            "stars": 491,
-            "forks": 65,
             "score": 71
         },
         {
@@ -271,8 +260,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "KhairallahA/awesome-free-ai",
             "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
             "url": "https://github.com/KhairallahA/awesome-free-ai",
-            "stars": 552,
-            "forks": 66,
+            "stars": 555,
+            "forks": 67,
             "score": 67
         },
         {
@@ -282,8 +271,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "loperdev/wingsuit",
             "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
             "url": "https://github.com/loperdev/wingsuit",
-            "stars": 572,
-            "forks": 45,
+            "stars": 574,
+            "forks": 48,
             "score": 64
         },
         {
@@ -311,6 +300,17 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
+            "name": "cpp-motion-guide",
+            "full_name": "cth9191/cpp-motion-guide",
+            "description": "Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts.",
+            "url": "https://github.com/cth9191/cpp-motion-guide",
+            "stars": 447,
+            "forks": 58,
+            "score": 56
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
             "name": "stock-research",
             "full_name": "bharinosha/stock-research",
             "description": "stock research \u2014 open-source AI agent skills for stock analysis, options research and financial research.",
@@ -328,7 +328,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/patricia-alekseev/unity-sentis",
             "stars": 391,
             "forks": 0,
-            "score": 49
+            "score": 47
         },
         {
             "main_cat": "AI",
@@ -337,7 +337,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "Celiknaledi1987/phidata",
             "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
             "url": "https://github.com/Celiknaledi1987/phidata",
-            "stars": 65,
+            "stars": 87,
             "forks": 0,
             "score": 40
         },
@@ -355,12 +355,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "API-Endpoint-Design-HTTP-Method",
-            "full_name": "Hazrat-Ali9/API-Endpoint-Design-HTTP-Method",
-            "description": "\ud83d\udc54 API \ud83e\uddba Endpoint \ud83d\udcd2 Design \ud83d\udcd3 HTTP \ud83d\udcda Methods \ud83d\udcd9 Engineering \ud83d\udcd8 is \ud83d\udcd7 a \ud83d\udcd5 knowledge \ud83d\udcd4 hub \ud83c\udfeefocused \ud83c\udfa5 on \u260e designing \ud83d\udcdf predictable \ud83d\udcfb maintainable \ud83c\udf92 secure \ud83d\udc57 scalable \ud83d\udecd HTTP \ud83d\udc60 APIs \ud83e\ude73 It \ud83d\udce0 explores \ud83d\udcfd how \u2696 to \ud83d\udd11 structure \ud83e\udea3 endpoints \ud83e\udeac standardize \ud83d\udcb0 responses \ud83d\udcf2 manage \ud83d\udca0 errors \ud83e\udd4e establish \ud83c\udf81 consistent \ud83c\udfc0 API \ud83c\udfae contracts \ud83e\uddf8",
-            "url": "https://github.com/Hazrat-Ali9/API-Endpoint-Design-HTTP-Method",
-            "stars": 59,
-            "forks": 0,
+            "name": "portal-wiki",
+            "full_name": "notwitcheer/portal-wiki",
+            "description": "Research and knowledge-base Nous Portal profile for Karpathy's llm-wiki / Obsidian pattern: planner + parallel source-reader delegation, strict grounding and raw/ immutability SOUL, bundled wiki-research-fanout skill, paused weekly wiki-lint cron, and probed low-cost Portal models.",
+            "url": "https://github.com/notwitcheer/portal-wiki",
+            "stars": 16,
+            "forks": 1,
             "score": 31
         },
         {
@@ -454,43 +454,10 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "Stablecoin Infrastructure",
             "sub_cat": null,
-            "name": "hopperpay",
-            "full_name": "risadeden76/hopperpay",
-            "description": "HopperPay \u2014 stablecoin payment links routed multi-hop on Solana via MultiHopper (devnet)",
-            "url": "https://github.com/risadeden76/hopperpay",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
             "name": "liddie-woocommerce",
             "full_name": "Liddie-dot-io/liddie-woocommerce",
             "description": "Liddie Crypto Payments for WooCommerce: accept Bitcoin, stablecoins and other cryptocurrencies in your WooCommerce store.",
             "url": "https://github.com/Liddie-dot-io/liddie-woocommerce",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "allowance",
-            "full_name": "ivokoby/allowance",
-            "description": "Non-custodial recurring payments (subscriptions) with stablecoins on Cardano, built on contracts-library smart wallets.",
-            "url": "https://github.com/ivokoby/allowance",
-            "stars": 0,
-            "forks": 1,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "AgentPay",
-            "full_name": "firmanyuansyach/AgentPay",
-            "description": "AgentPay \u2014 Autonomous AI Payment Agent on Aevum (stablecoin payments by an AI agent on the Aevum testnet)",
-            "url": "https://github.com/firmanyuansyach/AgentPay",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -630,20 +597,6 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
-            "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
-            "source": "ArXiv",
-            "type": "Research Alpha",
-            "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.37740v1"
-        },
-        {
-            "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-            "source": "ArXiv",
-            "type": "Research Alpha",
-            "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.37731v1"
-        },
-        {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
             "source": "Polymarket",
             "type": "Expectation",
@@ -651,5 +604,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-23 21:46"
+    "timestamp": "2026-12-24 02:09"
 };
