@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "yetone/alma",
             "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
             "url": "https://github.com/yetone/alma",
-            "stars": 4740,
-            "forks": 776,
+            "stars": 4973,
+            "forks": 805,
             "score": 99
         },
         {
@@ -16,10 +16,10 @@ const ALPHA_DATA_V2 = {
             "sub_cat": "AI Agents",
             "name": "bob",
             "full_name": "Bndrwe/bob",
-            "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+            "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 4059,
-            "forks": 371,
+            "stars": 4095,
+            "forks": 375,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "PycKamil/skyfall",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "url": "https://github.com/PycKamil/skyfall",
-            "stars": 2901,
-            "forks": 203,
+            "stars": 2929,
+            "forks": 206,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "cvhris144/uncensored-ai-photo-video-generators",
             "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
             "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-            "stars": 2546,
-            "forks": 7,
+            "stars": 2584,
+            "forks": 8,
             "score": 99
         },
         {
@@ -51,7 +51,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
             "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
             "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
-            "stars": 2373,
+            "stars": 2374,
             "forks": 6,
             "score": 99
         },
@@ -62,7 +62,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
             "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
             "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-            "stars": 2362,
+            "stars": 2361,
             "forks": 4,
             "score": 99
         },
@@ -95,8 +95,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "rustyardorg/rustyard",
             "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
             "url": "https://github.com/rustyardorg/rustyard",
-            "stars": 1652,
-            "forks": 153,
+            "stars": 1675,
+            "forks": 156,
             "score": 99
         },
         {
@@ -106,7 +106,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/lowb",
             "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
             "url": "https://github.com/xuliang2024/lowb",
-            "stars": 1198,
+            "stars": 1204,
             "forks": 138,
             "score": 99
         },
@@ -117,8 +117,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "tu95/Skypro",
             "description": "Prevent target apps from detecting AI Computer Use clicks on macOS \u2014 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
             "url": "https://github.com/tu95/Skypro",
-            "stars": 936,
-            "forks": 228,
+            "stars": 969,
+            "forks": 233,
             "score": 99
         },
         {
@@ -128,19 +128,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "ConnorAILaurent/PawMuse",
             "description": "\ud83d\udc3e PawMuse (\u722a\u8bed) \u2014 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65 AI \u4f34\u5ba0\uff08Yamaha C5 \u56db\u624b\u8054\u5f39 \u00b7 AI \u6668\u665a\u62a5 \u00b7 4\u5e2d\u4e91\u7aef\u5408\u79df \u00b7 \u5b9e\u5ba0\u7167 0.1s \u53d8 3D\uff09| Live 3D Desktop AI Pet for macOS, Windows & Web",
             "url": "https://github.com/ConnorAILaurent/PawMuse",
-            "stars": 704,
-            "forks": 34,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "slopsans",
-            "full_name": "context-dot-dev/slopsans",
-            "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
-            "url": "https://github.com/context-dot-dev/slopsans",
-            "stars": 639,
-            "forks": 17,
+            "stars": 723,
+            "forks": 36,
             "score": 99
         },
         {
@@ -150,9 +139,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "thom-heinrich/piratecontextprotocol",
             "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
             "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-            "stars": 905,
-            "forks": 30,
-            "score": 94
+            "stars": 943,
+            "forks": 35,
+            "score": 97
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "slopsans",
+            "full_name": "context-dot-dev/slopsans",
+            "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
+            "url": "https://github.com/context-dot-dev/slopsans",
+            "stars": 648,
+            "forks": 18,
+            "score": 90
         },
         {
             "main_cat": "AI",
@@ -161,7 +161,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "huizhi-ai/AI-IAM",
             "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
             "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 1055,
+            "stars": 1060,
             "forks": 44,
             "score": 81
         },
@@ -194,7 +194,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
             "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
             "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-            "stars": 950,
+            "stars": 951,
             "forks": 2,
             "score": 73
         },
@@ -205,7 +205,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "arkanapatrick/AI-Waifu-Generator",
             "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
             "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-            "stars": 948,
+            "stars": 949,
             "forks": 1,
             "score": 73
         },
@@ -216,7 +216,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "gmidave/ai-motion-studio",
             "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
             "url": "https://github.com/gmidave/ai-motion-studio",
-            "stars": 592,
+            "stars": 598,
             "forks": 79,
             "score": 71
         },
@@ -252,17 +252,6 @@ const ALPHA_DATA_V2 = {
             "stars": 578,
             "forks": 82,
             "score": 67
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "agx",
-            "full_name": "xsser/agx",
-            "description": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-            "url": "https://github.com/xsser/agx",
-            "stars": 812,
-            "forks": 88,
-            "score": 66
         },
         {
             "main_cat": "AI",
@@ -304,8 +293,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "loperdev/wingsuit",
             "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
             "url": "https://github.com/loperdev/wingsuit",
-            "stars": 579,
-            "forks": 58,
+            "stars": 578,
+            "forks": 59,
             "score": 61
         },
         {
@@ -315,8 +304,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "cybopal/PauliBot",
             "description": "Full-duplex omni-modal AI assistant for Computer Use & Robot Use by CyboPal Lab",
             "url": "https://github.com/cybopal/PauliBot",
-            "stars": 551,
-            "forks": 53,
+            "stars": 559,
+            "forks": 55,
+            "score": 59
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "awesome-free-fable",
+            "full_name": "RitOnchain/awesome-free-fable",
+            "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+            "url": "https://github.com/RitOnchain/awesome-free-fable",
+            "stars": 540,
+            "forks": 73,
             "score": 59
         },
         {
@@ -326,9 +326,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Celiknaledi1987/phidata",
             "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
             "url": "https://github.com/Celiknaledi1987/phidata",
-            "stars": 267,
+            "stars": 269,
             "forks": 0,
-            "score": 56
+            "score": 52
         },
         {
             "main_cat": "AI",
@@ -337,7 +337,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "bestbranchfast02/namd",
             "description": "Runs local AI models with CPU and GPU backends plus an OpenAI-compatible API server in the Windows app Namd.",
             "url": "https://github.com/bestbranchfast02/namd",
-            "stars": 401,
+            "stars": 404,
             "forks": 0,
             "score": 43
         },
@@ -403,6 +403,17 @@ const ALPHA_DATA_V2 = {
             "full_name": "anazoro001/blockchain-stablecoin-payments-for-banks",
             "description": "A comparison of blockchains for bank stablecoin payments, covering Rayls, JPMD, EURqi and Swift, with reproducible on-chain USDr escrow analysis.",
             "url": "https://github.com/anazoro001/blockchain-stablecoin-payments-for-banks",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "bank-stablecoin-rails-field-test",
+            "full_name": "vigneshwar999/bank-stablecoin-rails-field-test",
+            "description": "Field test: one stablecoin payment on Rayls Mainnet vs transfers on Ethereum, Base, Solana and Tron. Data, method and sources.",
+            "url": "https://github.com/vigneshwar999/bank-stablecoin-rails-field-test",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -518,39 +529,6 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "settlement-leg-evidence",
-            "full_name": "MsingathiM/settlement-leg-evidence",
-            "description": "Instrument-neutral settlement-leg evidence profile and validator for ISO 20022 payments settled on tokenised money (stablecoins, tokenised deposits)",
-            "url": "https://github.com/MsingathiM/settlement-leg-evidence",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI Agents",
-            "name": "Audio-Studio-Multi-Agent-MCP",
-            "full_name": "alidaghighi/Audio-Studio-Multi-Agent-MCP",
-            "description": "A cross-platform, local-first, multi-agent Model Context Protocol (MCP) server that lets AI agents open, inspect, edit, mix, master, export, and QA-validate audio inside an unmodified local installation of HeyPuter Audio Studio",
-            "url": "https://github.com/alidaghighi/Audio-Studio-Multi-Agent-MCP",
-            "stars": 2,
-            "forks": 1,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "BlockChain_Assigment_Custom_CCIP",
-            "full_name": "muhammadibsam63/BlockChain_Assigment_Custom_CCIP",
-            "description": "Nexora Custom CCIP Protocol: cross-chain messaging and token transfers on official Chainlink CCIP (Solidity + Foundry)",
-            "url": "https://github.com/muhammadibsam63/BlockChain_Assigment_Custom_CCIP",
-            "stars": 1,
-            "forks": 0,
-            "score": 30
-        },
-        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "Perihelion",
@@ -558,6 +536,17 @@ const ALPHA_DATA_V2 = {
             "description": "Perihelion \u2014 A decentralized financial risk-testing protocol on Stellar, combining AI-driven adversarial testing, oracle-calibrated risk claims, Soroban-based verification, and automatic bounty payouts. Don't backtest. Cross-examine.",
             "url": "https://github.com/nerain-prakas/Perihelion",
             "stars": 1,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "Cross-Chain-Rebase-Token",
+            "full_name": "therealWiliiam/Cross-Chain-Rebase-Token",
+            "description": "A cross-chain rebasing ERC-20 token protocol built with Solidity, Foundry, and Chainlink Cross-Chain Interoperability Protocol (CCIP).  The project combines interest-bearing token mechanics with cross-chain interoperability, allowing users to transfer rebasing tokens across supported blockchain networks while preserving their accrued interest.",
+            "url": "https://github.com/therealWiliiam/Cross-Chain-Rebase-Token",
+            "stars": 0,
             "forks": 0,
             "score": 30
         },
@@ -579,6 +568,17 @@ const ALPHA_DATA_V2 = {
             "full_name": "killauxy/TokenDeFiKit",
             "description": "TokenDeFiKit enables real-time cross-chain smart contract execution, leveraging automated liquidity management within a decentralized layer protocol.",
             "url": "https://github.com/killauxy/TokenDeFiKit",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "table-protocol",
+            "full_name": "openfantasymap/table-protocol",
+            "description": "Tabula: a shared table protocol for tabletop RPG groups. One party context (seats, characters, calendar, holdings), a hash-chained log of master and player messages, sealed handouts, and system models for cross-system downtime.",
+            "url": "https://github.com/openfantasymap/table-protocol",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -607,5 +607,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-25 21:51"
+    "timestamp": "2026-12-26 01:58"
 };
