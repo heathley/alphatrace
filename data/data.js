@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "yetone/alma",
             "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
             "url": "https://github.com/yetone/alma",
-            "stars": 6817,
-            "forks": 1058,
+            "stars": 6971,
+            "forks": 1076,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "Bndrwe/bob",
             "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 4380,
-            "forks": 401,
+            "stars": 4403,
+            "forks": 403,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "PycKamil/skyfall",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "url": "https://github.com/PycKamil/skyfall",
-            "stars": 3155,
-            "forks": 246,
+            "stars": 3162,
+            "forks": 251,
             "score": 99
         },
         {
@@ -40,7 +40,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
             "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
             "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-            "stars": 2911,
+            "stars": 2987,
             "forks": 5,
             "score": 99
         },
@@ -51,7 +51,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
             "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
             "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-            "stars": 2563,
+            "stars": 2615,
             "forks": 4,
             "score": 99
         },
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
             "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
             "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
-            "stars": 2381,
-            "forks": 7,
+            "stars": 2382,
+            "forks": 8,
             "score": 99
         },
         {
@@ -84,7 +84,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "superdesk-one/superdesk",
             "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
             "url": "https://github.com/superdesk-one/superdesk",
-            "stars": 2045,
+            "stars": 2052,
             "forks": 1,
             "score": 99
         },
@@ -102,23 +102,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "rustyard",
-            "full_name": "rustyardorg/rustyard",
-            "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-            "url": "https://github.com/rustyardorg/rustyard",
-            "stars": 1832,
-            "forks": 174,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
             "name": "lowb",
             "full_name": "xuliang2024/lowb",
             "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
             "url": "https://github.com/xuliang2024/lowb",
-            "stars": 1325,
-            "forks": 152,
+            "stars": 1330,
+            "forks": 153,
             "score": 99
         },
         {
@@ -128,8 +117,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "thom-heinrich/piratecontextprotocol",
             "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
             "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-            "stars": 1171,
-            "forks": 74,
+            "stars": 1194,
+            "forks": 75,
             "score": 99
         },
         {
@@ -139,20 +128,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "tu95/Skypro",
             "description": "Prevent target apps from detecting AI Computer Use clicks on macOS \u2014 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
             "url": "https://github.com/tu95/Skypro",
-            "stars": 1143,
-            "forks": 265,
+            "stars": 1149,
+            "forks": 266,
             "score": 99
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "ai-best-video-tool",
-            "full_name": "IA-pour-adultes/ai-best-video-tool",
-            "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-            "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-            "stars": 1937,
-            "forks": 0,
-            "score": 90
+            "name": "OpenFactory",
+            "full_name": "AgentlyLabs/OpenFactory",
+            "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+            "url": "https://github.com/AgentlyLabs/OpenFactory",
+            "stars": 568,
+            "forks": 51,
+            "score": 94
         },
         {
             "main_cat": "AI",
@@ -161,7 +150,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "starixs/StarDive",
             "description": "Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. \u539f\u751f\u8bed\u97f3\u684c\u9762 AI Agent\uff0c\u4eba\u673a\u4ea4\u4e92\u65b0\u8303\u5f0f\u3002",
             "url": "https://github.com/starixs/StarDive",
-            "stars": 1040,
+            "stars": 1054,
             "forks": 146,
             "score": 88
         },
@@ -172,9 +161,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "context-dot-dev/slopsans",
             "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
             "url": "https://github.com/context-dot-dev/slopsans",
-            "stars": 714,
+            "stars": 718,
             "forks": 22,
-            "score": 87
+            "score": 80
         },
         {
             "main_cat": "AI",
@@ -183,7 +172,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "huizhi-ai/AI-IAM",
             "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
             "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 1149,
+            "stars": 1151,
             "forks": 45,
             "score": 77
         },
@@ -194,9 +183,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "gmidave/ai-motion-studio",
             "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
             "url": "https://github.com/gmidave/ai-motion-studio",
-            "stars": 664,
+            "stars": 670,
             "forks": 98,
             "score": 70
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Sharkode",
+            "full_name": "challmy/Sharkode",
+            "description": "\u7528\u624b\u673a\u63a5\u624b\u7535\u8111\u4e0a\u7684 Codex \u548c Cursor\uff0c\u67e5\u770b\u8fdb\u5ea6\u3001\u8bed\u97f3\u56de\u590d\u3001\u8fdc\u7a0b\u64cd\u4f5c\u3002Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
+            "url": "https://github.com/challmy/Sharkode",
+            "stars": 570,
+            "forks": 117,
+            "score": 69
         },
         {
             "main_cat": "AI",
@@ -222,14 +222,25 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "PauliBot",
+            "full_name": "cybopal/PauliBot",
+            "description": "Full-duplex omni-modal AI assistant for Computer Use & Robot Use by CyboPal Lab",
+            "url": "https://github.com/cybopal/PauliBot",
+            "stars": 759,
+            "forks": 71,
+            "score": 64
+        },
+        {
+            "main_cat": "AI",
             "sub_cat": null,
             "name": "hyperframes",
             "full_name": "binkljinokef/hyperframes",
             "description": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
             "url": "https://github.com/binkljinokef/hyperframes",
-            "stars": 742,
+            "stars": 785,
             "forks": 23,
-            "score": 62
+            "score": 63
         },
         {
             "main_cat": "AI",
@@ -238,7 +249,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "voyager-so/physika",
             "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python.",
             "url": "https://github.com/voyager-so/physika",
-            "stars": 706,
+            "stars": 718,
             "forks": 48,
             "score": 62
         },
@@ -255,17 +266,6 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "PauliBot",
-            "full_name": "cybopal/PauliBot",
-            "description": "Full-duplex omni-modal AI assistant for Computer Use & Robot Use by CyboPal Lab",
-            "url": "https://github.com/cybopal/PauliBot",
-            "stars": 719,
-            "forks": 60,
-            "score": 61
-        },
-        {
-            "main_cat": "AI",
             "sub_cat": null,
             "name": "Global-AI-API-Gateway-Rankings",
             "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
@@ -277,6 +277,28 @@ const ALPHA_DATA_V2 = {
         },
         {
             "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "wingsuit",
+            "full_name": "loperdev/wingsuit",
+            "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
+            "url": "https://github.com/loperdev/wingsuit",
+            "stars": 583,
+            "forks": 65,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "awesome-free-ai",
+            "full_name": "KhairallahA/awesome-free-ai",
+            "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+            "url": "https://github.com/KhairallahA/awesome-free-ai",
+            "stars": 570,
+            "forks": 72,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
             "sub_cat": "AI Agents",
             "name": "phidata",
             "full_name": "Celiknaledi1987/phidata",
@@ -284,7 +306,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/Celiknaledi1987/phidata",
             "stars": 437,
             "forks": 0,
-            "score": 61
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -295,7 +317,7 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/chaochavez6098/llama-factory",
             "stars": 440,
             "forks": 0,
-            "score": 61
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -304,9 +326,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "deshmukhsheng74/koboldcpp",
             "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
             "url": "https://github.com/deshmukhsheng74/koboldcpp",
-            "stars": 438,
+            "stars": 439,
             "forks": 0,
-            "score": 61
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -315,9 +337,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "rainworks1989/llama-cpp",
             "description": "Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
             "url": "https://github.com/rainworks1989/llama-cpp",
-            "stars": 438,
+            "stars": 439,
             "forks": 0,
-            "score": 61
+            "score": 57
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "triton-inference-server",
+            "full_name": "mbutler65/triton-inference-server",
+            "description": "Triton Inference Server is an open source inference serving platform that deploys trained AI models across CPUs and GPUs.",
+            "url": "https://github.com/mbutler65/triton-inference-server",
+            "stars": 437,
+            "forks": 0,
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -328,51 +361,29 @@ const ALPHA_DATA_V2 = {
             "url": "https://github.com/ramosrajiv9/deepspeed",
             "stars": 436,
             "forks": 0,
-            "score": 61
+            "score": 57
         },
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "triton-inference-server",
-            "full_name": "mbutler65/triton-inference-server",
-            "description": "Triton Inference Server is an open source inference serving platform that deploys trained AI models across CPUs and GPUs.",
-            "url": "https://github.com/mbutler65/triton-inference-server",
-            "stars": 436,
-            "forks": 0,
-            "score": 61
+            "name": "artex",
+            "full_name": "vunokfertoas/artex",
+            "description": "artex: an AI autonomous penetration-testing system \u2014 self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+            "url": "https://github.com/vunokfertoas/artex",
+            "stars": 579,
+            "forks": 13,
+            "score": 56
         },
         {
             "main_cat": "AI",
-            "sub_cat": null,
-            "name": "steinberg-spectralayers-pro-11",
-            "full_name": "seagitbyte1990/steinberg-spectralayers-pro-11",
-            "description": "Steinberg Spectralayers Pro 11 is an audio editing and spectral repair tool for Windows. Supports AI-assisted unmixing, spectral editing and layer-based restoration.",
-            "url": "https://github.com/seagitbyte1990/steinberg-spectralayers-pro-11",
-            "stars": 629,
+            "sub_cat": "AI General",
+            "name": "unity-sentis",
+            "full_name": "patricia-alekseev/unity-sentis",
+            "description": "Unity Sentis runs neural network inference inside Unity projects, letting developers import ONNX models and use GPU compute for real-time AI in games and Windows apps.",
+            "url": "https://github.com/patricia-alekseev/unity-sentis",
+            "stars": 392,
             "forks": 0,
-            "score": 49
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "jetbrains-rustrover-2024-3",
-            "full_name": "martinezmarta25/jetbrains-rustrover-2024-3",
-            "description": "JetBrains RustRover 2024.3 is an IDE for Rust development on Windows. Includes a dedicated debugger, Cargo integration and AI-assisted code completion.",
-            "url": "https://github.com/martinezmarta25/jetbrains-rustrover-2024-3",
-            "stars": 618,
-            "forks": 0,
-            "score": 49
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "tal-u-no-lx",
-            "full_name": "Labsandwhite66/tal-u-no-lx",
-            "description": "For Windows users who want local AI without setup, Tal U No Lx runs a self-contained LLM workspace on your own machine.",
-            "url": "https://github.com/Labsandwhite66/tal-u-no-lx",
-            "stars": 617,
-            "forks": 0,
-            "score": 49
+            "score": 43
         },
         {
             "main_cat": "AI",
@@ -388,21 +399,21 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "NBA_Over_Under_Models",
-            "full_name": "logan-ge/NBA_Over_Under_Models",
-            "description": "NBA Over/Under betting prediction model using neural networks trained on advanced boxscores and O/U betting data.",
-            "url": "https://github.com/logan-ge/NBA_Over_Under_Models",
-            "stars": 0,
+            "name": "Private-Agent-AI",
+            "full_name": "CapobiancoR/Private-Agent-AI",
+            "description": "Self-hosted AI agent you run from your phone: local model, coding agent, knowledge bases, remote browser",
+            "url": "https://github.com/CapobiancoR/Private-Agent-AI",
+            "stars": 6,
             "forks": 0,
             "score": 30
         },
         {
-            "main_cat": "Prediction Markets",
-            "sub_cat": null,
-            "name": "lobotrades",
-            "full_name": "shubham-Alhat/lobotrades",
-            "description": "A crypto trading game which allow users to bet up/down predictions and placce buy/sell market orders",
-            "url": "https://github.com/shubham-Alhat/lobotrades",
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "NBA_Over_Under_Models",
+            "full_name": "logan-ge/NBA_Over_Under_Models",
+            "description": "NBA Over/Under betting prediction model using neural networks trained on advanced boxscores and O/U betting data.",
+            "url": "https://github.com/logan-ge/NBA_Over_Under_Models",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -573,6 +584,17 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
+            "main_cat": "Stablecoin Infrastructure",
+            "sub_cat": null,
+            "name": "okx-card-referral-code-arabic",
+            "full_name": "Mazeverse/okx-card-referral-code-arabic",
+            "description": "OKX Card referral code MANSOUR and invitation link. Arabic guide to OKX Crypto Card, stablecoin payments and card features.",
+            "url": "https://github.com/Mazeverse/okx-card-referral-code-arabic",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "Perihelion",
@@ -615,17 +637,6 @@ const ALPHA_DATA_V2 = {
             "stars": 0,
             "forks": 0,
             "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "TokenDeFiKit",
-            "full_name": "killauxy/TokenDeFiKit",
-            "description": "TokenDeFiKit enables real-time cross-chain smart contract execution, leveraging automated liquidity management within a decentralized layer protocol.",
-            "url": "https://github.com/killauxy/TokenDeFiKit",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
         }
     ],
     "news": [
@@ -651,5 +662,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-27 21:46"
+    "timestamp": "2026-12-28 01:53"
 };
