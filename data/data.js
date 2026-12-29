@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "the-shop/mitnc",
             "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
             "url": "https://github.com/the-shop/mitnc",
-            "stars": 25866,
-            "forks": 740,
+            "stars": 25992,
+            "forks": 742,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "yetone/alma",
             "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
             "url": "https://github.com/yetone/alma",
-            "stars": 7747,
-            "forks": 1194,
+            "stars": 7936,
+            "forks": 1240,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "Bndrwe/bob",
             "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 4626,
-            "forks": 423,
+            "stars": 4712,
+            "forks": 430,
             "score": 99
         },
         {
@@ -40,8 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "PycKamil/skyfall",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "url": "https://github.com/PycKamil/skyfall",
-            "stars": 3277,
-            "forks": 260,
+            "stars": 3294,
+            "forks": 263,
             "score": 99
         },
         {
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
             "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
             "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-            "stars": 2787,
-            "forks": 4,
+            "stars": 3108,
+            "forks": 6,
             "score": 99
         },
         {
@@ -60,9 +60,9 @@ const ALPHA_DATA_V2 = {
             "sub_cat": "AI Agents",
             "name": "superdesk",
             "full_name": "superdesk-one/superdesk",
-            "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+            "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
             "url": "https://github.com/superdesk-one/superdesk",
-            "stars": 2050,
+            "stars": 2051,
             "forks": 1,
             "score": 99
         },
@@ -73,41 +73,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
             "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
             "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-            "stars": 1935,
+            "stars": 1934,
             "forks": 8,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "piratecontextprotocol",
-            "full_name": "thom-heinrich/piratecontextprotocol",
-            "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-            "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-            "stars": 1280,
-            "forks": 77,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "Skypro",
-            "full_name": "tu95/Skypro",
-            "description": "Prevent target apps from detecting AI Computer Use clicks on macOS \u2014 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
-            "url": "https://github.com/tu95/Skypro",
-            "stars": 1185,
-            "forks": 275,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "OpenFactory",
-            "full_name": "AgentlyLabs/OpenFactory",
-            "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-            "url": "https://github.com/AgentlyLabs/OpenFactory",
-            "stars": 959,
-            "forks": 118,
             "score": 99
         },
         {
@@ -117,20 +84,64 @@ const ALPHA_DATA_V2 = {
             "full_name": "xuliang2024/lowb",
             "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
             "url": "https://github.com/xuliang2024/lowb",
-            "stars": 1403,
-            "forks": 165,
-            "score": 98
+            "stars": 1440,
+            "forks": 171,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "piratecontextprotocol",
+            "full_name": "thom-heinrich/piratecontextprotocol",
+            "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+            "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+            "stars": 1288,
+            "forks": 78,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "Skypro",
+            "full_name": "tu95/Skypro",
+            "description": "Prevent target apps from detecting AI Computer Use clicks on macOS \u2014 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
+            "url": "https://github.com/tu95/Skypro",
+            "stars": 1196,
+            "forks": 278,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "gflow4ai",
+            "full_name": "andrew-babo/gflow4ai",
+            "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+            "url": "https://github.com/andrew-babo/gflow4ai",
+            "stars": 1077,
+            "forks": 34,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "OpenFactory",
+            "full_name": "AgentlyLabs/OpenFactory",
+            "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+            "url": "https://github.com/AgentlyLabs/OpenFactory",
+            "stars": 1006,
+            "forks": 127,
+            "score": 99
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
             "name": "StarDive",
             "full_name": "starixs/StarDive",
-            "description": "Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island, Ollama & MCP. \u8bed\u97f3\u63a7\u7535\u8111",
+            "description": "Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island,  stardive\u8bed\u97f3\u63a7\u7535\u8111",
             "url": "https://github.com/starixs/StarDive",
-            "stars": 1151,
-            "forks": 153,
-            "score": 85
+            "stars": 1391,
+            "forks": 174,
+            "score": 95
         },
         {
             "main_cat": "AI",
@@ -139,9 +150,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "realMatthewhsu/folkbench-mcp",
             "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
             "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-            "stars": 672,
-            "forks": 61,
-            "score": 80
+            "stars": 714,
+            "forks": 69,
+            "score": 79
         },
         {
             "main_cat": "AI",
@@ -150,9 +161,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "context-dot-dev/slopsans",
             "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
             "url": "https://github.com/context-dot-dev/slopsans",
-            "stars": 771,
-            "forks": 23,
-            "score": 77
+            "stars": 783,
+            "forks": 24,
+            "score": 78
         },
         {
             "main_cat": "AI",
@@ -172,9 +183,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "huizhi-ai/AI-IAM",
             "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
             "url": "https://github.com/huizhi-ai/AI-IAM",
-            "stars": 1189,
+            "stars": 1192,
             "forks": 46,
-            "score": 75
+            "score": 73
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "hyperframes",
+            "full_name": "binkljinokef/hyperframes",
+            "description": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
+            "url": "https://github.com/binkljinokef/hyperframes",
+            "stars": 862,
+            "forks": 81,
+            "score": 69
         },
         {
             "main_cat": "AI",
@@ -183,9 +205,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "gmidave/ai-motion-studio",
             "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
             "url": "https://github.com/gmidave/ai-motion-studio",
-            "stars": 685,
-            "forks": 99,
-            "score": 68
+            "stars": 688,
+            "forks": 101,
+            "score": 69
         },
         {
             "main_cat": "AI",
@@ -194,20 +216,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "challmy/Sharkode",
             "description": "\u7528\u624b\u673a\u63a5\u624b\u7535\u8111\u4e0a\u7684 Codex \u548c Cursor\uff0c\u67e5\u770b\u8fdb\u5ea6\u3001\u8bed\u97f3\u56de\u590d\u3001\u8fdc\u7a0b\u64cd\u4f5c\u3002Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
             "url": "https://github.com/challmy/Sharkode",
-            "stars": 595,
+            "stars": 605,
             "forks": 119,
-            "score": 68
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "physika",
-            "full_name": "voyager-so/physika",
-            "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python.",
-            "url": "https://github.com/voyager-so/physika",
-            "stars": 825,
-            "forks": 57,
-            "score": 65
+            "score": 66
         },
         {
             "main_cat": "AI",
@@ -216,9 +227,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "Return7-T/hd2d-world-builder",
             "description": "\u4ece\u4e00\u53e5\u8bdd\u5230\u80fd\u8d70\u7684 HD-2D \u5730\u56fe\u3002\u7528 AI \u6bd4\u8f83\u5e03\u5c40\uff0c\u8bd5\u8d70\u767d\u6a21\uff0c\u5236\u4f5c\u6a21\u578b\u4e0e\u8d34\u56fe\uff0c\u68c0\u67e5\u89d2\u8272\u901a\u884c\u548c\u955c\u5934\u6548\u679c\u3002",
             "url": "https://github.com/Return7-T/hd2d-world-builder",
-            "stars": 517,
-            "forks": 64,
-            "score": 65
+            "stars": 530,
+            "forks": 67,
+            "score": 66
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "AI-Waifu-Generator",
+            "full_name": "arkanapatrick/AI-Waifu-Generator",
+            "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+            "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+            "stars": 952,
+            "forks": 1,
+            "score": 64
         },
         {
             "main_cat": "AI",
@@ -234,24 +256,13 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "AI-Waifu-Generator",
-            "full_name": "arkanapatrick/AI-Waifu-Generator",
-            "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-            "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-            "stars": 950,
-            "forks": 1,
+            "name": "physika",
+            "full_name": "voyager-so/physika",
+            "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python.",
+            "url": "https://github.com/voyager-so/physika",
+            "stars": 865,
+            "forks": 61,
             "score": 64
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "hyperframes",
-            "full_name": "binkljinokef/hyperframes",
-            "description": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
-            "url": "https://github.com/binkljinokef/hyperframes",
-            "stars": 783,
-            "forks": 23,
-            "score": 61
         },
         {
             "main_cat": "AI",
@@ -267,12 +278,12 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "Global-AI-API-Gateway-Rankings",
-            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
-            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "stars": 644,
-            "forks": 28,
+            "name": "ViewRS",
+            "full_name": "pandaJS404/ViewRS",
+            "description": "\u7eaf\u539f\u751f\u6781\u7b80 GPU \u52a0\u901f\u8de8\u5e73\u53f0\u56fe\u7247\u67e5\u770b\u5668 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer / ~20 MB portable, 30 MB RAM, SVG/JXL, EXIF/AI metadata, crop/convert/print)",
+            "url": "https://github.com/pandaJS404/ViewRS",
+            "stars": 623,
+            "forks": 20,
             "score": 59
         },
         {
@@ -289,24 +300,13 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "izotope-neutron-5",
-            "full_name": "dev-wind49/izotope-neutron-5",
-            "description": "Mixes and masters multitrack audio with AI-assisted EQ, compression and unmasking in the Windows desktop app iZotope Neutron 5.",
-            "url": "https://github.com/dev-wind49/izotope-neutron-5",
-            "stars": 488,
-            "forks": 0,
+            "name": "Global-AI-API-Gateway-Rankings",
+            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
+            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "stars": 644,
+            "forks": 28,
             "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "ViewRS",
-            "full_name": "pandaJS404/ViewRS",
-            "description": "\u7eaf\u539f\u751f\u6781\u7b80 GPU \u52a0\u901f\u8de8\u5e73\u53f0\u56fe\u7247\u67e5\u770b\u5668 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer / ~20 MB portable, 30 MB RAM, SVG/JXL, EXIF/AI metadata, crop/convert/print)",
-            "url": "https://github.com/pandaJS404/ViewRS",
-            "stars": 524,
-            "forks": 13,
-            "score": 56
         },
         {
             "main_cat": "AI",
@@ -315,20 +315,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Celiknaledi1987/phidata",
             "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
             "url": "https://github.com/Celiknaledi1987/phidata",
-            "stars": 473,
+            "stars": 491,
             "forks": 0,
-            "score": 56
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "llama-cpp",
-            "full_name": "rainworks1989/llama-cpp",
-            "description": "Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
-            "url": "https://github.com/rainworks1989/llama-cpp",
-            "stars": 480,
-            "forks": 0,
-            "score": 56
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -337,20 +326,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "chaochavez6098/llama-factory",
             "description": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
             "url": "https://github.com/chaochavez6098/llama-factory",
-            "stars": 479,
+            "stars": 501,
             "forks": 0,
-            "score": 56
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "triton-inference-server",
-            "full_name": "mbutler65/triton-inference-server",
-            "description": "Triton Inference Server is an open source inference serving platform that deploys trained AI models across CPUs and GPUs.",
-            "url": "https://github.com/mbutler65/triton-inference-server",
-            "stars": 478,
-            "forks": 0,
-            "score": 56
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -359,9 +337,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "ramosrajiv9/deepspeed",
             "description": "DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale.",
             "url": "https://github.com/ramosrajiv9/deepspeed",
-            "stars": 476,
+            "stars": 497,
             "forks": 0,
-            "score": 56
+            "score": 57
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "llama-cpp",
+            "full_name": "rainworks1989/llama-cpp",
+            "description": "Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
+            "url": "https://github.com/rainworks1989/llama-cpp",
+            "stars": 496,
+            "forks": 0,
+            "score": 57
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "triton-inference-server",
+            "full_name": "mbutler65/triton-inference-server",
+            "description": "Triton Inference Server is an open source inference serving platform that deploys trained AI models across CPUs and GPUs.",
+            "url": "https://github.com/mbutler65/triton-inference-server",
+            "stars": 494,
+            "forks": 0,
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -370,9 +370,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "deshmukhsheng74/koboldcpp",
             "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
             "url": "https://github.com/deshmukhsheng74/koboldcpp",
-            "stars": 472,
+            "stars": 486,
             "forks": 0,
-            "score": 56
+            "score": 57
         },
         {
             "main_cat": "AI",
@@ -381,7 +381,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "vunokfertoas/artex",
             "description": "artex: an AI autonomous penetration-testing system \u2014 self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
             "url": "https://github.com/vunokfertoas/artex",
-            "stars": 578,
+            "stars": 577,
             "forks": 12,
             "score": 54
         },
@@ -395,39 +395,6 @@ const ALPHA_DATA_V2 = {
             "stars": 162,
             "forks": 16,
             "score": 41
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "oktin",
-            "full_name": "oktin-labs/oktin",
-            "description": "Ultra-lightweight pure-Rust headless AI inference engine with native GPU kernels \u2014 direct SafeTensors, zero-conversion, private by default.",
-            "url": "https://github.com/oktin-labs/oktin",
-            "stars": 105,
-            "forks": 12,
-            "score": 37
-        },
-        {
-            "main_cat": "DePIN",
-            "sub_cat": null,
-            "name": "lampas",
-            "full_name": "PluralisResearch/lampas",
-            "description": "Serves 1T+ parameter models pipelined across GPUs in several countries over the public internet, at usable tokens per second.",
-            "url": "https://github.com/PluralisResearch/lampas",
-            "stars": 96,
-            "forks": 21,
-            "score": 36
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "MoE-Turbo",
-            "full_name": "appergb/MoE-Turbo",
-            "description": "Extreme-performance Windows local MoE inference provider for Qwen4-35B-A3B on 8GB+ NVIDIA GPUs, with native OpenAI, Anthropic, and Gemini APIs.",
-            "url": "https://github.com/appergb/MoE-Turbo",
-            "stars": 107,
-            "forks": 8,
-            "score": 34
         },
         {
             "main_cat": "AI",
@@ -458,6 +425,17 @@ const ALPHA_DATA_V2 = {
             "full_name": "flagsheikhemporium/nymkbi",
             "description": "HITZ: live prediction markets on trading-card pack rips, on Solana. Did he hit? Bet it. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
             "url": "https://github.com/flagsheikhemporium/nymkbi",
+            "stars": 0,
+            "forks": 0,
+            "score": 30
+        },
+        {
+            "main_cat": "Prediction Markets",
+            "sub_cat": null,
+            "name": "evenbook",
+            "full_name": "MrConschess/evenbook",
+            "description": "Prediction market on Stellar testnet where anyone can be the market maker. Bet Yes or No on crypto, sport and world events, or write your own line and earn a share of the trading fees. Soroban contracts in Rust, web app in React.",
+            "url": "https://github.com/MrConschess/evenbook",
             "stars": 0,
             "forks": 0,
             "score": 30
@@ -597,39 +575,6 @@ const ALPHA_DATA_V2 = {
         {
             "main_cat": "AI",
             "sub_cat": "AI General",
-            "name": "payzcore-for-woocommerce",
-            "full_name": "WPPlugins/payzcore-for-woocommerce",
-            "description": "Accept USDT and USDC stablecoin payments in your WooCommerce store via PayzCore blockchain transaction monitoring across multiple networks.",
-            "url": "https://github.com/WPPlugins/payzcore-for-woocommerce",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "liddie-prestashop",
-            "full_name": "Liddie-dot-io/liddie-prestashop",
-            "description": "Liddie for PrestaShop 9: accept Bitcoin, stablecoins and other cryptocurrencies through the Liddie payment page.",
-            "url": "https://github.com/Liddie-dot-io/liddie-prestashop",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "QUSD-Lab",
-            "full_name": "Alex-Bonfield/QUSD-Lab",
-            "description": "A local stablecoin simulator on QRL. Explore token issuance, double-entry accounting and payment recovery when a bank response goes missing. Synthetic funds only.",
-            "url": "https://github.com/Alex-Bonfield/QUSD-Lab",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
             "name": "Perihelion",
             "full_name": "nerain-prakas/Perihelion",
             "description": "Perihelion \u2014 A decentralized financial risk-testing protocol on Stellar, combining AI-driven adversarial testing, oracle-calibrated risk claims, Soroban-based verification, and automatic bounty payouts. Don't backtest. Cross-examine.",
@@ -674,18 +619,18 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
-            "title": "From seeds to leads: Identifying C2 servers through DNS expansion",
+            "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.42476v1"
+            "url": "http://arxiv.org/abs/2612.45368v1"
         },
         {
-            "title": "BinVulGen: Automatic Generation of Vulnerability Datasets by Certified Injection of Defects Using LLMs",
+            "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.42463v1"
+            "url": "http://arxiv.org/abs/2612.45306v1"
         },
         {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
@@ -695,5 +640,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-29 03:23"
+    "timestamp": "2026-12-29 11:55"
 };
