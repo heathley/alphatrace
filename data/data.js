@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "the-shop/mitnc",
             "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
             "url": "https://github.com/the-shop/mitnc",
-            "stars": 26411,
-            "forks": 763,
+            "stars": 26542,
+            "forks": 768,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "yetone/alma",
             "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
             "url": "https://github.com/yetone/alma",
-            "stars": 8305,
-            "forks": 1329,
+            "stars": 8405,
+            "forks": 1362,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "Bndrwe/bob",
             "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
             "url": "https://github.com/Bndrwe/bob",
-            "stars": 5270,
-            "forks": 504,
+            "stars": 5361,
+            "forks": 512,
             "score": 99
         },
         {
@@ -40,7 +40,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "PycKamil/skyfall",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "url": "https://github.com/PycKamil/skyfall",
-            "stars": 3416,
+            "stars": 3429,
             "forks": 275,
             "score": 99
         },
@@ -51,8 +51,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "DeadInternetStudios/wet-pixels",
             "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
             "url": "https://github.com/DeadInternetStudios/wet-pixels",
-            "stars": 2275,
-            "forks": 196,
+            "stars": 3219,
+            "forks": 210,
             "score": 99
         },
         {
@@ -62,8 +62,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "andrew-babo/gflow4ai",
             "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
             "url": "https://github.com/andrew-babo/gflow4ai",
-            "stars": 2127,
-            "forks": 61,
+            "stars": 2142,
+            "forks": 64,
             "score": 99
         },
         {
@@ -73,7 +73,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "superdesk-one/superdesk",
             "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
             "url": "https://github.com/superdesk-one/superdesk",
-            "stars": 2048,
+            "stars": 2047,
             "forks": 2,
             "score": 99
         },
@@ -84,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "AgentlyLabs/OpenFactory",
             "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
             "url": "https://github.com/AgentlyLabs/OpenFactory",
-            "stars": 1363,
-            "forks": 186,
+            "stars": 1424,
+            "forks": 193,
             "score": 99
         },
         {
@@ -95,8 +95,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "colombo-77/Trapman",
             "description": "Endless honeypot maze for AI attack agents",
             "url": "https://github.com/colombo-77/Trapman",
-            "stars": 882,
-            "forks": 99,
+            "stars": 1101,
+            "forks": 136,
             "score": 99
         },
         {
@@ -106,31 +106,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "nassim-arifette/mobile-runner",
             "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
             "url": "https://github.com/nassim-arifette/mobile-runner",
-            "stars": 1223,
-            "forks": 184,
-            "score": 95
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "folkbench-mcp",
-            "full_name": "realMatthewhsu/folkbench-mcp",
-            "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
-            "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-            "stars": 1017,
-            "forks": 87,
-            "score": 92
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "cinematic-scroll",
-            "full_name": "Motionsites-AI/cinematic-scroll",
-            "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
-            "url": "https://github.com/Motionsites-AI/cinematic-scroll",
-            "stars": 609,
-            "forks": 78,
-            "score": 87
+            "stars": 1293,
+            "forks": 194,
+            "score": 94
         },
         {
             "main_cat": "AI",
@@ -139,9 +117,31 @@ const ALPHA_DATA_V2 = {
             "full_name": "lukaizj/prompt-gallery",
             "description": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories \u2014 searchable zero-login static gallery & open data | AI \u56fe\u50cf\u63d0\u793a\u8bcd\u5728\u7ebf\u753b\u5eca",
             "url": "https://github.com/lukaizj/prompt-gallery",
-            "stars": 617,
-            "forks": 122,
-            "score": 85
+            "stars": 676,
+            "forks": 132,
+            "score": 90
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "folkbench-mcp",
+            "full_name": "realMatthewhsu/folkbench-mcp",
+            "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
+            "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+            "stars": 1041,
+            "forks": 99,
+            "score": 89
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "cinematic-scroll",
+            "full_name": "Motionsites-AI/cinematic-scroll",
+            "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+            "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+            "stars": 644,
+            "forks": 84,
+            "score": 84
         },
         {
             "main_cat": "AI",
@@ -161,9 +161,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "cscsearching/ai-api-price-calculator",
             "description": "\u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\uff5cAI \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c\u3001API \u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u4e0e\u79bb\u7ebf\u8d39\u7528\u8ba1\u7b97\u5668\u3002Claude Code \u548c Codex \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u6309 GPT\u3001Claude\u3001Gemini\u3001DeepSeek \u67e5\u770b\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c API \u4ef7\u683c\u3002\u7ed3\u5408 Token \u6d88\u8017\u3001\u7f13\u5b58\u548c\u91cd\u8bd5\u6210\u672c\uff0c\u5bf9\u6bd4\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\u7684\u5b9e\u9645\u8d39\u7528\u3002\u9644\u4e2d\u8f6c\u7ad9\u68c0\u6d4b\u8bb0\u5f55\u8868\u4e0e\u6bcf\u6708\u5b9e\u6d4b\u62a5\u544a\u3002",
             "url": "https://github.com/cscsearching/ai-api-price-calculator",
-            "stars": 585,
-            "forks": 67,
-            "score": 68
+            "stars": 615,
+            "forks": 73,
+            "score": 71
         },
         {
             "main_cat": "AI",
@@ -172,20 +172,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "pandaJS404/ViewRS",
             "description": "\u7eaf\u539f\u751f\u6781\u7b80 GPU \u52a0\u901f\u8de8\u5e73\u53f0\u56fe\u7247\u67e5\u770b\u5668 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer / ~21 MB unpacked, 30 MB RAM, SVG/JXL, EXIF/AI metadata, crop/convert/print)",
             "url": "https://github.com/pandaJS404/ViewRS",
-            "stars": 826,
-            "forks": 29,
-            "score": 66
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "Global-AI-API-Gateway-Rankings",
-            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
-            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-            "stars": 697,
-            "forks": 32,
-            "score": 57
+            "stars": 856,
+            "forks": 31,
+            "score": 65
         },
         {
             "main_cat": "AI",
@@ -197,6 +186,17 @@ const ALPHA_DATA_V2 = {
             "stars": 594,
             "forks": 0,
             "score": 57
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "Global-AI-API-Gateway-Rankings",
+            "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
+            "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+            "stars": 708,
+            "forks": 32,
+            "score": 56
         },
         {
             "main_cat": "AI",
@@ -326,7 +326,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/llm-inference-engineering",
             "description": "LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quantization, speculative decoding, CUDA kernels, MoE clusters and unit economics.",
             "url": "https://github.com/RitOnchain/llm-inference-engineering",
-            "stars": 360,
+            "stars": 361,
             "forks": 105,
             "score": 56
         },
@@ -337,7 +337,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "RitOnchain/open-fable-alternatives",
             "description": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
             "url": "https://github.com/RitOnchain/open-fable-alternatives",
-            "stars": 166,
+            "stars": 168,
             "forks": 17,
             "score": 39
         },
@@ -474,17 +474,6 @@ const ALPHA_DATA_V2 = {
             "score": 30
         },
         {
-            "main_cat": "Stablecoin Infrastructure",
-            "sub_cat": null,
-            "name": "nexora-pay",
-            "full_name": "danielfox03/nexora-pay",
-            "description": "Stablecoin payments & invoicing on MultiHopper \u2014 private multi-hop routing for USDC/USDT on Solana.",
-            "url": "https://github.com/danielfox03/nexora-pay",
-            "stars": 0,
-            "forks": 0,
-            "score": 30
-        },
-        {
             "main_cat": "AI",
             "sub_cat": "AI General",
             "name": "Cross-Chain-Rebase-Token",
@@ -520,18 +509,18 @@ const ALPHA_DATA_V2 = {
     ],
     "news": [
         {
-            "title": "Peeling-Based Recovery of Planted Cliques in Vertex-Partitioned Secure Multiparty Computation",
+            "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.47320v1"
+            "url": "http://arxiv.org/abs/2612.49159v1"
         },
         {
-            "title": "RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling",
+            "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
             "source": "ArXiv",
             "type": "Research Alpha",
             "color": "text-indigo-600",
-            "url": "http://arxiv.org/abs/2612.48257v1"
+            "url": "http://arxiv.org/abs/2612.49123v1"
         },
         {
             "title": "Bitcoin volatility remains high ahead of key FED decision.",
@@ -541,5 +530,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2026-12-31 03:19"
+    "timestamp": "2026-12-31 11:50"
 };
