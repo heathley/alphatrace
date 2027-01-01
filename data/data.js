@@ -7,8 +7,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "the-shop/mitnc",
             "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
             "url": "https://github.com/the-shop/mitnc",
-            "stars": 26775,
-            "forks": 780,
+            "stars": 26795,
+            "forks": 782,
             "score": 99
         },
         {
@@ -18,8 +18,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "yetone/alma",
             "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
             "url": "https://github.com/yetone/alma",
-            "stars": 8588,
-            "forks": 1398,
+            "stars": 8600,
+            "forks": 1400,
             "score": 99
         },
         {
@@ -29,8 +29,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "DeadInternetStudios/wet-pixels",
             "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
             "url": "https://github.com/DeadInternetStudios/wet-pixels",
-            "stars": 5052,
-            "forks": 261,
+            "stars": 5209,
+            "forks": 269,
             "score": 99
         },
         {
@@ -40,19 +40,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "PycKamil/skyfall",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "url": "https://github.com/PycKamil/skyfall",
-            "stars": 3465,
+            "stars": 3472,
             "forks": 283,
-            "score": 99
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "gflow4ai",
-            "full_name": "andrew-babo/gflow4ai",
-            "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-            "url": "https://github.com/andrew-babo/gflow4ai",
-            "stars": 2170,
-            "forks": 68,
             "score": 99
         },
         {
@@ -62,8 +51,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "colombo-77/Trapman",
             "description": "Endless honeypot maze for AI attack agents",
             "url": "https://github.com/colombo-77/Trapman",
-            "stars": 2018,
-            "forks": 278,
+            "stars": 2323,
+            "forks": 317,
+            "score": 99
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "gflow4ai",
+            "full_name": "andrew-babo/gflow4ai",
+            "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+            "url": "https://github.com/andrew-babo/gflow4ai",
+            "stars": 2172,
+            "forks": 69,
             "score": 99
         },
         {
@@ -73,7 +73,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "vunokfertoas/codex-jailbreak",
             "description": "codex \u7834\u7532 \u2014 \u7ed9\u672c\u673a AI \u7f16\u7a0b\u5ba2\u6237\u7aef\u4e00\u952e\u6ce8\u5165\u7834\u7532\u6307\u4ee4\uff1aCodex / Claude / Cursor / DSH / OpenCode / WorkBuddy / \u8c46\u5305\uff1bElectron \u754c\u9762 + \u4e00\u952e\u811a\u672c\u3002",
             "url": "https://github.com/vunokfertoas/codex-jailbreak",
-            "stars": 2008,
+            "stars": 2010,
             "forks": 253,
             "score": 99
         },
@@ -84,8 +84,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "AgentlyLabs/OpenFactory",
             "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
             "url": "https://github.com/AgentlyLabs/OpenFactory",
-            "stars": 1629,
-            "forks": 213,
+            "stars": 1682,
+            "forks": 219,
             "score": 99
         },
         {
@@ -95,7 +95,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "destacalestari56/wan-motion-review",
             "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
             "url": "https://github.com/destacalestari56/wan-motion-review",
-            "stars": 996,
+            "stars": 979,
             "forks": 1,
             "score": 99
         },
@@ -106,7 +106,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "indahcajames65/wan-video-cost-comparison",
             "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
             "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
-            "stars": 861,
+            "stars": 857,
             "forks": 3,
             "score": 99
         },
@@ -117,8 +117,8 @@ const ALPHA_DATA_V2 = {
             "full_name": "toyxyz/Anime-Character-AI-Guide",
             "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
             "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
-            "stars": 731,
-            "forks": 61,
+            "stars": 781,
+            "forks": 70,
             "score": 99
         },
         {
@@ -128,7 +128,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "superdesk-one/superdesk",
             "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
             "url": "https://github.com/superdesk-one/superdesk",
-            "stars": 2045,
+            "stars": 2044,
             "forks": 2,
             "score": 98
         },
@@ -139,9 +139,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "realMatthewhsu/folkbench-mcp",
             "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
             "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-            "stars": 1245,
-            "forks": 122,
-            "score": 96
+            "stars": 1250,
+            "forks": 124,
+            "score": 97
         },
         {
             "main_cat": "AI",
@@ -161,20 +161,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "Motionsites-AI/cinematic-scroll",
             "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
             "url": "https://github.com/Motionsites-AI/cinematic-scroll",
-            "stars": 710,
-            "forks": 95,
-            "score": 84
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "slopsans",
-            "full_name": "context-dot-dev/slopsans",
-            "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
-            "url": "https://github.com/context-dot-dev/slopsans",
-            "stars": 833,
-            "forks": 30,
-            "score": 69
+            "stars": 722,
+            "forks": 97,
+            "score": 85
         },
         {
             "main_cat": "AI",
@@ -194,8 +183,19 @@ const ALPHA_DATA_V2 = {
             "full_name": "pandaJS404/ViewRS",
             "description": "\u7eaf\u539f\u751f\u6781\u7b80 GPU \u52a0\u901f\u8de8\u5e73\u53f0\u56fe\u7247\u67e5\u770b\u5668 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer, 30 MB RAM, 24 RAW/SVG/JXL/AVIF, native OCR, EXIF/AI metadata, crop/convert/print)",
             "url": "https://github.com/pandaJS404/ViewRS",
-            "stars": 968,
-            "forks": 33,
+            "stars": 970,
+            "forks": 34,
+            "score": 66
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "slopsans",
+            "full_name": "context-dot-dev/slopsans",
+            "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
+            "url": "https://github.com/context-dot-dev/slopsans",
+            "stars": 833,
+            "forks": 30,
             "score": 66
         },
         {
@@ -205,9 +205,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "allenkhaled659/multi-on",
             "description": "Multi On is a browser automation tool that lets AI agents perform web tasks like form filling and data extraction across sites.",
             "url": "https://github.com/allenkhaled659/multi-on",
-            "stars": 678,
+            "stars": 692,
             "forks": 1,
-            "score": 58
+            "score": 59
         },
         {
             "main_cat": "AI",
@@ -216,9 +216,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "polat-yasir/vercel-ai-sdk",
             "description": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
             "url": "https://github.com/polat-yasir/vercel-ai-sdk",
-            "stars": 670,
+            "stars": 695,
             "forks": 0,
-            "score": 57
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "mentat-ai",
+            "full_name": "emre-liang/mentat-ai",
+            "description": "Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates.",
+            "url": "https://github.com/emre-liang/mentat-ai",
+            "stars": 686,
+            "forks": 0,
+            "score": 58
         },
         {
             "main_cat": "AI",
@@ -227,7 +238,62 @@ const ALPHA_DATA_V2 = {
             "full_name": "Hemant-reynolds/izotope-ozone-10-advanced",
             "description": "iZotope Ozone 10 Advanced is the company's mastering suite for Windows, built around AI-assisted mastering and the Match EQ tone matching module for finishing mixes.",
             "url": "https://github.com/Hemant-reynolds/izotope-ozone-10-advanced",
-            "stars": 670,
+            "stars": 686,
+            "forks": 0,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "pieces-for-developers",
+            "full_name": "nowakandres/pieces-for-developers",
+            "description": "Pieces For Developers; AI productivity companion for the Windows desktop; on-device snippet capture, copilot chat and long-term memory, workflow context from your IDE and browser. Developers and engineering teams.",
+            "url": "https://github.com/nowakandres/pieces-for-developers",
+            "stars": 685,
+            "forks": 0,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "tabby-coder",
+            "full_name": "Patho60/tabby-coder",
+            "description": "Tabby Coder is an AI pair programming tool that reads your repo and writes code changes directly into your editor.",
+            "url": "https://github.com/Patho60/tabby-coder",
+            "stars": 684,
+            "forks": 0,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": null,
+            "name": "refact-ai",
+            "full_name": "krishnaghosh502/refact-ai",
+            "description": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
+            "url": "https://github.com/krishnaghosh502/refact-ai",
+            "stars": 682,
+            "forks": 0,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI Agents",
+            "name": "phidata",
+            "full_name": "Celiknaledi1987/phidata",
+            "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+            "url": "https://github.com/Celiknaledi1987/phidata",
+            "stars": 677,
+            "forks": 0,
+            "score": 58
+        },
+        {
+            "main_cat": "AI",
+            "sub_cat": "AI General",
+            "name": "koboldcpp",
+            "full_name": "deshmukhsheng74/koboldcpp",
+            "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
+            "url": "https://github.com/deshmukhsheng74/koboldcpp",
+            "stars": 664,
             "forks": 0,
             "score": 57
         },
@@ -238,42 +304,20 @@ const ALPHA_DATA_V2 = {
             "full_name": "Moreiramarilyn/cursor-rules",
             "description": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
             "url": "https://github.com/Moreiramarilyn/cursor-rules",
-            "stars": 668,
+            "stars": 690,
             "forks": 0,
-            "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "mentat-ai",
-            "full_name": "emre-liang/mentat-ai",
-            "description": "Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates.",
-            "url": "https://github.com/emre-liang/mentat-ai",
-            "stars": 666,
-            "forks": 0,
-            "score": 57
+            "score": 56
         },
         {
             "main_cat": "AI",
             "sub_cat": null,
-            "name": "tabby-coder",
-            "full_name": "Patho60/tabby-coder",
-            "description": "Tabby Coder is an AI pair programming tool that reads your repo and writes code changes directly into your editor.",
-            "url": "https://github.com/Patho60/tabby-coder",
-            "stars": 666,
+            "name": "deepeval",
+            "full_name": "owllogiclong07/deepeval",
+            "description": "For AI engineers evaluating LLM outputs, Deepeval is the Python library that scores responses with tests and grading rubrics.",
+            "url": "https://github.com/owllogiclong07/deepeval",
+            "stars": 685,
             "forks": 0,
-            "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "chatdev",
-            "full_name": "malhotradarya/chatdev",
-            "description": "Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers.",
-            "url": "https://github.com/malhotradarya/chatdev",
-            "stars": 665,
-            "forks": 0,
-            "score": 57
+            "score": 56
         },
         {
             "main_cat": "AI",
@@ -282,42 +326,9 @@ const ALPHA_DATA_V2 = {
             "full_name": "mbutler65/triton-inference-server",
             "description": "Triton Inference Server is an open source inference serving platform that deploys trained AI models across CPUs and GPUs.",
             "url": "https://github.com/mbutler65/triton-inference-server",
-            "stars": 664,
+            "stars": 681,
             "forks": 0,
-            "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "refact-ai",
-            "full_name": "krishnaghosh502/refact-ai",
-            "description": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
-            "url": "https://github.com/krishnaghosh502/refact-ai",
-            "stars": 663,
-            "forks": 0,
-            "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": null,
-            "name": "pieces-for-developers",
-            "full_name": "nowakandres/pieces-for-developers",
-            "description": "Pieces For Developers; AI productivity companion for the Windows desktop; on-device snippet capture, copilot chat and long-term memory, workflow context from your IDE and browser. Developers and engineering teams.",
-            "url": "https://github.com/nowakandres/pieces-for-developers",
-            "stars": 663,
-            "forks": 0,
-            "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI Agents",
-            "name": "phidata",
-            "full_name": "Celiknaledi1987/phidata",
-            "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-            "url": "https://github.com/Celiknaledi1987/phidata",
-            "stars": 662,
-            "forks": 0,
-            "score": 57
+            "score": 56
         },
         {
             "main_cat": "AI",
@@ -326,18 +337,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "ramosrajiv9/deepspeed",
             "description": "DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale.",
             "url": "https://github.com/ramosrajiv9/deepspeed",
-            "stars": 666,
-            "forks": 0,
-            "score": 57
-        },
-        {
-            "main_cat": "AI",
-            "sub_cat": "AI General",
-            "name": "koboldcpp",
-            "full_name": "deshmukhsheng74/koboldcpp",
-            "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
-            "url": "https://github.com/deshmukhsheng74/koboldcpp",
-            "stars": 645,
+            "stars": 680,
             "forks": 0,
             "score": 56
         },
@@ -348,7 +348,7 @@ const ALPHA_DATA_V2 = {
             "full_name": "inbharatai/UnoOne-Power",
             "description": "Private Model-agnostic personal AI workspace for Windows. Bring your own GGUF. Hardware-aware CPU/GPU inference, Model offloading, encrypted persistent memory, knowledge, reusable skills, private QLoRA learning and verified agentic execution. Local, hybrid or cloud.",
             "url": "https://github.com/inbharatai/UnoOne-Power",
-            "stars": 46,
+            "stars": 45,
             "forks": 0,
             "score": 34
         },
@@ -530,5 +530,5 @@ const ALPHA_DATA_V2 = {
             "url": "https://polymarket.com/activity"
         }
     ],
-    "timestamp": "2027-01-01 17:52"
+    "timestamp": "2027-01-01 23:06"
 };
